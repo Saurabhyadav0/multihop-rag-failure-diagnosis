@@ -7,6 +7,20 @@ generation failures with controlled evidence swaps, and tests an improvement des
 Status: the design is frozen and the evaluation run is in progress. The report and evaluation results will be added when
 it finishes.
 
+## Development findings
+
+Accuracy on the 120 development questions, used to design the improvement and not as final results:
+
+| Question type | Baseline | Oracle evidence | Improved |
+|---|---|---|---|
+| Inference | 0.80 | 0.97 | 0.83 |
+| Comparison | 0.27 | 0.37 | 0.67 |
+| Temporal | 0.13 | 0.17 | 0.53 |
+| Null | 0.30 | n/a | 0.83 |
+
+Correct evidence alone leaves most comparison and temporal failures in place, so the main bottleneck for this generator
+is deciding from evidence rather than finding it.
+
 ## Setup
 
 Requires an Apple Silicon Mac (generation uses MLX), [uv](https://docs.astral.sh/uv/), about 6 GB of free disk and
