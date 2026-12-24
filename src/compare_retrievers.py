@@ -13,8 +13,8 @@ def score(questions, search):
     out = {}
     for k in DEPTHS:
         hits = [evidence_hits(r[:k], q["evidence"]) for q, r in zip(questions, ranked)]
-        out[f"recall@{k}"] = round(sum(map(sum, hits)) / sum(map(len, hits)), 4)
-        out[f"completeness@{k}"] = round(sum(map(all, hits)) / len(hits), 4)
+        out[f"recall@{k}"] = round(sum(map(sum, hits)) / sum(map(len, hits)), 6)
+        out[f"completeness@{k}"] = round(sum(map(all, hits)) / len(hits), 6)
     return out
 
 

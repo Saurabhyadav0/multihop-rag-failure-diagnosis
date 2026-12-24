@@ -14,14 +14,14 @@ ANSWERABLE = TYPES[:3]
 
 def mean(values):
     values = list(values)
-    return round(float(np.mean(values)), 4) if values else None
+    return round(float(np.mean(values)), 6) if values else None
 
 
 def interval(values, draws=10000):
     values = np.array(list(values), dtype=float)
     rng = np.random.default_rng(CONFIG["seed"])
     samples = values[rng.integers(0, len(values), (draws, len(values)))].mean(axis=1)
-    return [round(float(x), 4) for x in np.percentile(samples, [2.5, 97.5])]
+    return [round(float(x), 6) for x in np.percentile(samples, [2.5, 97.5])]
 
 
 def complete(row):
@@ -51,7 +51,7 @@ def summarize(rows):
         "accuracy_answerable": mean(r["correct"] for r in answerable),
         "accuracy_by_type": {t: mean(r["correct"] for r in rows if r["type"] == t) for t in TYPES},
         "yes_no_answered": {t: yes_no_answered(rows, t) for t in ("comparison_query", "temporal_query")},
-        "evidence_recall": round(sum(sum(r["evidence_hits"]) for r in answerable) / required, 4),
+        "evidence_recall": round(sum(sum(r["evidence_hits"]) for r in answerable) / required, 6),
         "evidence_completeness": mean(complete(r) for r in answerable),
         "completeness_by_type": {t: mean(complete(r) for r in answerable if r["type"] == t) for t in ANSWERABLE},
         "accuracy_when_complete": mean(r["correct"] for r in answerable if complete(r)),
