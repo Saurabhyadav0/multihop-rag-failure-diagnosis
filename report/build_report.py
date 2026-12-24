@@ -12,11 +12,11 @@ from reportlab.lib.enums import TA_JUSTIFY
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.units import mm
-from reportlab.platypus import Image, KeepTogether, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
+from reportlab.platypus import Image, KeepTogether, Paragraph, SimpleDocTemplate, Table, TableStyle
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "src"))
-from common import RESULTS, ROOT, TYPES, read_json  # noqa: E402
+from common import RESULTS, ROOT, TYPES, read_json
 
 BLUE, ORANGE, AQUA, GREY = "#257de0", "#f47230", "#00b894", "#b8bcc2"
 INK, MUTED = "#1f2328", "#5b626b"
@@ -195,7 +195,7 @@ def content(cases):
     def bullets(*values):
         return [Paragraph(v, BULLET, bulletText="\u2022") for v in values]
 
-    base, best, check = C["baseline"], C["improved"], C["evidence_check_only"]
+    base, best = C["baseline"], C["improved"]
     wrong_answerable = P["baseline -> oracle"]["n"] - round(base["accuracy_answerable"] * 180)
     by, fixed = FAIL["by_category"], FAIL["fixed_by_category"]
     new = EVAL["accuracy_new_articles_only"]
