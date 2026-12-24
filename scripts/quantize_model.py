@@ -1,4 +1,8 @@
-import sys, json, glob, shutil, os, gc
+import gc
+import glob
+import json
+import shutil
+import sys
 from pathlib import Path
 import mlx.core as mx
 mx.set_cache_limit(0)
