@@ -4,22 +4,29 @@ Research mini-project for the DATA-UX Lab, Kongju National University. It measur
 [MultiHop-RAG](https://huggingface.co/datasets/yixuantt/MultiHopRAG) (COLM 2024), separates retrieval failures from
 generation failures with controlled evidence swaps, and tests an improvement designed from that diagnosis.
 
-Status: the design is frozen and the evaluation run is in progress. The report and evaluation results will be added when
-it finishes.
+**[Report (PDF, 5 pages)](report/report.pdf)** · [Failure cases in full](report/failure_cases.md) ·
+[Question-level results (CSV)](results/eval/question_level_results.csv)
 
-## Development findings
+## Results
 
-Accuracy on the 120 development questions, used to design the improvement and not as final results:
+Accuracy in percent on 240 held-out questions, 60 per type:
 
-| Question type | Baseline | Oracle evidence | Improved |
-|---|---|---|---|
-| Inference | 0.80 | 0.97 | 0.83 |
-| Comparison | 0.27 | 0.37 | 0.67 |
-| Temporal | 0.13 | 0.17 | 0.53 |
-| Null | 0.30 | n/a | 0.83 |
+| Condition | All | Inference | Comparison | Temporal | Null | Recall@6 | Completeness@6 |
+|---|---|---|---|---|---|---|---|
+| Baseline | 38.8 | 73.3 | 26.7 | 16.7 | 38.3 | 42.7 | 17.2 |
+| Oracle evidence | 47.2\* | 86.7 | 33.3 | 21.7 | n/a | 100.0 | 100.0 |
+| Decomposition only | 41.7 | 73.3 | 28.3 | 23.3 | 41.7 | 54.7 | 29.4 |
+| Evidence check only | 62.5 | 80.0 | 51.7 | 35.0 | 83.3 | 42.7 | 17.2 |
+| **Improved (both)** | 63.8 | 88.3 | 65.0 | 33.3 | 68.3 | 54.7 | 29.4 |
 
-Correct evidence alone leaves most comparison and temporal failures in place, so the main bottleneck for this generator
-is deciding from evidence rather than finding it.
+\* 180 answerable questions only; on these the baseline scores 38.9 and the improved system 62.2.
+
+- **Diagnosis:** exactly the right evidence repairs only 24 of the 110 wrong answers to answerable questions. Using
+  evidence was a bigger problem than finding it.
+- **Improvement:** +25.0 points over the baseline (95% CI +17.9 to +32.1, exact McNemar p < 0.001). Almost all of it comes
+  from the evidence-check prompt.
+- **What did not work:** decomposed retrieval finds more evidence but adds no significant accuracy, and it makes the
+  model answer more unanswerable questions. The temporal gain is no better than guessing: 20 of 46 verdicts are right.
 
 ## Setup
 
@@ -42,6 +49,8 @@ uv run python scripts/quantize_model.py <path-to-mistral-snapshot> models/mistra
 
 ```bash
 uv run python src/run_experiment.py --split dev
+uv run python src/run_experiment.py --split dev --conditions baseline --top-k 4
+uv run python src/run_experiment.py --split dev --conditions baseline --top-k 10
 uv run python src/compare_retrievers.py
 uv run python src/run_experiment.py --split eval
 uv run python src/analyze.py --split dev
@@ -76,6 +85,7 @@ All settings are in [`config.json`](config.json) and all prompts in [`src/prompt
 | Setting | Value |
 |---|---|
 | Questions | 120 development (30 per type), 240 evaluation (60 per type), no shared evidence sentences |
+| Shared articles | 23 of the 202 evaluation evidence articles also appear in development |
 | Yes/no balance | 50% Yes, 50% No in comparison and temporal questions |
 | Chunking | whole sentences, up to 180 words, 2-sentence overlap |
 | Baseline retriever | BM25, top 6 |
