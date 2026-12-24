@@ -7,8 +7,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
 
 from decomposition import interleave, parse_plan
 from metrics import abstained, evidence_hits, is_correct
+from prepare_data import chunk_article
 from prompts import question_form
-from run_experiment import final_answer
+from run_experiment import final_answer, insert_gold
 
 
 @pytest.mark.parametrize("prediction, gold, qtype, expected", [
@@ -52,3 +53,16 @@ def test_question_form():
 
 def test_final_answer():
     assert final_answer("Step 1. [1] x\nFinal answer: Yes\n") == "Yes"
+
+
+def test_chunk_overlap():
+    sentences = ["a b c", "d e f", "g h i"]
+    assert chunk_article(sentences, 6, 0) == ["a b c d e f", "g h i"]
+    assert chunk_article(sentences, 6, 1) == ["a b c d e f", "d e f g h i"]
+
+
+def test_gold_insertion_keeps_size_and_retrieved_gold():
+    question = {"evidence": [{"url": "a", "fact": "x"}, {"url": "b", "fact": "y"}]}
+    passages = [{"url": "a", "text": "x"}, {"url": "c", "text": "1"}, {"url": "d", "text": "2"}]
+    gold = {"url": "b", "text": "y"}
+    assert insert_gold(passages, question, [gold]) == [passages[0], passages[1], gold]

@@ -30,18 +30,17 @@ def chunk_article(sentences, max_words, overlap):
     for sentence in sentences:
         if current and sum(len(s.split()) for s in current) + len(sentence.split()) > max_words:
             chunks.append(" ".join(current))
-            current = current[-overlap:]
+            current = current[max(0, len(current) - overlap):]
         current.append(sentence)
     if current:
         chunks.append(" ".join(current))
     return chunks
 
 
-def build_chunks(corpus):
-    cfg = CONFIG["chunking"]
+def build_chunks(corpus, max_words=CONFIG["chunking"]["max_words"], overlap=CONFIG["chunking"]["overlap_sentences"]):
     chunks = []
     for doc_id, doc in enumerate(corpus):
-        pieces = chunk_article(split_sentences(doc["body"]), cfg["max_words"], cfg["overlap_sentences"])
+        pieces = chunk_article(split_sentences(doc["body"]), max_words, overlap)
         for i, text in enumerate(pieces):
             chunks.append({
                 "id": f"{doc_id}-{i}",
