@@ -17,14 +17,18 @@ def abstained(prediction):
     return bool(ABSTAIN.search(prediction)) and not re.match(r"\W*(yes|no)\b", prediction, re.I)
 
 
+def verdict(prediction):
+    match = re.search(r"\b(yes|no)\b", prediction.lower())
+    return match and match.group(1)
+
+
 def is_correct(prediction, gold, qtype):
     if qtype == "null_query":
         return abstained(prediction)
     if abstained(prediction):
         return False
     if gold in ("Yes", "No"):
-        verdict = re.search(r"\b(yes|no)\b", prediction.lower())
-        return bool(verdict) and verdict.group(1) == gold.lower()
+        return verdict(prediction) == gold.lower()
     predicted, expected = set(normalize(prediction)), set(normalize(gold))
     return bool(predicted) and (expected <= predicted or predicted <= expected)
 

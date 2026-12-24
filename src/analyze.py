@@ -6,7 +6,8 @@ from collections import Counter
 import numpy as np
 from scipy.stats import binomtest
 
-from common import CONFIG, RESULTS, TYPES, read_json, write_json
+from common import CONFIG, RESULTS, ROOT, TYPES, read_json, write_json
+from metrics import verdict
 
 ANSWERABLE = TYPES[:3]
 
@@ -27,6 +28,18 @@ def complete(row):
     return bool(row["evidence_hits"]) and all(row["evidence_hits"])
 
 
+def yes_no_answered(rows, qtype):
+    """Among questions given a Yes or No, how many are right; guessing gives half."""
+    answered = [r["correct"] for r in rows if r["type"] == qtype and not r["abstained"] and verdict(r["prediction"])]
+    return {"correct": sum(answered), "answered": len(answered)}
+
+
+def questions_with_new_articles():
+    dev, evaluation = (read_json(ROOT / "data" / f"{split}.json") for split in ("dev", "eval"))
+    seen = {e["url"] for q in dev for e in q["evidence"]}
+    return {q["id"] for q in evaluation if not any(e["url"] in seen for e in q["evidence"])}
+
+
 def summarize(rows):
     answerable = [r for r in rows if r["type"] in ANSWERABLE]
     null = [r for r in rows if r["type"] == "null_query"]
@@ -37,6 +50,7 @@ def summarize(rows):
         "accuracy_ci95": interval(r["correct"] for r in rows),
         "accuracy_answerable": mean(r["correct"] for r in answerable),
         "accuracy_by_type": {t: mean(r["correct"] for r in rows if r["type"] == t) for t in TYPES},
+        "yes_no_answered": {t: yes_no_answered(rows, t) for t in ("comparison_query", "temporal_query")},
         "evidence_recall": round(sum(sum(r["evidence_hits"]) for r in answerable) / required, 4),
         "evidence_completeness": mean(complete(r) for r in answerable),
         "completeness_by_type": {t: mean(complete(r) for r in answerable if r["type"] == t) for t in ANSWERABLE},
@@ -130,6 +144,11 @@ def main():
             "incomplete_evidence": dict(Counter(f["category"] for f in failures if not f["evidence_complete"])),
         },
     }
+    if split == "eval":
+        new = questions_with_new_articles()
+        summary["accuracy_new_articles_only"] = {
+            name: {"n": sum(r["id"] in new for r in rows), "accuracy": mean(r["correct"] for r in rows if r["id"] in new)}
+            for name, rows in results.items()}
     write_json(folder / "summary.json", summary)
     write_json(folder / "failures.json", failures)
     export_csv(results, folder / "question_level_results.csv")

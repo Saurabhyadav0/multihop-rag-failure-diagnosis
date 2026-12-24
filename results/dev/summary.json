@@ -14,6 +14,16 @@
         "temporal_query": 0.1333,
         "null_query": 0.3
       },
+      "yes_no_answered": {
+        "comparison_query": {
+          "correct": 8,
+          "answered": 12
+        },
+        "temporal_query": {
+          "correct": 4,
+          "answered": 5
+        }
+      },
       "evidence_recall": 0.5045,
       "evidence_completeness": 0.2222,
       "completeness_by_type": {
@@ -44,6 +54,16 @@
         "comparison_query": 0.2667,
         "temporal_query": 0.1,
         "null_query": null
+      },
+      "yes_no_answered": {
+        "comparison_query": {
+          "correct": 8,
+          "answered": 12
+        },
+        "temporal_query": {
+          "correct": 3,
+          "answered": 4
+        }
       },
       "evidence_recall": 1.0,
       "evidence_completeness": 1.0,
@@ -76,6 +96,16 @@
         "temporal_query": 0.5333,
         "null_query": 0.8333
       },
+      "yes_no_answered": {
+        "comparison_query": {
+          "correct": 20,
+          "answered": 25
+        },
+        "temporal_query": {
+          "correct": 16,
+          "answered": 25
+        }
+      },
       "evidence_recall": 0.6091,
       "evidence_completeness": 0.3444,
       "completeness_by_type": {
@@ -106,6 +136,16 @@
         "comparison_query": 0.1333,
         "temporal_query": 0.0,
         "null_query": 0.8333
+      },
+      "yes_no_answered": {
+        "comparison_query": {
+          "correct": 4,
+          "answered": 6
+        },
+        "temporal_query": {
+          "correct": 0,
+          "answered": 0
+        }
       },
       "evidence_recall": 0.0,
       "evidence_completeness": 0.0,
@@ -138,6 +178,16 @@
         "temporal_query": 0.1667,
         "null_query": null
       },
+      "yes_no_answered": {
+        "comparison_query": {
+          "correct": 11,
+          "answered": 14
+        },
+        "temporal_query": {
+          "correct": 5,
+          "answered": 7
+        }
+      },
       "evidence_recall": 1.0,
       "evidence_completeness": 1.0,
       "completeness_by_type": {
@@ -168,6 +218,16 @@
         "comparison_query": 0.7,
         "temporal_query": 0.4,
         "null_query": null
+      },
+      "yes_no_answered": {
+        "comparison_query": {
+          "correct": 21,
+          "answered": 28
+        },
+        "temporal_query": {
+          "correct": 12,
+          "answered": 21
+        }
       },
       "evidence_recall": 1.0,
       "evidence_completeness": 1.0,
