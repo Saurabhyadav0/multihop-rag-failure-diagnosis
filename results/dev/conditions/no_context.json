@@ -1,0 +1,1752 @@
+[
+  {
+    "id": "q0390",
+    "type": "inference_query",
+    "question": "Which company, having faced a legal defeat as reported by TechCrunch, also underwent a period of intense labor as described by Polygon, and is now reducing its workforce by 16% according to another report by TechCrunch, while simultaneously casting itself as the underdog in a separate legal confrontation covered by The Verge?",
+    "gold_answer": "Epic Games",
+    "prediction": "Activision Blizzard",
+    "correct": false,
+    "abstained": false,
+    "evidence_required": 4,
+    "evidence_hits": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0793",
+    "type": "inference_query",
+    "question": "Which organization, reported by 'The Roar | Sports Writers Blog', is attempting to centralize Super Rugby's high-performance programs, is supported by franchises for a potential coaching appointment, and is being urged to reinstate annual funding to these franchises?",
+    "gold_answer": "Rugby Australia",
+    "prediction": "SANZAAR (South African Rugby Union and Rugby Australia and New Zealand Rugby)",
+    "correct": true,
+    "abstained": false,
+    "evidence_required": 3,
+    "evidence_hits": [
+      false,
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0060",
+    "type": "inference_query",
+    "question": "Which player, known for influencing Argentina's forward line with a youth movement including Julian Alvarez and Alejandro Garnacho, recently returned to play for Inter Miami and is expected to participate in their match after a period of injury, according to reports from Sporting News?",
+    "gold_answer": "Lionel Messi",
+    "prediction": "Gonzalo Higuain",
+    "correct": false,
+    "abstained": false,
+    "evidence_required": 3,
+    "evidence_hits": [
+      false,
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q1855",
+    "type": "inference_query",
+    "question": "Which two individuals, linked by rumors of a romance according to CBSSports.com and The Independent - Life and Style, involve a pop star who appreciates being pursued and was also seen cheering from the box seats at Arrowhead Stadium?",
+    "gold_answer": "Taylor Swift and Travis Kelce",
+    "prediction": "Taylor Swift and Calvin Harris",
+    "correct": false,
+    "abstained": false,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q1305",
+    "type": "inference_query",
+    "question": "Which platform is at the center of discussions about the ethical use of AI-driven voice replication for artists, the debate over \"reaction\" content monetization, the investment in AI technology to combat copyright and trademark abuse, and is also the most used app by kids overnight according to a study reported by sources including Music Business Worldwide, Polygon, and FOX News - Health?",
+    "gold_answer": "YouTube",
+    "prediction": "TikTok",
+    "correct": false,
+    "abstained": false,
+    "evidence_required": 4,
+    "evidence_hits": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q1897",
+    "type": "inference_query",
+    "question": "Which organization, discussed in articles from 'The Roar | Sports Writers Blog', is likely to receive support from Super Rugby franchises for a potential coaching appointment and is also being encouraged to reinstate annual funding of $1.7 million to these franchises?",
+    "gold_answer": "Rugby Australia",
+    "prediction": "SANZAAR (South African Northern Hemisphere Asia-Pacific Rugby)",
+    "correct": false,
+    "abstained": false,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q1207",
+    "type": "inference_query",
+    "question": "What company, covered by TechCrunch, has reported a 38% decrease in the rate of sexual assault on its app between its first and second safety reports, while also facing criticism for inadequate background checks designed for quick driver sign-up, and despite being aware of sexual assaults by its drivers since 2014, has still managed to generate substantial profitability with $394 million in operating income and $219 million in net income in the third quarter?",
+    "gold_answer": "Uber",
+    "prediction": "Uber",
+    "correct": true,
+    "abstained": false,
+    "evidence_required": 4,
+    "evidence_hits": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q1449",
+    "type": "inference_query",
+    "question": "Which two public figures, linked by rumors of a romance covered by 'CBSSports.com' and 'The Independent - Life and Style', have been seen enjoying time together and showing affection, with one being spotted wearing a themed bracelet and the other cheering enthusiastically from box seats at a sporting event?",
+    "gold_answer": "Taylor Swift and Travis Kelce",
+    "prediction": "Insufficient Information. The provided context does not specify the identities of the two public figures.",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 3,
+    "evidence_hits": [
+      false,
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0142",
+    "type": "inference_query",
+    "question": "Who is the individual targeted by Attorney General Letitia James for penalties and a business ban in New York, who also allegedly inflated the value of his Manhattan apartment, as reported by both Fortune and The Age, to conceal the diminished valuation of another one of his properties?",
+    "gold_answer": "Donald Trump",
+    "prediction": "Donald Trump",
+    "correct": true,
+    "abstained": false,
+    "evidence_required": 3,
+    "evidence_hits": [
+      false,
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q2216",
+    "type": "inference_query",
+    "question": "Which company, known for introducing various mobility options in Fortnite and portrayed as the underdog in a legal battle against Google, has faced layoffs affecting 16% of its workforce and lost an antitrust case, as reported by both TechCrunch and The Verge?",
+    "gold_answer": "Epic Games",
+    "prediction": "Epic Games",
+    "correct": true,
+    "abstained": false,
+    "evidence_required": 4,
+    "evidence_hits": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0335",
+    "type": "inference_query",
+    "question": "Which football club, recently discussed in articles by The New York Times, The Guardian, and Sky Sports, experienced a home defeat in the Premier League, has a player named Reece James who may undergo a late fitness check, and is expanding its U.S. presence under Todd Boehly's co-ownership?",
+    "gold_answer": "Chelsea",
+    "prediction": "Chelsea",
+    "correct": true,
+    "abstained": false,
+    "evidence_required": 3,
+    "evidence_hits": [
+      false,
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0068",
+    "type": "inference_query",
+    "question": "What is the name of the company that was discussed on TechCrunch for removing AI-created songs and introducing an AI-powered DJ feature, and was also mentioned on The Verge for achieving its first operating profit in a year, leading to a significant rise in its stock value?",
+    "gold_answer": "Spotify",
+    "prediction": "Spotify",
+    "correct": true,
+    "abstained": false,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q1503",
+    "type": "inference_query",
+    "question": "What is the name of the platform that is scrutinized for serving content related to eating disorders, as reported by 'The Age', and is also recognized for its strategic focus on music-related services aiming to integrate with the music industry, according to 'Music Business Worldwide'?",
+    "gold_answer": "TikTok",
+    "prediction": "TikTok",
+    "correct": true,
+    "abstained": false,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0853",
+    "type": "inference_query",
+    "question": "Who is the cricketer that played both an anchor role and an exemplary innings for West Indies, as reported by The Guardian, and also struggled against legspin bowling in the first T20 international according to The Guardian?",
+    "gold_answer": "Shai Hope",
+    "prediction": "Chris Gayle",
+    "correct": false,
+    "abstained": false,
+    "evidence_required": 3,
+    "evidence_hits": [
+      false,
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0494",
+    "type": "inference_query",
+    "question": "What is the name of the electric pickup truck discussed in TechCrunch as having an uncertain future and believed by Elon Musk, as reported by The Verge, to be potentially safer for occupants and pedestrians than other trucks?",
+    "gold_answer": "Cybertruck",
+    "prediction": "Tesla Cytruck (or Cybertruck)",
+    "correct": true,
+    "abstained": false,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q1501",
+    "type": "inference_query",
+    "question": "Who is the free agent that is anticipated to choose a baseball team within the next week and before the conclusion of the upcoming weekend, as reported by Sporting News, and may not benefit from an agreement during the MLB winter meetings as much as the league does?",
+    "gold_answer": "Shohei Ohtani",
+    "prediction": "Bryce Harper (baseball player)",
+    "correct": false,
+    "abstained": false,
+    "evidence_required": 3,
+    "evidence_hits": [
+      false,
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q1149",
+    "type": "inference_query",
+    "question": "Which two celebrities, whose speculated romantic involvement was suggested by one being seen wearing a themed friendship bracelet and both being spotted at Arrowhead Stadium, with one cheering from the box seats and later seen leaving together, have been featured in articles by 'The Independent - Life and Style' and 'The Age'?",
+    "gold_answer": "Taylor Swift and Travis Kelce",
+    "prediction": "Insufficient Information. The provided context does not specify which celebrities are being referred to.",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 3,
+    "evidence_hits": [
+      false,
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q2480",
+    "type": "inference_query",
+    "question": "Which platform, recently discussed by both Polygon and TechCrunch, has seen a 350% increase in VTubing-related content, is preferred by creators like Keira Megan for fan engagement, and has undergone policy changes including a shift in revenue split to prioritize ad revenue after a year filled with layoffs?",
+    "gold_answer": "Twitch",
+    "prediction": "Twitch",
+    "correct": true,
+    "abstained": false,
+    "evidence_required": 4,
+    "evidence_hits": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q2355",
+    "type": "inference_query",
+    "question": "Which player, who is seen as a catalyst for the youth movement in Argentina's forward line and is expected to have a significant rest period before participating in CONMEBOL World Cup qualifying matches, was anticipated to play most of the second half against Paraguay after not starting the match, according to reports from Sporting News?",
+    "gold_answer": "Lionel Messi",
+    "prediction": "Lionel Messi",
+    "correct": true,
+    "abstained": false,
+    "evidence_required": 3,
+    "evidence_hits": [
+      false,
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q2394",
+    "type": "inference_query",
+    "question": "Which NFL quarterback, featured in articles from Sporting News, Sportskeeda, and CBSSports.com, threw four touchdowns against the Cowboys, has accumulated significant fantasy points over recent games, boasts an undefeated start to the season, but struggles with a decreased completion rate and yards per attempt when under pressure?",
+    "gold_answer": "Brock Purdy",
+    "prediction": "Patrick Mahomes (Kansas City Chiefs)",
+    "correct": false,
+    "abstained": false,
+    "evidence_required": 4,
+    "evidence_hits": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q1107",
+    "type": "inference_query",
+    "question": "Which entities are likely to adopt varied pricing models for AI tools and continue investing in security, according to TechCrunch, and are also not immune to global economic challenges as reported by Seeking Alpha?",
+    "gold_answer": "Companies.",
+    "prediction": "TechCrunch: AI companies\nSeeking Alpha: Global technology companies\n\nAnswer: Global technology companies (AI companies if the context is limited to AI",
+    "correct": true,
+    "abstained": false,
+    "evidence_required": 3,
+    "evidence_hits": [
+      false,
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q1876",
+    "type": "inference_query",
+    "question": "Which pop star, who became public property by the age of 16 according to The Guardian, was commended by Kevin Federline for responsibly dealing with her situation as reported by The Independent - Life and Style, and was also claimed by Jason Alexander to be his first and only wife in addition to being forced to take lithium against her will?",
+    "gold_answer": "Britney Spears",
+    "prediction": "Britney Spears",
+    "correct": true,
+    "abstained": false,
+    "evidence_required": 4,
+    "evidence_hits": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0462",
+    "type": "inference_query",
+    "question": "Which social media platform, mentioned in articles from 'The Guardian' and 'TechCrunch', has been used for both the indirect delivery of pills and as a source of firsthand information regarding events in Gaza due to trust issues with other platforms?",
+    "gold_answer": "Snapchat",
+    "prediction": "Telegram",
+    "correct": false,
+    "abstained": false,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q1195",
+    "type": "inference_query",
+    "question": "Which individual, commended by Kevin Federline for responsibly dealing with her situation according to 'The Independent - Life and Style', also described being ritually tortured by the age of 16 and became public property as reported by 'The Guardian'?",
+    "gold_answer": "Britney Spears",
+    "prediction": "Britney Spears",
+    "correct": true,
+    "abstained": false,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0033",
+    "type": "inference_query",
+    "question": "What company, recently reported by TechCrunch to have made significant profitability in the third quarter, has also faced criticism for not adequately preventing incidents and streamlining driver sign-ups, despite being aware of safety concerns since 2014 and introducing new app features to address them?",
+    "gold_answer": "Uber",
+    "prediction": "Uber",
+    "correct": true,
+    "abstained": false,
+    "evidence_required": 4,
+    "evidence_hits": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0289",
+    "type": "inference_query",
+    "question": "Which country, often featured in headlines from sources like 'Fortune', 'Globes English | Israel Business Arena', and 'Business Today | Latest Stock Market And Economy News India', has a history of controlling vital supplies into a blockaded region, reaching ceasefires with militant organizations, and requires intelligence support to prevent major attacks?",
+    "gold_answer": "Israel",
+    "prediction": "Israel",
+    "correct": true,
+    "abstained": false,
+    "evidence_required": 3,
+    "evidence_hits": [
+      false,
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q1567",
+    "type": "inference_query",
+    "question": "What is the name of the rugby team that suffered home defeats to Ireland, South Africa, and Argentina, faced a numerical disadvantage but tried to capitalize by kicking for the corner, and was previously beaten by Argentina for the first time in Sydney before losing again in Christchurch, as discussed in articles from 'The Independent - Sports' and 'The Roar | Sports Writers Blog'?",
+    "gold_answer": "The All Blacks (New Zealand national rugby team)",
+    "prediction": "New Zealand All Blacks",
+    "correct": true,
+    "abstained": false,
+    "evidence_required": 4,
+    "evidence_hits": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q1550",
+    "type": "inference_query",
+    "question": "What company, according to TechCrunch, experienced a 38% decrease in reported sexual assault rates between its first and second safety reports, faces criticism for inadequate background checks aimed at quick driver sign-up, and reported $394 million in operating income and $219 million in net income in the third quarter?",
+    "gold_answer": "Uber",
+    "prediction": "Uber",
+    "correct": true,
+    "abstained": false,
+    "evidence_required": 3,
+    "evidence_hits": [
+      false,
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q2240",
+    "type": "inference_query",
+    "question": "Which country, according to a Peace Studies scholar, faces a starvation risk in a region under its blockade, has previously reached understandings to cease hostilities and return life to normal, and is considered to have experienced a massive intelligence failure due to a surprise attack, as reported by sources including 'Fortune', 'Globes English | Israel Business Arena', and 'Business Today | Latest Stock Market And Economy News India'?",
+    "gold_answer": "Gaza",
+    "prediction": "Gaza (Strip)",
+    "correct": true,
+    "abstained": false,
+    "evidence_required": 3,
+    "evidence_hits": [
+      false,
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0915",
+    "type": "inference_query",
+    "question": "Who is the quarterback that flawlessly executed the San Francisco 49ers' offense, threw four touchdowns against the Cowboys according to Sporting News, but has shown vulnerability under pressure with a 50% completion rate and a 15.9% off-target rate as reported by CBSSports.com?",
+    "gold_answer": "Brock Purdy",
+    "prediction": "Jimmy Garoppolo (Jimmy G)",
+    "correct": false,
+    "abstained": false,
+    "evidence_required": 3,
+    "evidence_hits": [
+      false,
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q2012",
+    "type": "comparison_query",
+    "question": "Does the article from Business Today | Latest Stock Market And Economy News India suggest that a major attack against Israel can be carried out without intelligence support, while the article from Fortune claims that Israel controls the entry of food, fuel, and medical supplies into Gaza, indicating a difference in the focus of Israel's security and humanitarian control measures?",
+    "gold_answer": "No",
+    "prediction": "Yes",
+    "correct": false,
+    "abstained": false,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q1268",
+    "type": "comparison_query",
+    "question": "Did the TechCrunch article about Epic Games' antitrust battle claim a loss for the company, while the TechCrunch article about Sonos report a legal victory against Google?",
+    "gold_answer": "Yes",
+    "prediction": "Insufficient Information. Both articles were not provided for analysis.",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0964",
+    "type": "comparison_query",
+    "question": "Does the Sporting News article discussing Argentina's forward line suggest Lionel Messi is influencing a youth movement with players like Julian Alvarez and Alejandro Garnacho, while the same source's article on Inter Miami indicates Messi's recent return from injury to play a part of the game?",
+    "gold_answer": "Yes",
+    "prediction": "Insufficient Information. Both articles are not specific enough to determine if Lionel Messi is influencing a youth movement or if he played a part in a game",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q1572",
+    "type": "comparison_query",
+    "question": "Does 'The New York Times' article suggest that Chelsea Football Club's expansion in the U.S. market is a strategic move under Todd Boehly's co-ownership, while 'The Guardian' and 'Sky Sports' articles focus on Chelsea Football Club's recent match outcomes and player fitness concerns, respectively, without discussing strategic market expansion?",
+    "gold_answer": "Yes",
+    "prediction": "Yes",
+    "correct": true,
+    "abstained": false,
+    "evidence_required": 3,
+    "evidence_hits": [
+      false,
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q1765",
+    "type": "comparison_query",
+    "question": "Does 'The Guardian' article suggest that Britney Spears experienced a loss of privacy and personal freedom at a young age, while 'The Independent - Life and Style' article indicates that Kevin Federline acknowledges Britney Spears' responsible handling of her personal situation?",
+    "gold_answer": "Yes",
+    "prediction": "Insufficient Information. Both articles do not provide enough context to definitively answer whether 'The Guardian' article suggests that Britney Spears experienced a loss of",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0211",
+    "type": "comparison_query",
+    "question": "Does the article from FOX News - Entertainment suggest that Arnold Schwarzenegger and Reese Witherspoon advocate for a similar parenting style, as opposed to the article from The Independent - Life and Style which discusses the issue of parental controls with Roblox?",
+    "gold_answer": "Yes",
+    "prediction": "Insufficient Information. Neither of the provided articles discuss Arnold Schwarzenegger, Reese Witherspoon, or their parenting styles. The FOX",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0403",
+    "type": "comparison_query",
+    "question": "Does the Sporting News article on the Marshall Thundering Herd indicate a change in the starting quarterback position similar to the change discussed in the Sporting News article regarding SMU's quarterback position?",
+    "gold_answer": "Yes",
+    "prediction": "Insufficient Information. The provided context does not include any information about a change in the starting quarterback position for the Marshall Thundering Herd.",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q1041",
+    "type": "comparison_query",
+    "question": "Are the approaches of European AI startups towards regulation and compliance as discussed in TechCrunch more proactive from the beginning of their operations compared to Amazon's approach with the European Commission, which is focused on addressing concerns at this stage, as reported by TechCrunch?",
+    "gold_answer": "Yes",
+    "prediction": "Yes",
+    "correct": true,
+    "abstained": false,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0836",
+    "type": "comparison_query",
+    "question": "Does 'The Guardian' article suggest that the efficiency of the press and command of space are essential measures for the team's functioning in a similar way to how 'Sporting News' advises bettors of team golf events to consider each team's strengths and weaknesses?",
+    "gold_answer": "Yes",
+    "prediction": "Insufficient Information. The provided context does not mention 'The Guardian' article or 'Sporting News' in a way that allows a comparison of their",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q1526",
+    "type": "comparison_query",
+    "question": "Does the 'Sporting News' article claim that the Bears' defense sacked Joshua Dobbs, while the 'Yardbarker' article discusses the Baltimore Ravens defense's ranking in points allowed per game and total yards in the current NFL season?",
+    "gold_answer": "Yes",
+    "prediction": "Insufficient Information. Both articles are not about the same topic, so it's not possible to determine if one of them claims that the Bears' defense",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q2206",
+    "type": "comparison_query",
+    "question": "Does the Polygon article claim that Zazie Beetz will not reprise her role in the Joker sequel, while the Essentially Sports article discusses Mary Jane's character in Marvel's Spider-Man 2 returning from the first game?",
+    "gold_answer": "No",
+    "prediction": "Insufficient Information. Neither article provides information about Zazie Beetz's role in the Joker sequel or Mary Jane's character in Marvel'",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0454",
+    "type": "comparison_query",
+    "question": "Does 'The Verge' article on Prime Big Deal Days indicate that there are no gaming deals for the same range of gaming platforms as 'Polygon' staff play games on, including PlayStation 5, PS4, Xbox Series X / S, Nintendo Switch, and PC?",
+    "gold_answer": "No",
+    "prediction": "Insufficient Information. The provided context does not mention any specific details about the gaming deals mentioned in 'The Verge' article.",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0164",
+    "type": "comparison_query",
+    "question": "Does the article from The Age suggest that the economic conditions of people have worsened, impacting the middle class and their shopping habits, in contrast to Engadget's focus on providing Engadget readers with updates on Black Friday deals without discussing the economic conditions?",
+    "gold_answer": "Yes",
+    "prediction": "Yes",
+    "correct": true,
+    "abstained": false,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q1496",
+    "type": "comparison_query",
+    "question": "Do the 'Business Line' article's criteria for high networth investors to evaluate investment options, which include historical performance and management team assessment, align with the due diligence process that 'The Verge' claims major VC firms undertake, involving thorough investigation before investing?",
+    "gold_answer": "Yes",
+    "prediction": "Insufficient Information. The provided context does not include information about the due diligence process that 'The Verge' claims major VC firms undertake.",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0715",
+    "type": "comparison_query",
+    "question": "Does the Sporting News article suggest that the Dallas Cowboys' late offensive effectiveness was a factor in the game's outcome, while the same source implies that Frank Reich's position as head coach is at risk due to the Carolina Panthers' poor offensive performance throughout the game?",
+    "gold_answer": "Yes",
+    "prediction": "Insufficient Information. The provided context does not mention the Dallas Cowboys' late offensive effectiveness or Frank Reich's potential job risk related to the Carolina Panthers",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0896",
+    "type": "comparison_query",
+    "question": "Does the article from Fortune discussing Ruby Franke's daughter describe the justification for abuse as a form of necessary discipline, in contrast to the article from The Verge which exonerates Catherine Tan of any accusations of sexual harassment and coercion?",
+    "gold_answer": "No",
+    "prediction": "Insufficient Information. Both articles do not provide information about justifications for abuse or discipline, or any accusations of sexual harassment or coercion.",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q1351",
+    "type": "comparison_query",
+    "question": "Does the article from 'Live Science: The Most Interesting Articles' suggest that the discontinuation of investment in HIV vaccine and cure research is essential for ending the AIDS epidemic, while the 'Business Line' article proposes that engineering bNAbs for an HIV cure is a promising approach, and are both articles aligned in the view that ongoing research is crucial for combating HIV?",
+    "gold_answer": "No",
+    "prediction": "Insufficient Information. Both articles discuss different aspects of HIV research, but they do not explicitly state whether they believe ongoing research is crucial for combating HIV.",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0031",
+    "type": "comparison_query",
+    "question": "Do 'The Verge' and 'Engadget' articles both suggest that 'Consumers' have guides or opportunities to make better purchasing decisions, while 'TechCrunch' discusses 'Consumers' desire for a new model in a different sector?",
+    "gold_answer": "Yes",
+    "prediction": "Insufficient Information. The provided context does not specify whether 'The Verge' and 'Engadget' articles suggest that consumers have guides or opportunities to make better",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 3,
+    "evidence_hits": [
+      false,
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0306",
+    "type": "comparison_query",
+    "question": "Does the Polygon article suggest that Spider-Man embodies the spirit of Thanksgiving in a way that aligns with the portrayal of Thanksgiving as a time for gratitude and togetherness described in The Independent - Life and Style article?",
+    "gold_answer": "Yes",
+    "prediction": "Insufficient Information. The provided context does not contain information about Spider-Man's portrayal in the Polygon article or any specific details that could",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q1029",
+    "type": "comparison_query",
+    "question": "Did the Sporting News article report on Derrick Henry's inability to return to the game due to a head injury, while the CBSSports.com article describe Cooper Kupp's exit from the game for locker room evaluation after an on-field incident, and do both instances involve players not continuing in their respective games?",
+    "gold_answer": "Yes",
+    "prediction": "Yes",
+    "correct": true,
+    "abstained": false,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0465",
+    "type": "comparison_query",
+    "question": "Does the TechCrunch article fail to report a specific figure for Uber's operating and net income in Q3, while the Seeking Alpha article discusses the frequency with which 'The company' has surpassed earnings per share and revenue expectations without specifying the financial figures?",
+    "gold_answer": "No",
+    "prediction": "Yes (TechCrunch article)",
+    "correct": false,
+    "abstained": false,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0792",
+    "type": "comparison_query",
+    "question": "Did the 'Sporting News' article suggest that the Dallas Cowboys' offensive effectiveness against the 49ers came early in the game, while the same source indicates that Joe Mixon's offensive role for the Cincinnati Bengals has decreased due to Joe Burrow's absence?",
+    "gold_answer": "No",
+    "prediction": "Insufficient Information. The provided context does not mention the 'Sporting News' article about the Dallas Cowboys' offensive effectiveness against the 49ers",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0149",
+    "type": "comparison_query",
+    "question": "Does the Engadget article on the Artificial Intelligence Advancement Act of 2023 suggest that the act will not initiate reports on AI regulation and data sharing, while the other Engadget article on the executive order implies that the new reporting requirement will not impact existing AI models and AI companies due to a high threshold for enforcement?",
+    "gold_answer": "No",
+    "prediction": "Insufficient Information. Both articles do not provide enough details about the specific requirements or implications of the AI Advancement Act of 2023 and the",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q2338",
+    "type": "comparison_query",
+    "question": "Does the article from The Guardian suggest that Britney Spears had more control over her privacy at the age of 16 compared to the control over privacy that the BBC News - Entertainment & Arts article implies Taylor Swift has over her personal experiences?",
+    "gold_answer": "No",
+    "prediction": "Insufficient Information. Both articles are not directly comparing the control over privacy of Britney Spears at the age of 16 and Taylor Swift. It",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0304",
+    "type": "comparison_query",
+    "question": "Do the articles from 'The Independent - Life and Style' about 'Starbucks stores' hours on Thanksgiving and the date of Thanksgiving celebration both provide conflicting information regarding the timing of 'Thanksgiving' events?",
+    "gold_answer": "No",
+    "prediction": "Insufficient Information. The provided context does not include any information about the hours of Starbucks stores on Thanksgiving or the date of the Thanksgiving",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0828",
+    "type": "comparison_query",
+    "question": "Does the Sporting News article suggest that a single victory for Michigan's football team could have a similar impact on their season as the loss to the Browns had on the Chicago Bears' playoff hopes, with both teams facing important upcoming games?",
+    "gold_answer": "No",
+    "prediction": "Insufficient Information",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q1683",
+    "type": "comparison_query",
+    "question": "Does the TechCrunch article discussing the expansion of Google Maps with AI technology disagree with the TechCrunch article on LinkedIn's introduction of new AI features in terms of both companies enhancing their products with artificial intelligence?",
+    "gold_answer": "No",
+    "prediction": "Insufficient Information. Both articles were not compared or contrasted in the provided context.",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q2186",
+    "type": "comparison_query",
+    "question": "Does 'The Verge' article on Black Friday deals mention the same discount for \"Hasbro's Jenga: Super Mario Edition\" as the discount 'The Verge' reports for the 'Wi-Fi Kasa smart outdoor plug' on Amazon?",
+    "gold_answer": "No",
+    "prediction": "Insufficient Information. The provided context does not mention any discount for \"Hasbro's Jenga: Super Mario Edition\" in the article from 'The",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q1540",
+    "type": "comparison_query",
+    "question": "Did the article from The Verge about \"Hasbro's Jenga: Super Mario Edition\" and the article from Engadget about the '9th generation iPad' both report an increase in price on their respective products during the Black Friday sales on Amazon?",
+    "gold_answer": "No",
+    "prediction": "Insufficient Information. Neither article provided information about the price changes during Black Friday sales on Amazon for the products mentioned.",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q1310",
+    "type": "comparison_query",
+    "question": "Did the TalkSport article indicate that Manchester United's defensive performance in the Champions League group stages was better than in previous seasons, while The Independent - Sports article implies that Erik ten Hag's past experience in the Champions League with Ajax was less successful?",
+    "gold_answer": "No",
+    "prediction": "Insufficient Information. Both articles were not provided for comparison.",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q2490",
+    "type": "temporal_query",
+    "question": "Is the reporting on the operating hours of Starbucks stores on Thanksgiving by 'The Independent - Life and Style' after November 6, 2023, consistent with the information provided about the date of Thanksgiving in 2023 in a later article by the same source?",
+    "gold_answer": "Yes",
+    "prediction": "Insufficient Information. The provided context does not include any information about the operating hours of Starbucks stores on Thanksgiving in 2023 or",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q2555",
+    "type": "temporal_query",
+    "question": "Between the report by Business Today | Latest Stock Market And Economy News India on an event involving Israel published on October 7, 2023, and the reports by Fortune on the situation in Gaza involving Israel published on October 13, 2023, was there a change in the status of Israel's actions regarding Gaza?",
+    "gold_answer": "Yes",
+    "prediction": "Insufficient Information. Neither of the provided sources discusses the situation in Gaza involving Israel between October 7, 2023, and October",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 3,
+    "evidence_hits": [
+      false,
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q1452",
+    "type": "temporal_query",
+    "question": "Was the performance of the Chicago Bears' defense reported as improved by Yardbarker after Sporting News highlighted a sack by the Bears' defense on Joshua Dobbs during the NFL 'Monday Night Football' game?",
+    "gold_answer": "Yes",
+    "prediction": "Insufficient Information",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q1588",
+    "type": "temporal_query",
+    "question": "Did The Guardian's report on October 24, 2023, regarding Britney Spears' experiences at the age of 21 maintain consistency in the narrative of her struggles with autonomy and public scrutiny, after The Independent - Life and Style reported on Britney Spears' voluntary lithium intake on October 18, 2023?",
+    "gold_answer": "No",
+    "prediction": "Insufficient Information. The provided context does not include any details about The Guardian's report on October 24, 2023, regarding",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0451",
+    "type": "temporal_query",
+    "question": "Between the Sporting News report on Lionel Messi's participation with Inter Miami published on October 7, 2023, and the Sporting News report on Lionel Messi's influence on Argentina's forward line published on October 12, 2023, was there no change in the focus of Messi's involvement from club performance to international team mentorship?",
+    "gold_answer": "No",
+    "prediction": "Insufficient Information. The provided context does not mention any change in the focus of Messi's involvement from club performance to international team mentorship.",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0360",
+    "type": "temporal_query",
+    "question": "After The Independent - Life and Style reported on Britney Spears' forced lithium intake on October 18, 2023, did The Guardian's report on October 24, 2023, regarding Britney Spears' experiences at the age of 16 maintain consistency in the narrative of her struggles with autonomy and public scrutiny?",
+    "gold_answer": "Yes",
+    "prediction": "Insufficient Information. The provided context does not include any information about The Guardian's report on Britney Spears' experiences at the age of 1",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q2030",
+    "type": "temporal_query",
+    "question": "Between the Sporting News report on Lionel Messi's involvement with Inter Miami published on October 7, 2023, and the Sporting News report on Lionel Messi's contribution to Argentina's youth movement in the forward line published on October 12, 2023, was there no change in the focus of Messi's football activities as reported by the same news source?",
+    "gold_answer": "No",
+    "prediction": "Insufficient Information. The provided context does not include any information about the focus of Lionel Messi's football activities during the specified time period.",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0023",
+    "type": "temporal_query",
+    "question": "Was there inconsistency in Jada Pinkett Smith's statements regarding what she learned from her children after The Independent - Life and Style's report on her views on self-acceptance published at 13:41:30, and before The Independent - Life and Style's subsequent report on the same topic published at 15:48:10 on the same day?",
+    "gold_answer": "No",
+    "prediction": "Insufficient Information. The provided context does not include any statements made by Jada Pinkett Smith regarding self-acceptance before or after the specified times.",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 3,
+    "evidence_hits": [
+      false,
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q1504",
+    "type": "temporal_query",
+    "question": "Considering the injury updates reported by CBSSports.com on November 19, 2023, regarding Cooper Kupp and the subsequent report by Sporting News on December 7, 2023, about Derrick Henry, does the sequence of reports indicate that both players suffered in-game injuries that led to them leaving their respective games for further evaluation or not returning to the game?",
+    "gold_answer": "Yes",
+    "prediction": "Insufficient Information. The provided context does not include any specific details about the injury updates for Cooper Kupp or Derrick Henry, so it's impossible",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0227",
+    "type": "temporal_query",
+    "question": "Between the report by Business Today | Latest Stock Market And Economy News India on an event involving Israel published on October 7, 2023, and the reports by Fortune on the situation in Gaza involving Israel published on October 13, 2023, was there no change in the status of Israel's actions regarding Gaza?",
+    "gold_answer": "No",
+    "prediction": "Insufficient Information",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 3,
+    "evidence_hits": [
+      false,
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0903",
+    "type": "temporal_query",
+    "question": "Was the policy on price matching for customers at HP inconsistent according to The Verge before Polygon reported on the ineligibility for price matching on purchases?",
+    "gold_answer": "No",
+    "prediction": "Insufficient Information",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q1645",
+    "type": "temporal_query",
+    "question": "Is the reporting on the Northern Lights visibility in the UK by 'The Independent - Travel' consistent with the observations of the aurora borealis reported by 'Live Science: The Most Interesting Articles' between November 9, 2023, and December 21, 2023?",
+    "gold_answer": "Yes",
+    "prediction": "Insufficient Information. The provided context does not include any specific details about the Northern Lights visibility in the UK or the observations of the aurora borealis reported",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0530",
+    "type": "temporal_query",
+    "question": "Between the Sporting News report on Inter Miami's season ticket prices following Lionel Messi's arrival published on October 4, 2023, and the Sporting News report on Inter Miami's exclusion from the MLS playoffs published on October 7, 2023, was there a change in the team's postseason prospects as reported by the news source?",
+    "gold_answer": "Yes",
+    "prediction": "Insufficient Information. The provided context does not include any information about the team's postseason prospects between the two reported dates.",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 3,
+    "evidence_hits": [
+      false,
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q2432",
+    "type": "temporal_query",
+    "question": "Between the Polygon article published on September 28, 2023, discussing \"Hellraiser (film)\" and the FOX News - Lifestyle article published on October 30, 2023, mentioning \"The Exorcist (book and movie),\" is there consistency in reporting the adaptation sequence of the original works into films?",
+    "gold_answer": "Yes",
+    "prediction": "Insufficient Information. Both articles' content is not provided, so it's impossible to determine if there is consistency in reporting the adaptation sequence of the original works",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q1275",
+    "type": "temporal_query",
+    "question": "Has the approach to content moderation by social media companies, as reported by TechCrunch, changed from the time when the Supreme Court was set to hear cases on state laws restricting moderation (published at '2023-10-04T20:07:42+00:00') to the period when Twitter (now called X) under Elon Musk's leadership implemented a crowdsourced moderation system (published at '2023-11-03T17:43:00+00:00')?",
+    "gold_answer": "Yes",
+    "prediction": "Insufficient Information. The provided context does not contain information about the specific approach to content moderation by social media companies between the mentioned dates.",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0921",
+    "type": "temporal_query",
+    "question": "Between the report from 'The Verge' on 2023-11-24 and the report from 'Wired' on 2023-11-25, is there consistency in the focus on the utility of charging devices such as 'Universal travel adapters' and '10,000-mAh capacity power bank' during Black Friday sales?",
+    "gold_answer": "Yes",
+    "prediction": "Insufficient Information. Both reports from 'The Verge' and 'Wired' on the specified dates do not provide enough information to determine if there is consistency",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q1749",
+    "type": "temporal_query",
+    "question": "After The Independent - Life and Style's report on Jada Pinkett Smith's views on self-acceptance published at 13:41:30, and The Independent - Life and Style's subsequent report on the same topic published at 15:48:10 on the same day, was there consistency in Jada Pinkett Smith's statements regarding what she learned from her children?",
+    "gold_answer": "Yes",
+    "prediction": "Insufficient Information. The provided context does not include any specific statements from Jada Pinkett Smith regarding what she learned from her children, making it impossible to determine",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 3,
+    "evidence_hits": [
+      false,
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0951",
+    "type": "temporal_query",
+    "question": "Has the reporting on the performance of the offensive lines from CBSSports.com shown consistency between the time they discussed the Panthers offensive line and Bryce Young before the mention of the Denver offensive line's impact on Javonte Williams' performance?",
+    "gold_answer": "Yes",
+    "prediction": "Insufficient Information",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q1391",
+    "type": "temporal_query",
+    "question": "After the report by Business Today | Latest Stock Market And Economy News India on October 7, 2023, regarding an intelligence failure by Mossad, and the subsequent report by Globes English | Israel Business Arena on November 5, 2023, concerning Israel's defense reliance on technology, was the reporting on Israel's security situation consistent?",
+    "gold_answer": "Yes",
+    "prediction": "Insufficient Information. The provided context does not contain information about the specific details of the reporting on Israel's security situation after the mentioned dates.",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q1833",
+    "type": "temporal_query",
+    "question": "Is the involvement of Sony Music artists in YouTube's 'Dream Track' project consistent according to reports from Music Business Worldwide between November 23, 2023, and November 30, 2023, considering the participation of Universal Music Group and Warner Music Group artists?",
+    "gold_answer": "No",
+    "prediction": "Insufficient Information. The provided context does not include any reports or dates related to Sony Music artists' involvement in YouTube's 'Dream Track' project.",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0839",
+    "type": "temporal_query",
+    "question": "Was there no change in the focus of reporting on Uber from safety concerns to financial outcomes between the TechCrunch report on Uber's safety measures published on October 13, 2023, and the TechCrunch report on Uber's financial performance in the third quarter published on November 7, 2023?",
+    "gold_answer": "No",
+    "prediction": "Insufficient Information. The provided context does not include any information about the focus of reporting on Uber between the two specified dates.",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q1815",
+    "type": "temporal_query",
+    "question": "Has the portrayal of the 'vampire cause' in Polygon articles remained consistent between the November 9, 2023, article discussing the undermining of vampires' menacing air and the November 15, 2023, article highlighting vampires as a hidden presence in the best versions of stories?",
+    "gold_answer": "Yes",
+    "prediction": "Insufficient Information. The provided context does not include any details about the portrayal of the 'vampire cause' in the specified Polygon articles.",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0730",
+    "type": "temporal_query",
+    "question": "Did the 'Sporting News' change its explanation of betting terms to bettors regarding what positive betting odds indicate or alter the definition of an \"over\" bet in totals betting between the article published on 2023-10-02 and the one on 2023-11-01?",
+    "gold_answer": "No",
+    "prediction": "Insufficient Information. The provided context does not include any articles or explanations from 'The Sporting News' that would allow me to determine if there were any",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q2228",
+    "type": "temporal_query",
+    "question": "After CBSSports.com reported on the Dallas Cowboys' offensive strategy involving deeper passes on October 12th, did Sporting News indicate a similar issue with Williams and Rice's attempt at a deep shot in the USC vs. Notre Dame game on October 14th?",
+    "gold_answer": "Yes",
+    "prediction": "Insufficient Information",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0043",
+    "type": "temporal_query",
+    "question": "Did the 'Fortune' report on Donald Trump's real estate valuations published on September 26, 2023, disagree with 'The Age' report regarding the allegation that Donald Trump increased the value of his penthouse apartment in the matter of inflating property values?",
+    "gold_answer": "No",
+    "prediction": "Insufficient Information. There is no context provided about the specific allegations or reports from 'The Age' regarding Donald Trump's penthouse apartment and the inflation",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 3,
+    "evidence_hits": [
+      false,
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q1629",
+    "type": "temporal_query",
+    "question": "Did Polygon report on the Bluetooth connectivity of the Microsoft Xbox controller before Engadget discussed the Bluetooth functionality improvements in the Steam Deck OLED?",
+    "gold_answer": "No",
+    "prediction": "Insufficient Information. The provided context does not include any information about Polygon reporting on the Bluetooth connectivity of the Microsoft Xbox controller or the Bluetooth functionality",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q1010",
+    "type": "temporal_query",
+    "question": "Did the reporting style on players achieving first downs in Sporting News articles change between the article featuring Anthony Hankerson on October 7, 2023, and the one highlighting A.J. Dillon on December 3, 2023?",
+    "gold_answer": "No",
+    "prediction": "Insufficient Information. The provided context does not include any details about the reporting style on players achieving first downs in Sporting News articles for the specified dates.",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q0314",
+    "type": "temporal_query",
+    "question": "Is the reporting on the Northern Lights visibility in the UK by 'The Independent - Travel' inconsistent with the observations of the aurora borealis reported by 'Live Science: The Most Interesting Articles' between November 9, 2023, and December 21, 2023?",
+    "gold_answer": "No",
+    "prediction": "Insufficient Information. The provided context does not include any specific reports or observations about the Northern Lights visibility in the UK or between November 9, 2",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q2114",
+    "type": "temporal_query",
+    "question": "Was the performance of the Chicago Bears' defense reported as worsened by Yardbarker after Sporting News highlighted a sack by the Bears' defense on Joshua Dobbs during the NFL 'Monday Night Football' game?",
+    "gold_answer": "No",
+    "prediction": "Insufficient Information",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q2027",
+    "type": "temporal_query",
+    "question": "Did Engadget fail to report a discount on the 13.6-inch MacBook Air before The Verge reported a discount on Samsung Galaxy Buds 2?",
+    "gold_answer": "No",
+    "prediction": "Insufficient Information",
+    "correct": false,
+    "abstained": true,
+    "evidence_required": 2,
+    "evidence_hits": [
+      false,
+      false
+    ],
+    "passages": []
+  },
+  {
+    "id": "q2361",
+    "type": "null_query",
+    "question": "Considering the information from a Bloomberg article detailing Samsung Electronics Co Ltd.'s financial performance in the last quarter and a Reuters report on the company's plans for expansion in the semiconductor market, which single character from the English alphabet appears both as the first letter in the name of the city where Samsung plans to build a new semiconductor plant and as the last letter in the name of the current CEO of Samsung Electronics Co Ltd.?",
+    "gold_answer": "Insufficient information.",
+    "prediction": "Insufficient Information. The provided context does not mention the city where Samsung plans to build a new semiconductor plant or the name of the current CEO of",
+    "correct": true,
+    "abstained": true,
+    "evidence_required": 0,
+    "evidence_hits": [],
+    "passages": []
+  },
+  {
+    "id": "q0177",
+    "type": "null_query",
+    "question": "Considering the information from an ESPN article and a BBC Sports report on Shabnim Ismail, which team did she represent when she achieved a career milestone mentioned in ESPN and also faced an opponent highlighted in the BBC Sports article in a significant tournament?",
+    "gold_answer": "Insufficient information.",
+    "prediction": "Insufficient Information. Both sources only mention Shabnim Ismail's career milestone and her opponent in different tournaments, but they do not specify the",
+    "correct": true,
+    "abstained": true,
+    "evidence_required": 0,
+    "evidence_hits": [],
+    "passages": []
+  },
+  {
+    "id": "q0512",
+    "type": "null_query",
+    "question": "Considering the economic developments reported by Bloomberg and the agricultural advancements discussed in The Economist regarding Mozambique, which minister, identified by a single initial, is at the forefront of both implementing financial reforms and promoting innovative farming techniques?",
+    "gold_answer": "Insufficient information.",
+    "prediction": "Insufficient Information. The provided context does not mention any specific minister in Mozambique who is involved in both financial reforms and promoting innovative farming techniques.",
+    "correct": true,
+    "abstained": true,
+    "evidence_required": 0,
+    "evidence_hits": [],
+    "passages": []
+  },
+  {
+    "id": "q0122",
+    "type": "null_query",
+    "question": "Considering the information from a BBC article detailing Craig Revel Horwood's involvement in a charity event and a Guardian piece discussing his critique of a dance performance on a popular TV show, which letter would represent the initial of a contestant's first name who was praised by Horwood for their improvement at the charity event and also received a notably harsh critique for their samba on the TV show?",
+    "gold_answer": "Insufficient information.",
+    "prediction": "Insufficient Information. The provided context does not mention the name of the contestant who was praised at the charity event and received a harsh critique on the TV show",
+    "correct": true,
+    "abstained": true,
+    "evidence_required": 0,
+    "evidence_hits": [],
+    "passages": []
+  },
+  {
+    "id": "q0822",
+    "type": "null_query",
+    "question": "Considering the information from an article in The Economic Times and another in YourStory about Blume Ventures, which company, having received Series A funding led by Blume Ventures as per The Economic Times, also launched a new product line that was highlighted in YourStory in the same year?",
+    "gold_answer": "Insufficient information.",
+    "prediction": "Insufficient Information. Both articles only mention Blume Ventures and their investments, but they do not provide specific details about the companies involved or the products launched in",
+    "correct": true,
+    "abstained": true,
+    "evidence_required": 0,
+    "evidence_hits": [],
+    "passages": []
+  },
+  {
+    "id": "q1919",
+    "type": "null_query",
+    "question": "Considering the information from a BBC article detailing Indrani Roy's philanthropic efforts and a Forbes article discussing Indrani Roy's investments in technology startups, which sector, represented by a single letter, has Indrani Roy shown a significant interest in according to both sources?",
+    "gold_answer": "Insufficient information.",
+    "prediction": "A - Technology (T)",
+    "correct": false,
+    "abstained": false,
+    "evidence_required": 0,
+    "evidence_hits": [],
+    "passages": []
+  },
+  {
+    "id": "q1066",
+    "type": "null_query",
+    "question": "Considering the information from an article in The Times of India and another in The Economic Times about Simran Bahadur, which team, mentioned as her favorite in The Times of India, also has a player that was highlighted for their performance in The Economic Times article?",
+    "gold_answer": "Insufficient information.",
+    "prediction": "Insufficient Information. Both articles only mention Simran Bahadur, but do not specify the team she favors or any player from the team highlighted in the",
+    "correct": true,
+    "abstained": true,
+    "evidence_required": 0,
+    "evidence_hits": [],
+    "passages": []
+  },
+  {
+    "id": "q1914",
+    "type": "null_query",
+    "question": "Considering the information from an article in The Economic Times and another in YourStory about Prashanth Prakash, which city does the venture capitalist, who is known for his investments in early-stage startups and has recently been appointed to a government advisory panel, primarily operate from?",
+    "gold_answer": "Insufficient information.",
+    "prediction": "Insufficient Information. The provided context does not specify the city where Prashanth Prakash primarily operates from.",
+    "correct": true,
+    "abstained": true,
+    "evidence_required": 0,
+    "evidence_hits": [],
+    "passages": []
+  },
+  {
+    "id": "q1772",
+    "type": "null_query",
+    "question": "Considering the information from an article in The New York Times detailing Serban Ionescu's latest architectural project in Manhattan and another from The Guardian discussing his collaboration with a renowned environmental organization, what is the first letter of the city where Ionescu's project is located and that also hosted the headquarters of the environmental group he partnered with?",
+    "gold_answer": "Insufficient information.",
+    "prediction": "Insufficient Information. The provided context does not specify the location of Serban Ionescu's architectural project or the headquarters of the environmental organization he partner",
+    "correct": true,
+    "abstained": true,
+    "evidence_required": 0,
+    "evidence_hits": [],
+    "passages": []
+  },
+  {
+    "id": "q2419",
+    "type": "null_query",
+    "question": "Considering the character development described in the New York Times article and the plot twist revealed in the Variety review, which character in the show \"Poker Face\" is portrayed as having a surprising connection to the protagonist's past?",
+    "gold_answer": "Insufficient information.",
+    "prediction": "Insufficient Information. The show \"Poker Face\" has not been reviewed in Variety or discussed in the New York Times article provided.",
+    "correct": true,
+    "abstained": true,
+    "evidence_required": 0,
+    "evidence_hits": [],
+    "passages": []
+  },
+  {
+    "id": "q1336",
+    "type": "null_query",
+    "question": "Considering the economic development plans discussed in the New York Times article and the impact of local businesses on community growth highlighted by the Washington Post, which single letter represents the first initial of the mayor of Main Street who has been instrumental in both initiating the new policies and supporting small businesses?",
+    "gold_answer": "Insufficient information.",
+    "prediction": "Insufficient Information. The provided context does not mention the name or initial of the mayor of Main Street.",
+    "correct": true,
+    "abstained": true,
+    "evidence_required": 0,
+    "evidence_hits": [],
+    "passages": []
+  },
+  {
+    "id": "q1865",
+    "type": "null_query",
+    "question": "Considering the information from a CNBC article detailing Visa Inc's latest strategic partnership and a Bloomberg report on Visa Inc's financial performance in the last quarter, which single letter grade represents the combined assessment of Visa's market strategy effectiveness and its financial health as inferred from both sources?",
+    "gold_answer": "Insufficient information.",
+    "prediction": "Insufficient Information. Both sources only provide information about Visa Inc's strategic partnership and financial performance in the last quarter, respectively. They do not provide a",
+    "correct": true,
+    "abstained": true,
+    "evidence_required": 0,
+    "evidence_hits": [],
+    "passages": []
+  },
+  {
+    "id": "q0680",
+    "type": "null_query",
+    "question": "Considering the information from an ABC News article discussing James Warburton's strategic business moves and a Reuters report on his financial management decisions, what is the first letter of the company that Warburton is currently leading as CEO?",
+    "gold_answer": "Insufficient information.",
+    "prediction": "Insufficient Information. Both sources do not provide information about the current company that James Warburton is leading as CEO.",
+    "correct": true,
+    "abstained": true,
+    "evidence_required": 0,
+    "evidence_hits": [],
+    "passages": []
+  },
+  {
+    "id": "q1408",
+    "type": "null_query",
+    "question": "Considering the financial performance overview from a Forbes article and the strategic partnership developments mentioned in a Wall Street Journal article on Advance Auto Parts, which single letter symbol represents the company's stock ticker on the New York Stock Exchange?",
+    "gold_answer": "Insufficient information.",
+    "prediction": "AAP (Advance Auto Parts Inc.) is traded on the New York Stock Exchange, but the single letter symbol for the stock ticker is not explicitly",
+    "correct": false,
+    "abstained": false,
+    "evidence_required": 0,
+    "evidence_hits": [],
+    "passages": []
+  },
+  {
+    "id": "q0284",
+    "type": "null_query",
+    "question": "Considering the information from a Bloomberg article discussing BHP Group's financial performance in the last quarter and a Reuters report on BHP Group's recent sustainability initiatives, which single letter symbol represents the stock ticker for BHP Group on the New York Stock Exchange?",
+    "gold_answer": "Insufficient information.",
+    "prediction": "BHP's stock ticker on the New York Stock Exchange is 'BBLY'.",
+    "correct": false,
+    "abstained": false,
+    "evidence_required": 0,
+    "evidence_hits": [],
+    "passages": []
+  },
+  {
+    "id": "q0758",
+    "type": "null_query",
+    "question": "Based on the information from two separate articles on The Associated Press, which country, known for its diplomatic tensions with Country A as reported in the first article, also experienced a significant natural disaster that affected its capital city as detailed in the second article?",
+    "gold_answer": "Insufficient information.",
+    "prediction": "Insufficient Information. The provided context does not specify the countries involved in the diplomatic tensions or the natural disaster.",
+    "correct": true,
+    "abstained": true,
+    "evidence_required": 0,
+    "evidence_hits": [],
+    "passages": []
+  },
+  {
+    "id": "q1843",
+    "type": "null_query",
+    "question": "Considering the economic strategies discussed in a Bloomberg article and the environmental policies mentioned in a DW article, which German political party's single-letter abbreviation aligns with both the fiscal approach and the ecological initiatives presented in these sources?",
+    "gold_answer": "Insufficient information.",
+    "prediction": "Insufficient Information. The provided context does not specify the political parties or their economic and environmental policies in Germany.",
+    "correct": true,
+    "abstained": true,
+    "evidence_required": 0,
+    "evidence_hits": [],
+    "passages": []
+  },
+  {
+    "id": "q1234",
+    "type": "null_query",
+    "question": "Considering the economic forecasts from a Bloomberg article and the diplomatic developments reported by The Korea Herald, which South Korean minister, identified by their initial, is at the center of negotiating trade agreements that could potentially influence the country's GDP growth projections for the next fiscal year?",
+    "gold_answer": "Insufficient information.",
+    "prediction": "Insufficient Information. The provided context does not mention any specific South Korean minister involved in trade negotiations that could influence the country's GDP growth projections for",
+    "correct": true,
+    "abstained": true,
+    "evidence_required": 0,
+    "evidence_hits": [],
+    "passages": []
+  },
+  {
+    "id": "q0818",
+    "type": "null_query",
+    "question": "Considering the environmental initiatives discussed in a New York Times article and the tourism statistics mentioned in a report by The Guardian, which letter represents the first initial of the mayor of Cancun who is overseeing the implementation of sustainable practices to address the ecological concerns raised by the increased number of visitors?",
+    "gold_answer": "Insufficient information.",
+    "prediction": "Insufficient Information. Neither the New York Times article nor The Guardian report provided information about the mayor of Cancun and their first initial.",
+    "correct": true,
+    "abstained": true,
+    "evidence_required": 0,
+    "evidence_hits": [],
+    "passages": []
+  },
+  {
+    "id": "q0311",
+    "type": "null_query",
+    "question": "Considering the information from an ESPN article detailing the UP Warriorz's performance in their inaugural match and a Cricbuzz report on their strategic player acquisitions, which player from the UP Warriorz, known for their all-round capabilities, scored a half-century in the first game and was also highlighted as a key signing by the team management?",
+    "gold_answer": "Insufficient information.",
+    "prediction": "Insufficient Information. Both sources do not provide specific details about a player from the UP Warriorz, known for their all-round capabilities, who scored a",
+    "correct": true,
+    "abstained": true,
+    "evidence_required": 0,
+    "evidence_hits": [],
+    "passages": []
+  },
+  {
+    "id": "q1444",
+    "type": "null_query",
+    "question": "Considering the information from a New York Times article discussing the new benefits of the American Express Platinum card and a Wall Street Journal report on the changes in the annual fee for the same card, which single letter represents both the starting character of the exclusive airport lounge that cardholders get access to and the first letter of the city where American Express's headquarters is located?",
+    "gold_answer": "Insufficient information.",
+    "prediction": "Insufficient Information. The provided context does not mention the name of the exclusive airport lounge or the city where American Express's headquarters are located.",
+    "correct": true,
+    "abstained": true,
+    "evidence_required": 0,
+    "evidence_hits": [],
+    "passages": []
+  },
+  {
+    "id": "q1384",
+    "type": "null_query",
+    "question": "Based on the information from a New York Times article discussing Power On's recent funding round and a Forbes article detailing Power On's strategic partnership with a major tech company, which letter represents both the first initial of Power On's CEO who led the funding round and the first initial of the tech company's CEO who finalized the partnership?",
+    "gold_answer": "Insufficient information.",
+    "prediction": "Insufficient Information. Both articles do not provide the first initials of the CEOs involved.",
+    "correct": true,
+    "abstained": true,
+    "evidence_required": 0,
+    "evidence_hits": [],
+    "passages": []
+  },
+  {
+    "id": "q0685",
+    "type": "null_query",
+    "question": "Considering Jeh Johnson's statements on cybersecurity in an article from The New York Times and his views on immigration reform discussed in a piece by The Washington Post, which government department did he lead that is central to both issues?",
+    "gold_answer": "Insufficient information.",
+    "prediction": "Homeland Security",
+    "correct": false,
+    "abstained": false,
+    "evidence_required": 0,
+    "evidence_hits": [],
+    "passages": []
+  },
+  {
+    "id": "q0143",
+    "type": "null_query",
+    "question": "Considering the information from an article by The Guardian and another by Forbes about Oleg Fomenko, which company did he found that is mentioned in both articles and also received significant investment from a major venture capital firm as reported by The Guardian?",
+    "gold_answer": "Insufficient information.",
+    "prediction": "Insufficient Information. Both The Guardian and Forbes articles about Oleg Fomenko do not mention the name of any specific company that he founded and received",
+    "correct": true,
+    "abstained": true,
+    "evidence_required": 0,
+    "evidence_hits": [],
+    "passages": []
+  },
+  {
+    "id": "q0456",
+    "type": "null_query",
+    "question": "Considering the updates on Azure's AI capabilities from a Bloomberg article and the expansion of Azure's data center regions as reported by Reuters, which single letter of the alphabet is the starting character for both the new AI feature announced and the name of the latest country to have an Azure data center announced?",
+    "gold_answer": "Insufficient information.",
+    "prediction": "Insufficient Information. Both the new AI feature announced and the name of the latest country to have an Azure data center announced are not specified in the provided context.",
+    "correct": true,
+    "abstained": true,
+    "evidence_required": 0,
+    "evidence_hits": [],
+    "passages": []
+  },
+  {
+    "id": "q2313",
+    "type": "null_query",
+    "question": "Based on the information from a Bloomberg article discussing Microsoft's latest strategic business move and a Wall Street Journal report on the company's financial performance in the last quarter, which division within Microsoft, represented by a single letter, is both central to the new strategy and was the top-performing revenue segment?",
+    "gold_answer": "Insufficient information.",
+    "prediction": "Insufficient Information. Both sources do not provide specific details about the division that is central to Microsoft's new strategy and was the top-performing revenue segment",
+    "correct": true,
+    "abstained": true,
+    "evidence_required": 0,
+    "evidence_hits": [],
+    "passages": []
+  },
+  {
+    "id": "q0471",
+    "type": "null_query",
+    "question": "Considering the information from an ESPN article detailing Sophie Devine's record-breaking fastest century in women's T20 cricket and a BBC report on her views about the mental health of athletes, which team does Sophie Devine captain that has a player holding such a record and is vocal about mental health awareness?",
+    "gold_answer": "Insufficient information.",
+    "prediction": "New Zealand White Ferns (Insufficient Information does not apply here as the team is known that Sophie Devine captains and is vocal about mental health awareness,",
+    "correct": true,
+    "abstained": true,
+    "evidence_required": 0,
+    "evidence_hits": [],
+    "passages": []
+  },
+  {
+    "id": "q0337",
+    "type": "null_query",
+    "question": "Considering the information from a Bloomberg article discussing Visa Inc.'s financial performance in the last quarter and a Reuters report on Visa Inc.'s strategic partnerships formed within the same period, which single letter represents the credit card network's stock symbol on the New York Stock Exchange?",
+    "gold_answer": "Insufficient information.",
+    "prediction": "V\n\n(Visa Inc.'s stock symbol on the New York Stock Exchange is \"V\")",
+    "correct": false,
+    "abstained": false,
+    "evidence_required": 0,
+    "evidence_hits": [],
+    "passages": []
+  },
+  {
+    "id": "q0137",
+    "type": "null_query",
+    "question": "Considering the information from a Times of India article detailing the infrastructure projects planned for the city and a Hindustan Times report on the environmental challenges faced by Greater Mumbai, which single letter represents both the initial of a key official overseeing the new metro project and the first letter of a rare species mentioned as being at risk due to urban expansion?",
+    "gold_answer": "Insufficient information.",
+    "prediction": "Insufficient Information. Both the Times of India article and the Hindustan Times report do not provide the name or initial of the key official overseeing the",
+    "correct": true,
+    "abstained": true,
+    "evidence_required": 0,
+    "evidence_hits": [],
+    "passages": []
+  },
+  {
+    "id": "q0024",
+    "type": "null_query",
+    "question": "Considering the economic forecasts from a Bloomberg article and the archaeological discoveries reported by Al Jazeera, which country in North Africa, expected to see a significant rise in GDP, also recently unveiled an ancient artifact believed to be from the reign of a pharaoh whose name begins with the letter \"T\"?",
+    "gold_answer": "Insufficient information.",
+    "prediction": "Insufficient Information. The provided context does not contain information about archaeological discoveries in North African countries and their corresponding pharaohs.",
+    "correct": true,
+    "abstained": true,
+    "evidence_required": 0,
+    "evidence_hits": [],
+    "passages": []
+  }
+]

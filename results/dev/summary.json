@@ -1,0 +1,355 @@
+{
+  "conditions": {
+    "baseline": {
+      "n": 120,
+      "accuracy": 0.375,
+      "accuracy_ci95": [
+        0.2833,
+        0.4667
+      ],
+      "accuracy_answerable": 0.4,
+      "accuracy_by_type": {
+        "inference_query": 0.8,
+        "comparison_query": 0.2667,
+        "temporal_query": 0.1333,
+        "null_query": 0.3
+      },
+      "evidence_recall": 0.5045,
+      "evidence_completeness": 0.2222,
+      "completeness_by_type": {
+        "inference_query": 0.2,
+        "comparison_query": 0.3333,
+        "temporal_query": 0.1333
+      },
+      "accuracy_when_complete": 0.4,
+      "accuracy_when_incomplete": 0.4,
+      "null_abstention": 0.3,
+      "false_abstention": 0.4,
+      "false_abstention_by_type": {
+        "inference_query": 0.0,
+        "comparison_query": 0.5333,
+        "temporal_query": 0.6667
+      }
+    },
+    "gold_in_context": {
+      "n": 90,
+      "accuracy": 0.4,
+      "accuracy_ci95": [
+        0.3,
+        0.5
+      ],
+      "accuracy_answerable": 0.4,
+      "accuracy_by_type": {
+        "inference_query": 0.8333,
+        "comparison_query": 0.2667,
+        "temporal_query": 0.1,
+        "null_query": null
+      },
+      "evidence_recall": 1.0,
+      "evidence_completeness": 1.0,
+      "completeness_by_type": {
+        "inference_query": 1.0,
+        "comparison_query": 1.0,
+        "temporal_query": 1.0
+      },
+      "accuracy_when_complete": 0.4,
+      "accuracy_when_incomplete": null,
+      "null_abstention": null,
+      "false_abstention": 0.3778,
+      "false_abstention_by_type": {
+        "inference_query": 0.0,
+        "comparison_query": 0.5,
+        "temporal_query": 0.6333
+      }
+    },
+    "improved": {
+      "n": 120,
+      "accuracy": 0.7167,
+      "accuracy_ci95": [
+        0.6333,
+        0.8
+      ],
+      "accuracy_answerable": 0.6778,
+      "accuracy_by_type": {
+        "inference_query": 0.8333,
+        "comparison_query": 0.6667,
+        "temporal_query": 0.5333,
+        "null_query": 0.8333
+      },
+      "evidence_recall": 0.6091,
+      "evidence_completeness": 0.3444,
+      "completeness_by_type": {
+        "inference_query": 0.3,
+        "comparison_query": 0.4667,
+        "temporal_query": 0.2667
+      },
+      "accuracy_when_complete": 0.7097,
+      "accuracy_when_incomplete": 0.661,
+      "null_abstention": 0.8333,
+      "false_abstention": 0.1222,
+      "false_abstention_by_type": {
+        "inference_query": 0.0333,
+        "comparison_query": 0.1667,
+        "temporal_query": 0.1667
+      }
+    },
+    "no_context": {
+      "n": 120,
+      "accuracy": 0.3917,
+      "accuracy_ci95": [
+        0.3,
+        0.4833
+      ],
+      "accuracy_answerable": 0.2444,
+      "accuracy_by_type": {
+        "inference_query": 0.6,
+        "comparison_query": 0.1333,
+        "temporal_query": 0.0,
+        "null_query": 0.8333
+      },
+      "evidence_recall": 0.0,
+      "evidence_completeness": 0.0,
+      "completeness_by_type": {
+        "inference_query": 0.0,
+        "comparison_query": 0.0,
+        "temporal_query": 0.0
+      },
+      "accuracy_when_complete": null,
+      "accuracy_when_incomplete": 0.2444,
+      "null_abstention": 0.8333,
+      "false_abstention": 0.6222,
+      "false_abstention_by_type": {
+        "inference_query": 0.0667,
+        "comparison_query": 0.8,
+        "temporal_query": 1.0
+      }
+    },
+    "oracle": {
+      "n": 90,
+      "accuracy": 0.5,
+      "accuracy_ci95": [
+        0.4,
+        0.6
+      ],
+      "accuracy_answerable": 0.5,
+      "accuracy_by_type": {
+        "inference_query": 0.9667,
+        "comparison_query": 0.3667,
+        "temporal_query": 0.1667,
+        "null_query": null
+      },
+      "evidence_recall": 1.0,
+      "evidence_completeness": 1.0,
+      "completeness_by_type": {
+        "inference_query": 1.0,
+        "comparison_query": 1.0,
+        "temporal_query": 1.0
+      },
+      "accuracy_when_complete": 0.5,
+      "accuracy_when_incomplete": null,
+      "null_abstention": null,
+      "false_abstention": 0.4111,
+      "false_abstention_by_type": {
+        "inference_query": 0.0,
+        "comparison_query": 0.5,
+        "temporal_query": 0.7333
+      }
+    },
+    "oracle_evidence_check": {
+      "n": 90,
+      "accuracy": 0.6889,
+      "accuracy_ci95": [
+        0.5889,
+        0.7778
+      ],
+      "accuracy_answerable": 0.6889,
+      "accuracy_by_type": {
+        "inference_query": 0.9667,
+        "comparison_query": 0.7,
+        "temporal_query": 0.4,
+        "null_query": null
+      },
+      "evidence_recall": 1.0,
+      "evidence_completeness": 1.0,
+      "completeness_by_type": {
+        "inference_query": 1.0,
+        "comparison_query": 1.0,
+        "temporal_query": 1.0
+      },
+      "accuracy_when_complete": 0.6889,
+      "accuracy_when_incomplete": null,
+      "null_abstention": null,
+      "false_abstention": 0.1222,
+      "false_abstention_by_type": {
+        "inference_query": 0.0,
+        "comparison_query": 0.0667,
+        "temporal_query": 0.3
+      }
+    }
+  },
+  "paired": {
+    "baseline -> oracle": {
+      "n": 90,
+      "gained": 12,
+      "lost": 3,
+      "difference": 0.1,
+      "difference_ci95": [
+        0.0222,
+        0.1778
+      ],
+      "mcnemar_p": 0.03516
+    },
+    "baseline -> gold_in_context": {
+      "n": 90,
+      "gained": 2,
+      "lost": 2,
+      "difference": 0.0,
+      "difference_ci95": [
+        -0.0444,
+        0.0444
+      ],
+      "mcnemar_p": 1.0
+    },
+    "gold_in_context -> oracle": {
+      "n": 90,
+      "gained": 11,
+      "lost": 2,
+      "difference": 0.1,
+      "difference_ci95": [
+        0.0222,
+        0.1778
+      ],
+      "mcnemar_p": 0.02246
+    },
+    "baseline -> improved": {
+      "n": 120,
+      "gained": 48,
+      "lost": 7,
+      "difference": 0.3417,
+      "difference_ci95": [
+        0.2333,
+        0.45
+      ],
+      "mcnemar_p": 0.0
+    },
+    "oracle -> oracle_evidence_check": {
+      "n": 90,
+      "gained": 20,
+      "lost": 3,
+      "difference": 0.1889,
+      "difference_ci95": [
+        0.0889,
+        0.2889
+      ],
+      "mcnemar_p": 0.00049
+    }
+  },
+  "paired_answerable": {
+    "baseline -> oracle": {
+      "n": 90,
+      "gained": 12,
+      "lost": 3,
+      "difference": 0.1,
+      "difference_ci95": [
+        0.0222,
+        0.1778
+      ],
+      "mcnemar_p": 0.03516
+    },
+    "baseline -> gold_in_context": {
+      "n": 90,
+      "gained": 2,
+      "lost": 2,
+      "difference": 0.0,
+      "difference_ci95": [
+        -0.0444,
+        0.0444
+      ],
+      "mcnemar_p": 1.0
+    },
+    "gold_in_context -> oracle": {
+      "n": 90,
+      "gained": 11,
+      "lost": 2,
+      "difference": 0.1,
+      "difference_ci95": [
+        0.0222,
+        0.1778
+      ],
+      "mcnemar_p": 0.02246
+    },
+    "baseline -> improved": {
+      "n": 90,
+      "gained": 32,
+      "lost": 7,
+      "difference": 0.2778,
+      "difference_ci95": [
+        0.1556,
+        0.4
+      ],
+      "mcnemar_p": 7e-05
+    },
+    "oracle -> oracle_evidence_check": {
+      "n": 90,
+      "gained": 20,
+      "lost": 3,
+      "difference": 0.1889,
+      "difference_ci95": [
+        0.0889,
+        0.2889
+      ],
+      "mcnemar_p": 0.00049
+    }
+  },
+  "paired_null": {
+    "baseline -> improved": {
+      "n": 30,
+      "gained": 16,
+      "lost": 0,
+      "difference": 0.5333,
+      "difference_ci95": [
+        0.3667,
+        0.7
+      ],
+      "mcnemar_p": 3e-05
+    }
+  },
+  "failures": {
+    "total": 75,
+    "by_category": {
+      "retrieval": 2,
+      "interaction": 10,
+      "generation": 42,
+      "unsupported answer": 21
+    },
+    "by_type": {
+      "inference_query": {
+        "retrieval": 2,
+        "interaction": 4
+      },
+      "comparison_query": {
+        "generation": 18,
+        "interaction": 4
+      },
+      "temporal_query": {
+        "interaction": 2,
+        "generation": 24
+      },
+      "null_query": {
+        "unsupported answer": 21
+      }
+    },
+    "fixed_by_category": {
+      "interaction": 9,
+      "retrieval": 1,
+      "generation": 22,
+      "unsupported answer": 16
+    },
+    "incomplete_evidence": {
+      "retrieval": 2,
+      "interaction": 7,
+      "generation": 33,
+      "unsupported answer": 21
+    }
+  }
+}

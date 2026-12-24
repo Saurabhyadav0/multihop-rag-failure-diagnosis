@@ -1,0 +1,147 @@
+"""Compute metrics, paired tests and failure attribution from the question-level results."""
+import argparse
+import csv
+from collections import Counter
+
+import numpy as np
+from scipy.stats import binomtest
+
+from common import CONFIG, RESULTS, TYPES, read_json, write_json
+
+ANSWERABLE = TYPES[:3]
+
+
+def mean(values):
+    values = list(values)
+    return round(float(np.mean(values)), 4) if values else None
+
+
+def interval(values, draws=10000):
+    values = np.array(list(values), dtype=float)
+    rng = np.random.default_rng(CONFIG["seed"])
+    samples = values[rng.integers(0, len(values), (draws, len(values)))].mean(axis=1)
+    return [round(float(x), 4) for x in np.percentile(samples, [2.5, 97.5])]
+
+
+def complete(row):
+    return bool(row["evidence_hits"]) and all(row["evidence_hits"])
+
+
+def summarize(rows):
+    answerable = [r for r in rows if r["type"] in ANSWERABLE]
+    null = [r for r in rows if r["type"] == "null_query"]
+    required = sum(r["evidence_required"] for r in answerable)
+    return {
+        "n": len(rows),
+        "accuracy": mean(r["correct"] for r in rows),
+        "accuracy_ci95": interval(r["correct"] for r in rows),
+        "accuracy_answerable": mean(r["correct"] for r in answerable),
+        "accuracy_by_type": {t: mean(r["correct"] for r in rows if r["type"] == t) for t in TYPES},
+        "evidence_recall": round(sum(sum(r["evidence_hits"]) for r in answerable) / required, 4),
+        "evidence_completeness": mean(complete(r) for r in answerable),
+        "completeness_by_type": {t: mean(complete(r) for r in answerable if r["type"] == t) for t in ANSWERABLE},
+        "accuracy_when_complete": mean(r["correct"] for r in answerable if complete(r)),
+        "accuracy_when_incomplete": mean(r["correct"] for r in answerable if not complete(r)),
+        "null_abstention": mean(r["abstained"] for r in null),
+        "false_abstention": mean(r["abstained"] for r in answerable),
+        "false_abstention_by_type": {t: mean(r["abstained"] for r in answerable if r["type"] == t) for t in ANSWERABLE},
+    }
+
+
+def paired(first, second):
+    a, b = ({r["id"]: r["correct"] for r in rows} for rows in (first, second))
+    ids = sorted(a.keys() & b.keys())
+    gained = sum(b[i] and not a[i] for i in ids)
+    lost = sum(a[i] and not b[i] for i in ids)
+    p = binomtest(gained, gained + lost, 0.5).pvalue if gained + lost else 1.0
+    delta = [b[i] - a[i] for i in ids]
+    return {"n": len(ids), "gained": gained, "lost": lost, "difference": mean(delta),
+            "difference_ci95": interval(delta), "mcnemar_p": round(float(p), 5)}
+
+
+def attribute(row, oracle, gold_in_context):
+    """Name the first repair that turns a wrong baseline answer into a correct one."""
+    if row["type"] == "null_query":
+        return "unsupported answer"
+    if not oracle[row["id"]]["correct"]:
+        return "generation"
+    if gold_in_context[row["id"]]["correct"]:
+        return "retrieval"
+    return "interaction"
+
+
+def failure_table(results):
+    oracle = {r["id"]: r for r in results["oracle"]}
+    in_context = {r["id"]: r for r in results["gold_in_context"]}
+    rows = []
+    improved = {r["id"]: r for r in results["improved"]}
+    for r in results["baseline"]:
+        if r["correct"]:
+            continue
+        rows.append({
+            "id": r["id"], "type": r["type"], "category": attribute(r, oracle, in_context),
+            "evidence_complete": complete(r), "abstained": r["abstained"],
+            "gold_answer": r["gold_answer"], "baseline": r["prediction"],
+            "oracle": oracle[r["id"]]["prediction"] if r["id"] in oracle else None,
+            "gold_in_context": in_context[r["id"]]["prediction"] if r["id"] in in_context else None,
+            "improved": improved[r["id"]]["prediction"],
+            "fixed_by_improved": improved[r["id"]]["correct"],
+        })
+    return rows
+
+
+def export_csv(results, path):
+    with open(path, "w", newline="") as handle:
+        writer = csv.writer(handle)
+        writer.writerow(["condition", "id", "type", "question", "gold_answer", "prediction", "correct", "abstained",
+                         "evidence_required", "evidence_retrieved", "evidence_complete", "retrieved_chunks"])
+        for condition, rows in results.items():
+            for r in rows:
+                writer.writerow([condition, r["id"], r["type"], r["question"], r["gold_answer"], r["prediction"],
+                                 r["correct"], r["abstained"], r["evidence_required"], sum(r["evidence_hits"]),
+                                 complete(r), " ".join(p["id"] for p in r["passages"])])
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--split", choices=["dev", "eval"], required=True)
+    split = parser.parse_args().split
+    folder = RESULTS / split
+    results = {p.stem: read_json(p) for p in sorted((folder / "conditions").glob("*.json"))}
+    failures = failure_table(results)
+    pairs = [("baseline", "oracle"), ("baseline", "gold_in_context"), ("gold_in_context", "oracle"),
+             ("baseline", "decomposition_only"), ("baseline", "evidence_check_only"), ("baseline", "improved"),
+             ("evidence_check_only", "improved"), ("oracle", "oracle_evidence_check"),
+             ("gold_removed", "gold_removed_evidence_check")]
+    summary = {
+        "conditions": {name: summarize(rows) for name, rows in results.items()},
+        "paired": {f"{a} -> {b}": paired(results[a], results[b]) for a, b in pairs if a in results and b in results},
+        "paired_answerable": {
+            f"{a} -> {b}": paired(*[[r for r in results[c] if r["type"] in ANSWERABLE] for c in (a, b)])
+            for a, b in pairs if a in results and b in results},
+        "paired_null": {
+            f"{a} -> {b}": paired(*[[r for r in results[c] if r["type"] == "null_query"] for c in (a, b)])
+            for a, b in pairs[3:7] if a in results and b in results},
+        "failures": {
+            "total": len(failures),
+            "by_category": dict(Counter(f["category"] for f in failures)),
+            "by_type": {t: dict(Counter(f["category"] for f in failures if f["type"] == t)) for t in TYPES},
+            "fixed_by_category": dict(Counter(f["category"] for f in failures if f["fixed_by_improved"])),
+            "incomplete_evidence": dict(Counter(f["category"] for f in failures if not f["evidence_complete"])),
+        },
+    }
+    write_json(folder / "summary.json", summary)
+    write_json(folder / "failures.json", failures)
+    export_csv(results, folder / "question_level_results.csv")
+    for name, s in summary["conditions"].items():
+        print(f"{name:28s} acc {s['accuracy']:.3f} {s['accuracy_ci95']} types {list(s['accuracy_by_type'].values())} "
+              f"R {s['evidence_recall']} C {s['evidence_completeness']} null-abst {s['null_abstention']} "
+              f"false-abst {s['false_abstention']}")
+    for key in ("paired", "paired_answerable", "paired_null"):
+        for name, row in summary[key].items():
+            print(key, name, row)
+    print(summary["failures"])
+
+
+if __name__ == "__main__":
+    main()

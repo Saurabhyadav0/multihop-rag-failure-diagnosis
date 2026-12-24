@@ -1,0 +1,2472 @@
+[
+  {
+    "id": "q0390",
+    "type": "inference_query",
+    "question": "Which company, having faced a legal defeat as reported by TechCrunch, also underwent a period of intense labor as described by Polygon, and is now reducing its workforce by 16% according to another report by TechCrunch, while simultaneously casting itself as the underdog in a separate legal confrontation covered by The Verge?",
+    "answer": "Epic Games",
+    "evidence": [
+      {
+        "fact": "Epic, meanwhile, lost its antitrust battle with Apple and is now asking the Supreme Court to weigh in.",
+        "title": "What to know about Fortnite maker Epic Games’ antitrust battle with Google, starting today",
+        "source": "TechCrunch",
+        "date": "2023-11-06",
+        "url": "https://techcrunch.com/2023/11/06/what-to-know-about-fortnite-maker-epic-games-antitrust-battle-with-google-starting-today/"
+      },
+      {
+        "fact": "As Fortnite took off, developers at Epic Games said that they experienced months of crunch that required 70-to-100-hour weeks to produce that industry-shaping content despite the publisher’s deep pockets.",
+        "title": "Can anyone survive Fortnite as a job?",
+        "source": "Polygon",
+        "date": "2023-10-19",
+        "url": "https://www.polygon.com/23920138/twitch-streamer-fortnite-tfue-pokimane-burnout"
+      },
+      {
+        "fact": "Announced on September 28 that the Fortnite maker is laying off 16% of its workforce, amounting to 870 people.",
+        "title": "A comprehensive list of 2023 tech layoffs",
+        "source": "TechCrunch",
+        "date": "2023-09-28",
+        "url": "https://techcrunch.com/2023/09/28/tech-layoffs-2023-list/"
+      },
+      {
+        "fact": "Because while Google spent most of its first day attempting to explain complicated ins and outs of business, Epic was able to paint a black-and-white picture of good and evil with itself as the clear underdog.",
+        "title": "The Epic v. Google trial may come down to simple v. complicated",
+        "source": "The Verge",
+        "date": "2023-11-07",
+        "url": "https://www.theverge.com/2023/11/7/23949849/epic-google-trial-day-one-recap-summary"
+      }
+    ]
+  },
+  {
+    "id": "q0793",
+    "type": "inference_query",
+    "question": "Which organization, reported by 'The Roar | Sports Writers Blog', is attempting to centralize Super Rugby's high-performance programs, is supported by franchises for a potential coaching appointment, and is being urged to reinstate annual funding to these franchises?",
+    "answer": "Rugby Australia",
+    "evidence": [
+      {
+        "fact": "He will also be tasked with “integrating” the programs, with RA trying to centralise all of the Super Rugby’s high-performance programs.",
+        "title": "RA set to announce local as high-performance director – and how it could help land Schmidt as Wallabies coach",
+        "source": "The Roar | Sports Writers Blog",
+        "date": "2023-12-11",
+        "url": "https://www.theroar.com.au/2023/12/12/ra-set-to-announce-local-as-high-performance-director-and-how-it-could-help-land-schmidt-as-wallabies-coach/"
+      },
+      {
+        "fact": "Should RA move on him, Schmidt’s backing would be largely supported by the Super Rugby franchises, with several sources telling The Roar that the experienced coach is exactly the type of person the Wallabies need.",
+        "title": "RA set to announce local as high-performance director – and how it could help land Schmidt as Wallabies coach",
+        "source": "The Roar | Sports Writers Blog",
+        "date": "2023-12-11",
+        "url": "https://www.theroar.com.au/2023/12/12/ra-set-to-announce-local-as-high-performance-director-and-how-it-could-help-land-schmidt-as-wallabies-coach/"
+      },
+      {
+        "fact": "The QRU has also expressed their desire for Rugby Australia to reinstate the annual $1.7 million in funding to each of the Super Rugby franchises that was withdrawn following the Covid pandemic to help keep the game afloat.",
+        "title": "‘Right people in right roles’: QRU breaks silence on RA’s reform hopes, backs review into Wallabies’ RWC flop",
+        "source": "The Roar | Sports Writers Blog",
+        "date": "2023-10-10",
+        "url": "https://www.theroar.com.au/2023/10/11/right-people-in-right-roles-qru-breaks-silence-on-ras-reform-hopes-backs-review-into-wallabies-rwc-flop/"
+      }
+    ]
+  },
+  {
+    "id": "q0060",
+    "type": "inference_query",
+    "question": "Which player, known for influencing Argentina's forward line with a youth movement including Julian Alvarez and Alejandro Garnacho, recently returned to play for Inter Miami and is expected to participate in their match after a period of injury, according to reports from Sporting News?",
+    "answer": "Lionel Messi",
+    "evidence": [
+      {
+        "fact": "Messi, who had missed the last four games due to injury, returned to play 35 minutes off the bench, but by the time he stepped on the pitch, Inter Miami’s early dominance in the match had come and gone.",
+        "title": "Inter Miami vs FC Cincinnati live score, result, updates, highlights with Lionel Messi's MLS playoffs on line",
+        "source": "Sporting News",
+        "date": "2023-10-07",
+        "url": "https://www.sportingnews.com/us/soccer/news/inter-miami-vs-fc-cincinnati-live-score-result-highlights-mls/6288f57a14a413f02512e266"
+      },
+      {
+        "fact": "2 hours to kickoff: A report from well-connected Argentine journalist Gaston Edul last night indicated that Inter Miami are likely to have Lionel Messi back for this match in some capacity.",
+        "title": "Inter Miami vs FC Cincinnati live score, result, updates, highlights with Lionel Messi's MLS playoffs on line",
+        "source": "Sporting News",
+        "date": "2023-10-07",
+        "url": "https://www.sportingnews.com/us/soccer/news/inter-miami-vs-fc-cincinnati-live-score-result-highlights-mls/6288f57a14a413f02512e266"
+      },
+      {
+        "fact": "He is helping to usher in a youth movement up front for Argentina, with Julian Alvarez and Alejandro Garnacho considered the future of the forward line.",
+        "title": "Watch Argentina vs Paraguay live stream, TV channel, lineups, betting odds for World Cup qualifying match",
+        "source": "Sporting News",
+        "date": "2023-10-12",
+        "url": "https://www.sportingnews.com/us/soccer/news/watch-argentina-vs-paraguay-stream-tv-lineups-odds-qualifying/9852101b5448230da880d549"
+      }
+    ]
+  },
+  {
+    "id": "q1855",
+    "type": "inference_query",
+    "question": "Which two individuals, linked by rumors of a romance according to CBSSports.com and The Independent - Life and Style, involve a pop star who appreciates being pursued and was also seen cheering from the box seats at Arrowhead Stadium?",
+    "answer": "Taylor Swift and Travis Kelce",
+    "evidence": [
+      {
+        "fact": "\"Taylor Swift likes that Travis Kelce 'pursued her' and the two are having a 'great time getting to know each other,'\" a source told Entertainment Tonight.",
+        "title": "Taylor Swift-Travis Kelce timeline: Everything to know about rumored romance between pop star, Chiefs TE",
+        "source": "CBSSports.com",
+        "date": "2023-10-12",
+        "url": "https://www.cbssports.com/nfl/news/taylor-swift-travis-kelce-timeline-everything-to-know-about-rumored-romance-between-pop-star-chiefs-te/"
+      },
+      {
+        "fact": "The post came after Swift was seen enthusiastically cheering him on in the box seats at Arrowhead Stadium, fuelling speculation that she and the athlete are dating.",
+        "title": "Fans spot Travis Kelce wearing Taylor Swift-themed friendship bracelet before she attended his game",
+        "source": "The Independent - Life and Style",
+        "date": "2023-09-26",
+        "url": "https://www.independent.co.uk/life-style/travis-kelce-taylor-swift-friendship-bracelet-b2419065.html"
+      }
+    ]
+  },
+  {
+    "id": "q1305",
+    "type": "inference_query",
+    "question": "Which platform is at the center of discussions about the ethical use of AI-driven voice replication for artists, the debate over \"reaction\" content monetization, the investment in AI technology to combat copyright and trademark abuse, and is also the most used app by kids overnight according to a study reported by sources including Music Business Worldwide, Polygon, and FOX News - Health?",
+    "answer": "YouTube",
+    "evidence": [
+      {
+        "fact": "During this period of discussion, YouTube has made a number of positive announcements regarding the biggest issue for any rightsholder regarding AI-driven voice replication of artists: their ability to police it.",
+        "title": "Sony Music’s artists aren’t involved in YouTube’s new voice-cloning AI experiment. Not unrelated: Google’s recent filing with the US Copyright Office.",
+        "source": "Music Business Worldwide",
+        "date": "2023-11-23",
+        "url": "https://www.musicbusinessworldwide.com/sony-musics-artists-arent-involved-in-youtubes-new-cloned-voice-ai-experiment-not-unrelated-googles-recent-filing-with-the-us-copyright-office/"
+      },
+      {
+        "fact": "The debate over “reaction” content on YouTube has been brewing for years, but a recent incident between two creators has refueled the urgency of the conversation.",
+        "title": "YouTube demonetizes popular content creator SSSniperwolf after doxxing accusations",
+        "source": "Polygon",
+        "date": "2023-10-25",
+        "url": "https://www.polygon.com/23930845/sssniperwolf-jacksfilms-doxxing-accusations-youtube-reaction-content-explained"
+      },
+      {
+        "fact": "They promised “invest[ment] in the AI-powered technology” that, amongst other things, would help YouTube “protect our community of viewers, creators, artists and songwriters… [from] trademark and copyright abuse” .",
+        "title": "Sony Music’s artists aren’t involved in YouTube’s new voice-cloning AI experiment. Not unrelated: Google’s recent filing with the US Copyright Office.",
+        "source": "Music Business Worldwide",
+        "date": "2023-11-23",
+        "url": "https://www.musicbusinessworldwide.com/sony-musics-artists-arent-involved-in-youtubes-new-cloned-voice-ai-experiment-not-unrelated-googles-recent-filing-with-the-us-copyright-office/"
+      },
+      {
+        "fact": "Overnight phone use was primarily spent engaging with the same media, although YouTube appeared to be the longest-running app because videos were often left playing during the night.",
+        "title": "Cell phone shocker as 97% of kids use their device during school hours and beyond, says study",
+        "source": "FOX News - Health",
+        "date": "2023-10-01",
+        "url": "https://www.foxnews.com/health/cell-phone-shocker-97-percent-kids-use-device-during-school-hours-beyond-study"
+      }
+    ]
+  },
+  {
+    "id": "q1897",
+    "type": "inference_query",
+    "question": "Which organization, discussed in articles from 'The Roar | Sports Writers Blog', is likely to receive support from Super Rugby franchises for a potential coaching appointment and is also being encouraged to reinstate annual funding of $1.7 million to these franchises?",
+    "answer": "Rugby Australia",
+    "evidence": [
+      {
+        "fact": "Should RA move on him, Schmidt’s backing would be largely supported by the Super Rugby franchises, with several sources telling The Roar that the experienced coach is exactly the type of person the Wallabies need.",
+        "title": "RA set to announce local as high-performance director – and how it could help land Schmidt as Wallabies coach",
+        "source": "The Roar | Sports Writers Blog",
+        "date": "2023-12-11",
+        "url": "https://www.theroar.com.au/2023/12/12/ra-set-to-announce-local-as-high-performance-director-and-how-it-could-help-land-schmidt-as-wallabies-coach/"
+      },
+      {
+        "fact": "The QRU has also expressed their desire for Rugby Australia to reinstate the annual $1.7 million in funding to each of the Super Rugby franchises that was withdrawn following the Covid pandemic to help keep the game afloat.",
+        "title": "‘Right people in right roles’: QRU breaks silence on RA’s reform hopes, backs review into Wallabies’ RWC flop",
+        "source": "The Roar | Sports Writers Blog",
+        "date": "2023-10-10",
+        "url": "https://www.theroar.com.au/2023/10/11/right-people-in-right-roles-qru-breaks-silence-on-ras-reform-hopes-backs-review-into-wallabies-rwc-flop/"
+      }
+    ]
+  },
+  {
+    "id": "q1207",
+    "type": "inference_query",
+    "question": "What company, covered by TechCrunch, has reported a 38% decrease in the rate of sexual assault on its app between its first and second safety reports, while also facing criticism for inadequate background checks designed for quick driver sign-up, and despite being aware of sexual assaults by its drivers since 2014, has still managed to generate substantial profitability with $394 million in operating income and $219 million in net income in the third quarter?",
+    "answer": "Uber",
+    "evidence": [
+      {
+        "fact": "The ride-hail company claims that the rate of sexual assault reported on the app decreased 38% between its first and second reports.",
+        "title": "Uber sexual assault survivors call for in-car cameras, tech upgrades",
+        "source": "TechCrunch",
+        "date": "2023-10-13",
+        "url": "https://techcrunch.com/2023/10/13/uber-sexual-assault-survivors-call-for-in-car-cameras-tech-upgrades/"
+      },
+      {
+        "fact": "The survivors in the joined lawsuit also allege that Uber’s “fast and shallow background checks” are substandard and designed to make it as easy as possible for drivers to sign up quickly.",
+        "title": "Uber sexual assault survivors call for in-car cameras, tech upgrades",
+        "source": "TechCrunch",
+        "date": "2023-10-13",
+        "url": "https://techcrunch.com/2023/10/13/uber-sexual-assault-survivors-call-for-in-car-cameras-tech-upgrades/"
+      },
+      {
+        "fact": "Uber has attempted to address sexual assaults by drivers — which the lawsuits claim Uber has known about since 2014 — through new safety features in its app, like a 911 button and the ability to share location with a friend.",
+        "title": "Uber sexual assault survivors call for in-car cameras, tech upgrades",
+        "source": "TechCrunch",
+        "date": "2023-10-13",
+        "url": "https://techcrunch.com/2023/10/13/uber-sexual-assault-survivors-call-for-in-car-cameras-tech-upgrades/"
+      },
+      {
+        "fact": "In the third quarter, Uber generated $394 million in operating income and $219 million worth of net income.",
+        "title": "Uber’s Q3 numbers include impressive profitability gains, slower-than-expected growth",
+        "source": "TechCrunch",
+        "date": "2023-11-07",
+        "url": "https://techcrunch.com/2023/11/07/ubers-q3-numbers-profitability-gains/"
+      }
+    ]
+  },
+  {
+    "id": "q1449",
+    "type": "inference_query",
+    "question": "Which two public figures, linked by rumors of a romance covered by 'CBSSports.com' and 'The Independent - Life and Style', have been seen enjoying time together and showing affection, with one being spotted wearing a themed bracelet and the other cheering enthusiastically from box seats at a sporting event?",
+    "answer": "Taylor Swift and Travis Kelce",
+    "evidence": [
+      {
+        "fact": "\"Taylor Swift likes that Travis Kelce 'pursued her' and the two are having a 'great time getting to know each other,'\" a source told Entertainment Tonight.",
+        "title": "Taylor Swift-Travis Kelce timeline: Everything to know about rumored romance between pop star, Chiefs TE",
+        "source": "CBSSports.com",
+        "date": "2023-10-12",
+        "url": "https://www.cbssports.com/nfl/news/taylor-swift-travis-kelce-timeline-everything-to-know-about-rumored-romance-between-pop-star-chiefs-te/"
+      },
+      {
+        "fact": "In the picture, Swift could be seen standing next to Kelce, reaching to kiss his cheek.",
+        "title": "Travis Kelce faces backlash after comments about ‘finding a breeder’ resurface amid Taylor Swift romance",
+        "source": "The Independent - Life and Style",
+        "date": "2023-10-30",
+        "url": "https://www.independent.co.uk/life-style/travis-kelce-taylor-swift-children-b2438558.html"
+      },
+      {
+        "fact": "The post came after Swift was seen enthusiastically cheering him on in the box seats at Arrowhead Stadium, fuelling speculation that she and the athlete are dating.",
+        "title": "Fans spot Travis Kelce wearing Taylor Swift-themed friendship bracelet before she attended his game",
+        "source": "The Independent - Life and Style",
+        "date": "2023-09-26",
+        "url": "https://www.independent.co.uk/life-style/travis-kelce-taylor-swift-friendship-bracelet-b2419065.html"
+      }
+    ]
+  },
+  {
+    "id": "q0142",
+    "type": "inference_query",
+    "question": "Who is the individual targeted by Attorney General Letitia James for penalties and a business ban in New York, who also allegedly inflated the value of his Manhattan apartment, as reported by both Fortune and The Age, to conceal the diminished valuation of another one of his properties?",
+    "answer": "Donald Trump",
+    "evidence": [
+      {
+        "fact": "James is seeking $250 million in penalties and a ban on Trump doing business in New York, his home state.",
+        "title": "Donald Trump defrauded banks with 'fantasy' to build his real estate empire, judge rules in a major repudiation against the former president",
+        "source": "Fortune",
+        "date": "2023-09-26",
+        "url": "https://fortune.com/2023/09/26/donald-trump-fraud-banks-insurers-real-estate-judge-new-york/"
+      },
+      {
+        "fact": "No apartment in New York City has ever sold for close to that amount, James said.",
+        "title": "Donald Trump defrauded banks with 'fantasy' to build his real estate empire, judge rules in a major repudiation against the former president",
+        "source": "Fortune",
+        "date": "2023-09-26",
+        "url": "https://fortune.com/2023/09/26/donald-trump-fraud-banks-insurers-real-estate-judge-new-york/"
+      },
+      {
+        "fact": "The prosecution argues that was to mask a drop in the value of one of his other properties.",
+        "title": "The $777 million surprise: Donald Trump is getting richer",
+        "source": "The Age",
+        "date": "2023-11-07",
+        "url": "https://www.theage.com.au/business/companies/the-777-million-surprise-donald-trump-is-getting-richer-20231108-p5eicf.html?ref=rss&utm_medium=rss&utm_source=rss_business"
+      }
+    ]
+  },
+  {
+    "id": "q2216",
+    "type": "inference_query",
+    "question": "Which company, known for introducing various mobility options in Fortnite and portrayed as the underdog in a legal battle against Google, has faced layoffs affecting 16% of its workforce and lost an antitrust case, as reported by both TechCrunch and The Verge?",
+    "answer": "Epic Games",
+    "evidence": [
+      {
+        "fact": "Epic, meanwhile, lost its antitrust battle with Apple and is now asking the Supreme Court to weigh in.",
+        "title": "What to know about Fortnite maker Epic Games’ antitrust battle with Google, starting today",
+        "source": "TechCrunch",
+        "date": "2023-11-06",
+        "url": "https://techcrunch.com/2023/11/06/what-to-know-about-fortnite-maker-epic-games-antitrust-battle-with-google-starting-today/"
+      },
+      {
+        "fact": "In recent years, Epic has sprinkled all sorts of zany mobility options onto its map, letting players fall through the sky, pilot biplanes or (our personal preference) roll in a giant hamster ball to get around faster.",
+        "title": "Fortnite is the latest game to entice players with a portal to the past",
+        "source": "TechCrunch",
+        "date": "2023-10-30",
+        "url": "https://techcrunch.com/2023/10/30/fortnite-is-the-latest-game-to-entice-players-with-a-portal-to-the-past/"
+      },
+      {
+        "fact": "Announced on September 28 that the Fortnite maker is laying off 16% of its workforce, amounting to 870 people.",
+        "title": "A comprehensive list of 2023 tech layoffs",
+        "source": "TechCrunch",
+        "date": "2023-09-28",
+        "url": "https://techcrunch.com/2023/09/28/tech-layoffs-2023-list/"
+      },
+      {
+        "fact": "Because while Google spent most of its first day attempting to explain complicated ins and outs of business, Epic was able to paint a black-and-white picture of good and evil with itself as the clear underdog.",
+        "title": "The Epic v. Google trial may come down to simple v. complicated",
+        "source": "The Verge",
+        "date": "2023-11-07",
+        "url": "https://www.theverge.com/2023/11/7/23949849/epic-google-trial-day-one-recap-summary"
+      }
+    ]
+  },
+  {
+    "id": "q0335",
+    "type": "inference_query",
+    "question": "Which football club, recently discussed in articles by The New York Times, The Guardian, and Sky Sports, experienced a home defeat in the Premier League, has a player named Reece James who may undergo a late fitness check, and is expanding its U.S. presence under Todd Boehly's co-ownership?",
+    "answer": "Chelsea",
+    "evidence": [
+      {
+        "fact": "Under American Todd Boehly’s co-ownership, expanding Chelsea’s profile and reach in the U.S. would make sense, especially with USWNT internationals Catarina Macario and Mia Fishel playing their club football there — and CBS Sports holding WSL rights.",
+        "title": "How U.S. Women’s Soccer Team Lured Emma Hayes Away From Chelsea",
+        "source": "The New York Times",
+        "date": "2023-11-15",
+        "url": "https://theathletic.com/5061878/2023/11/14/uswnt-emma-hayes-hire-chelsea/"
+      },
+      {
+        "fact": "It was 24 September, Chelsea’s second home Premier League defeat on the spin after the one against Nottingham Forest and they were booed off again.",
+        "title": "Pochettino looks past James mistake and stakes future on his ‘Chelsea DNA’",
+        "source": "The Guardian",
+        "date": "2023-10-20",
+        "url": "https://www.theguardian.com/football/2023/oct/20/pochettino-reece-james-mistake-future-chelsea-dna-arsenal"
+      },
+      {
+        "fact": "Late checks will be made on the fitness of Reece James, Axel Disasi and Nicolas Jackson, while Benoit Badiashile could return from a long-term injury.",
+        "title": "Arteta reveals Pochettino influence on his career | Poch: He is family",
+        "source": "Sky Sports",
+        "date": "2023-10-20",
+        "url": "https://www.skysports.com/football/news/11095/12988292/chelsea-vs-arsenal-mauricio-pochettino-and-mikel-arteta-on-their-close-connection-since-psg-playing-days-ahead-of-london-derby"
+      }
+    ]
+  },
+  {
+    "id": "q0068",
+    "type": "inference_query",
+    "question": "What is the name of the company that was discussed on TechCrunch for removing AI-created songs and introducing an AI-powered DJ feature, and was also mentioned on The Verge for achieving its first operating profit in a year, leading to a significant rise in its stock value?",
+    "answer": "Spotify",
+    "evidence": [
+      {
+        "fact": "Spotify erased thousands of AI-crafted songs from its platform but also recently globally launched an AI-powered DJ that curates music for listeners while talking to them in a synthetic voice.",
+        "title": "Creatives across industries are strategizing together around AI concerns",
+        "source": "TechCrunch",
+        "date": "2023-10-06",
+        "url": "https://techcrunch.com/2023/10/06/creatives-across-industries-are-strategizing-together-around-ai-concerns/"
+      },
+      {
+        "fact": "Spotify shareholders are thrilled with the company reporting an operating profit for the first time in a year, sending the stock up nearly 10 percent on the news.",
+        "title": "The new, ‘efficient’ Spotify has a very different approach to podcasting",
+        "source": "The Verge",
+        "date": "2023-10-25",
+        "url": "https://www.theverge.com/2023/10/25/23931833/spotify-efficient-daniel-ek-rogan-cooper-ai"
+      }
+    ]
+  },
+  {
+    "id": "q1503",
+    "type": "inference_query",
+    "question": "What is the name of the platform that is scrutinized for serving content related to eating disorders, as reported by 'The Age', and is also recognized for its strategic focus on music-related services aiming to integrate with the music industry, according to 'Music Business Worldwide'?",
+    "answer": "TikTok",
+    "evidence": [
+      {
+        "fact": "TikTok is serving eating-disorder content to those already struggling, influencers and celebrities post undisclosed advertisements, and algorithms work to push everything from egg-freezing to injectables.",
+        "title": "‘Is this worth it?’: The difficult questions the Shameless founders have had to ask each other",
+        "source": "The Age",
+        "date": "2023-10-07",
+        "url": "https://www.theage.com.au/lifestyle/life-and-relationships/is-this-worth-it-the-difficult-questions-the-shameless-founders-have-had-to-ask-each-other-20230926-p5e7sv.html?ref=rss&utm_medium=rss&utm_source=rss_lifestyle"
+      },
+      {
+        "fact": "The data clearly shows why TikTok has focused so heavily on developing music-related services, to the point that one could be forgiven for thinking the company plans to reinvent itself as a part of the music industry.",
+        "title": "62% of TikTok users in the United States pay for a music streaming service (report)",
+        "source": "Music Business Worldwide",
+        "date": "2023-11-21",
+        "url": "https://www.musicbusinessworldwide.com/62-of-tiktok-users-in-the-united-states-pay-for-a-music-streaming-service-report/"
+      }
+    ]
+  },
+  {
+    "id": "q0853",
+    "type": "inference_query",
+    "question": "Who is the cricketer that played both an anchor role and an exemplary innings for West Indies, as reported by The Guardian, and also struggled against legspin bowling in the first T20 international according to The Guardian?",
+    "answer": "Shai Hope",
+    "evidence": [
+      {
+        "fact": "Instead it’s Shai Hope, who is happily playing the anchor role, who faces five of the six deliveries.",
+        "title": "West Indies v England: fifth and deciding men’s T20 cricket international – live",
+        "source": "The Guardian",
+        "date": "2023-12-21",
+        "url": "https://www.theguardian.com/sport/live/2023/dec/21/west-indies-v-england-fifth-and-deciding-mens-t20-cricket-international-live"
+      },
+      {
+        "fact": "6d ago 22.54 GMT 16th over: West Indies 112-4 (Hope 29, Powell 8) Hope, who is playing an exemplary innings, opens the face to steer Rehan for his first boundary.",
+        "title": "West Indies v England: fifth and deciding men’s T20 cricket international – live",
+        "source": "The Guardian",
+        "date": "2023-12-21",
+        "url": "https://www.theguardian.com/sport/live/2023/dec/21/west-indies-v-england-fifth-and-deciding-mens-t20-cricket-international-live"
+      },
+      {
+        "fact": "13 Dec 2023 00.58 GMT 12th over: West Indies 102-4 (Hope 26, Hetmyer 1) Just a single and the wicket off the over, Shai Hope can’t break the legspin shackles.",
+        "title": "West Indies v England: first T20 international – live",
+        "source": "The Guardian",
+        "date": "2023-12-12",
+        "url": "https://www.theguardian.com/sport/live/2023/dec/12/west-indies-v-england-first-t20-international-cricket-live"
+      }
+    ]
+  },
+  {
+    "id": "q0494",
+    "type": "inference_query",
+    "question": "What is the name of the electric pickup truck discussed in TechCrunch as having an uncertain future and believed by Elon Musk, as reported by The Verge, to be potentially safer for occupants and pedestrians than other trucks?",
+    "answer": "Cybertruck",
+    "evidence": [
+      {
+        "fact": "While we have lots of details it’s still unclear if the Cybertruck will kick off the vehicle’s journey toward success, or failure.",
+        "title": "What’s up with Tesla’s Cybertruck? Everything to know about much-hyped electric pickup",
+        "source": "TechCrunch",
+        "date": "2023-11-30",
+        "url": "https://techcrunch.com/2023/11/30/whats-up-with-teslas-cybertruck-everything-to-know-about-the-much-hyped-electric-pickup/"
+      },
+      {
+        "fact": "Elon Musk is “highly confident” that the Cybertruck will be safer than other trucks on the road for occupants and pedestrians.",
+        "title": "If the Cybertruck is deadly for pedestrians, it’s because all large trucks are",
+        "source": "The Verge",
+        "date": "2023-12-12",
+        "url": "https://www.theverge.com/2023/12/12/23998308/tesla-cybertuck-safety-pedestrian-crash-test-nhtsa-iihs"
+      }
+    ]
+  },
+  {
+    "id": "q1501",
+    "type": "inference_query",
+    "question": "Who is the free agent that is anticipated to choose a baseball team within the next week and before the conclusion of the upcoming weekend, as reported by Sporting News, and may not benefit from an agreement during the MLB winter meetings as much as the league does?",
+    "answer": "Shohei Ohtani",
+    "evidence": [
+      {
+        "fact": "MLB Network's Jon Morosi reports the superstar is \"likely to decide on a team within the next week,\" according to a source.",
+        "title": "Shohei Ohtani rumors tracker: Latest news, updates on Dodgers, Cubs & more as free agency short list emerges",
+        "source": "Sporting News",
+        "date": "2023-12-01",
+        "url": "https://www.sportingnews.com/us/mlb/news/shohei-ohtani-rumors-tracker-free-agency-updates/5749c16d66b36883ecd888d9"
+      },
+      {
+        "fact": "MLB Network's Jon Morosi reported Ohtani is expected to make his pick before the end of the upcoming weekend.",
+        "title": "MLB Winter Meetings tracker: Live updates on news, rumors, signings and trades for 2023 free agency",
+        "source": "Sporting News",
+        "date": "2023-12-03",
+        "url": "https://www.sportingnews.com/us/mlb/news/mlb-winter-meetings-news-signings-trades-2023-free-agency/b6561c0450fe40cdfd39860e"
+      },
+      {
+        "fact": "An agreement at the winter meetings in Nashville the first week of December would be the ideal outcome for MLB, but not necessarily for Ohtani.",
+        "title": "Shohei Ohtani rumors tracker: Latest news, updates on free agent's MLB future",
+        "source": "Sporting News",
+        "date": "2023-11-27",
+        "url": "https://www.sportingnews.com/us/mlb/news/shohei-ohtani-rumors-tracker-latest-news-updates-free-agent/6593aa54c999febe209052e3"
+      }
+    ]
+  },
+  {
+    "id": "q1149",
+    "type": "inference_query",
+    "question": "Which two celebrities, whose speculated romantic involvement was suggested by one being seen wearing a themed friendship bracelet and both being spotted at Arrowhead Stadium, with one cheering from the box seats and later seen leaving together, have been featured in articles by 'The Independent - Life and Style' and 'The Age'?",
+    "answer": "Taylor Swift and Travis Kelce",
+    "evidence": [
+      {
+        "fact": "In the picture, Swift could be seen standing next to Kelce, reaching to kiss his cheek.",
+        "title": "Travis Kelce faces backlash after comments about ‘finding a breeder’ resurface amid Taylor Swift romance",
+        "source": "The Independent - Life and Style",
+        "date": "2023-10-30",
+        "url": "https://www.independent.co.uk/life-style/travis-kelce-taylor-swift-children-b2438558.html"
+      },
+      {
+        "fact": "Swifties were immediately on high alert, with some capturing Swift and Kelce leaving the stadium together.",
+        "title": "When pop culture and sport collide: A timeline of Taylor Swift’s NFL takeover",
+        "source": "The Age",
+        "date": "2023-09-26",
+        "url": "https://www.theage.com.au/culture/music/when-pop-culture-and-sport-collide-a-timeline-of-taylor-swift-s-nfl-takeover-20230926-p5e7lu.html?ref=rss&utm_medium=rss&utm_source=rss_culture"
+      },
+      {
+        "fact": "The post came after Swift was seen enthusiastically cheering him on in the box seats at Arrowhead Stadium, fuelling speculation that she and the athlete are dating.",
+        "title": "Fans spot Travis Kelce wearing Taylor Swift-themed friendship bracelet before she attended his game",
+        "source": "The Independent - Life and Style",
+        "date": "2023-09-26",
+        "url": "https://www.independent.co.uk/life-style/travis-kelce-taylor-swift-friendship-bracelet-b2419065.html"
+      }
+    ]
+  },
+  {
+    "id": "q2480",
+    "type": "inference_query",
+    "question": "Which platform, recently discussed by both Polygon and TechCrunch, has seen a 350% increase in VTubing-related content, is preferred by creators like Keira Megan for fan engagement, and has undergone policy changes including a shift in revenue split to prioritize ad revenue after a year filled with layoffs?",
+    "answer": "Twitch",
+    "evidence": [
+      {
+        "fact": "Twitch also reported that VTubing-related content on the platform shot up by some 350% between January and August 2022.",
+        "title": "VTubers have reached their inevitable conclusion",
+        "source": "Polygon",
+        "date": "2023-10-19",
+        "url": "https://www.polygon.com/23919506/vtuber-hololive-gawr-gura-nijisanji-agency-model"
+      },
+      {
+        "fact": "Megan says that while she doesn’t have as many followers on Twitch as she does on her YouTube channel, there are elements of Twitch she prefers to YouTube, including the ability to be herself and engage with fans more closely.",
+        "title": "Twitch is the best way to watch sports, when you can actually watch sports on Twitch",
+        "source": "Polygon",
+        "date": "2023-10-20",
+        "url": "https://www.polygon.com/23923506/sports-streamers-twitch-ufc-nba-nfl-broadcast-rights-streaming"
+      },
+      {
+        "fact": "The generally positive consensus comes after a tense year for Twitch, punctuated by rounds of layoffs and unpopular policy changes.",
+        "title": "TwitchCon 2023 was better than last year, but everyone hated Las Vegas",
+        "source": "TechCrunch",
+        "date": "2023-10-26",
+        "url": "https://techcrunch.com/2023/10/25/twitchcon-2023-was-better-than-last-year-but-everyone-hated-las-vegas/"
+      },
+      {
+        "fact": "Right, and that decision to change the revenue split also came out of a decision to prioritize ad revenue.",
+        "title": "Twitch’s money guy talks about the revenue split controversy and its monetization long game",
+        "source": "TechCrunch",
+        "date": "2023-10-26",
+        "url": "https://techcrunch.com/2023/10/26/twitch-mike-minton-chief-monetization-officer-twitchcon-2023-partner-plus-revenue-split/"
+      }
+    ]
+  },
+  {
+    "id": "q2355",
+    "type": "inference_query",
+    "question": "Which player, who is seen as a catalyst for the youth movement in Argentina's forward line and is expected to have a significant rest period before participating in CONMEBOL World Cup qualifying matches, was anticipated to play most of the second half against Paraguay after not starting the match, according to reports from Sporting News?",
+    "answer": "Lionel Messi",
+    "evidence": [
+      {
+        "fact": "Lionel Messi starts on the bench for Argentina, but should come into the match early in the second half.",
+        "title": "Argentina vs Paraguay live score, result, updates, highlights from CONMEBOL World Cup qualifying",
+        "source": "Sporting News",
+        "date": "2023-10-12",
+        "url": "https://www.sportingnews.com/us/soccer/news/argentina-vs-paraguay-live-score-result-world-cup-qualifying/e1abefcad5725a8f835b36b5"
+      },
+      {
+        "fact": "With the club's elimination from 2023 MLS playoff contention, Lionel Messi is facing nearly a full month off from competitive fixtures before he takes the field for Argentina against Uruguay and Brazil in CONMEBOL World Cup qualifying.",
+        "title": "Inter Miami friendly matches for 2024 preseason: Lionel Messi to play Newell's Old Boys, China tour cancelled",
+        "source": "Sporting News",
+        "date": "2023-11-30",
+        "url": "https://www.sportingnews.com/us/soccer/news/inter-miami-friendly-matches-2024-preseason-lionel-messi/4c4d6891ade0c8ddd2512bf7"
+      },
+      {
+        "fact": "He is helping to usher in a youth movement up front for Argentina, with Julian Alvarez and Alejandro Garnacho considered the future of the forward line.",
+        "title": "Watch Argentina vs Paraguay live stream, TV channel, lineups, betting odds for World Cup qualifying match",
+        "source": "Sporting News",
+        "date": "2023-10-12",
+        "url": "https://www.sportingnews.com/us/soccer/news/watch-argentina-vs-paraguay-stream-tv-lineups-odds-qualifying/9852101b5448230da880d549"
+      }
+    ]
+  },
+  {
+    "id": "q2394",
+    "type": "inference_query",
+    "question": "Which NFL quarterback, featured in articles from Sporting News, Sportskeeda, and CBSSports.com, threw four touchdowns against the Cowboys, has accumulated significant fantasy points over recent games, boasts an undefeated start to the season, but struggles with a decreased completion rate and yards per attempt when under pressure?",
+    "answer": "Brock Purdy",
+    "evidence": [
+      {
+        "fact": "That's four touchdowns for Purdy alone, and San Francisco is pouring it all on the Cowboys.",
+        "title": "Cowboys vs. 49ers live score, updates, highlights from NFL 'Sunday Night Football' game",
+        "source": "Sporting News",
+        "date": "2023-10-08",
+        "url": "https://www.sportingnews.com/us/nfl/news/cowboys-49ers-live-score-highlights-sunday-night-football/e46d8e03c6a948aa82f859c3"
+      },
+      {
+        "fact": "Purdy has been scorching, with 57.9 DK points over San Francisco's past two games and at least 23.8 in five of the Niners' past six.",
+        "title": "NFL DFS picks Week 15: Best sleepers, value players for FanDuel, DraftKings, SuperDraft lineups",
+        "source": "Sporting News",
+        "date": "2023-12-13",
+        "url": "https://www.sportingnews.com/us/fantasy/news/dfs-picks-week-15-draftkings-fanduel-sleepers-value-lineup/49b050404a7a45697029c296"
+      },
+      {
+        "fact": "So far, Purdy has started the 2023 NFL season where he left off, opening the season with a 5-0 record.",
+        "title": "Why is Brock Purdy called Mr. Irrelevant? Story behind 49ers QB's nickname explained",
+        "source": "Sportskeeda",
+        "date": "2023-10-10",
+        "url": "https://www.sportskeeda.com/nfl/why-brock-purdy-called-mr-irrelevant-story-behind-49ers-qb-s-nickname-explained"
+      },
+      {
+        "fact": "However, Purdy's been at his worst when pressured (like most quarterbacks), completing 50% of his throws for 6.7 yards per attempt with a gaudy 15.9% off-target rate.",
+        "title": "NFL Fantasy Football Week 6 Lineup Decisions: Starts, Sits, Sleepers, Busts to know for every game",
+        "source": "CBSSports.com",
+        "date": "2023-10-12",
+        "url": "https://www.cbssports.com/fantasy/football/news/nfl-fantasy-football-week-6-lineup-decisions-starts-sits-sleepers-busts-to-know-for-every-game/"
+      }
+    ]
+  },
+  {
+    "id": "q1107",
+    "type": "inference_query",
+    "question": "Which entities are likely to adopt varied pricing models for AI tools and continue investing in security, according to TechCrunch, and are also not immune to global economic challenges as reported by Seeking Alpha?",
+    "answer": "Companies.",
+    "evidence": [
+      {
+        "fact": "The technology is still nascent, and many companies will likely find success with both kinds of pricing models.",
+        "title": "6 VCs explain how startups can capture and defend marketshare in the AI era",
+        "source": "TechCrunch",
+        "date": "2023-10-13",
+        "url": "https://techcrunch.com/2023/10/13/6-vcs-explain-how-startups-can-capture-and-defend-marketshare-in-the-ai-era/"
+      },
+      {
+        "fact": "While a lot of companies have clamped down on spending and IT budgets over the last couple years, security is one area where they have returned to spending even when other categories have remained frozen or constrained.",
+        "title": "Sources: Palo Alto in advanced talks to buy Talon and Dig in a $1B security sweep",
+        "source": "TechCrunch",
+        "date": "2023-09-26",
+        "url": "https://techcrunch.com/2023/09/26/palo-alto-networks-dig-talon/"
+      },
+      {
+        "fact": "The demand for cybersecurity is strong, but companies are not immune to the realities of the global economy.",
+        "title": "Check Point sees 'fantastic' year ahead even as rival report disappointing billings",
+        "source": "Seeking Alpha",
+        "date": "2023-11-18",
+        "url": "https://seekingalpha.com/news/4038301-check-point-sees-fantastic-year-ahead-even-as-rival-report-disappointing-billings?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+      }
+    ]
+  },
+  {
+    "id": "q1876",
+    "type": "inference_query",
+    "question": "Which pop star, who became public property by the age of 16 according to The Guardian, was commended by Kevin Federline for responsibly dealing with her situation as reported by The Independent - Life and Style, and was also claimed by Jason Alexander to be his first and only wife in addition to being forced to take lithium against her will?",
+    "answer": "Britney Spears",
+    "evidence": [
+      {
+        "fact": "In a Los Angeles court hearing at the time, Spears alleged that she had been forced to take lithium against her will.",
+        "title": "From Justin Timberlake to Sam Asghari: A timeline of Britney Spears’ relationships",
+        "source": "The Independent - Life and Style",
+        "date": "2023-10-18",
+        "url": "https://www.independent.co.uk/life-style/justin-timberlake-sam-asghari-britney-spears-b2431507.html"
+      },
+      {
+        "fact": "“She’s my first wife, my only wife,” Alexander reportedly told security.",
+        "title": "From Justin Timberlake to Sam Asghari: A timeline of Britney Spears’ relationships",
+        "source": "The Independent - Life and Style",
+        "date": "2023-10-18",
+        "url": "https://www.independent.co.uk/life-style/justin-timberlake-sam-asghari-britney-spears-b2431507.html"
+      },
+      {
+        "fact": "After hearing the news, Federline’s attorney Mark Kaplan told Entertainment Tonight: “Kevin commends Britney for recognising that she needs to take a step back and that she is taking the reasonable steps to dealing with her situation in a responsible way.",
+        "title": "Britney Spears and Kevin Federline: A complete timeline of their relationship",
+        "source": "The Independent - Life and Style",
+        "date": "2023-10-20",
+        "url": "https://www.independent.co.uk/life-style/britney-spears-kevin-federline-relationship-timeline-b2143493.html"
+      },
+      {
+        "fact": "But by the age of 16, she is public property – incapable of going outside without being mobbed, and her love of singing and dancing now a lucrative resource.",
+        "title": "‘I was being ritually tortured’: the most shocking moments in Britney Spears’ memoir",
+        "source": "The Guardian",
+        "date": "2023-10-24",
+        "url": "https://www.theguardian.com/music/2023/oct/24/britney-spears-memoir-most-shocking-woman-in-me"
+      }
+    ]
+  },
+  {
+    "id": "q0462",
+    "type": "inference_query",
+    "question": "Which social media platform, mentioned in articles from 'The Guardian' and 'TechCrunch', has been used for both the indirect delivery of pills and as a source of firsthand information regarding events in Gaza due to trust issues with other platforms?",
+    "answer": "Snapchat",
+    "evidence": [
+      {
+        "fact": "And by using Snapchat, he was able to avoid an in-person meetup and have the pills delivered straight to his door.",
+        "title": "Their kids died after buying drugs on Snapchat. Now the parents are suing",
+        "source": "The Guardian",
+        "date": "2023-10-18",
+        "url": "https://www.theguardian.com/technology/2023/oct/18/snapchat-sued-overdose-deaths"
+      },
+      {
+        "fact": "Users are also turning to Snapchat for information about Gaza as accusations of shadowbanning Palestinian content fuel distrust in platforms like Instagram and Facebook.",
+        "title": "People are turning to Snap Map for firsthand perspectives from Gaza",
+        "source": "TechCrunch",
+        "date": "2023-11-03",
+        "url": "https://techcrunch.com/2023/11/03/snapchat-snap-map-israel-hamas-war-gaza-palestine/"
+      }
+    ]
+  },
+  {
+    "id": "q1195",
+    "type": "inference_query",
+    "question": "Which individual, commended by Kevin Federline for responsibly dealing with her situation according to 'The Independent - Life and Style', also described being ritually tortured by the age of 16 and became public property as reported by 'The Guardian'?",
+    "answer": "Britney Spears",
+    "evidence": [
+      {
+        "fact": "After hearing the news, Federline’s attorney Mark Kaplan told Entertainment Tonight: “Kevin commends Britney for recognising that she needs to take a step back and that she is taking the reasonable steps to dealing with her situation in a responsible way.",
+        "title": "Britney Spears and Kevin Federline: A complete timeline of their relationship",
+        "source": "The Independent - Life and Style",
+        "date": "2023-10-20",
+        "url": "https://www.independent.co.uk/life-style/britney-spears-kevin-federline-relationship-timeline-b2143493.html"
+      },
+      {
+        "fact": "But by the age of 16, she is public property – incapable of going outside without being mobbed, and her love of singing and dancing now a lucrative resource.",
+        "title": "‘I was being ritually tortured’: the most shocking moments in Britney Spears’ memoir",
+        "source": "The Guardian",
+        "date": "2023-10-24",
+        "url": "https://www.theguardian.com/music/2023/oct/24/britney-spears-memoir-most-shocking-woman-in-me"
+      }
+    ]
+  },
+  {
+    "id": "q0033",
+    "type": "inference_query",
+    "question": "What company, recently reported by TechCrunch to have made significant profitability in the third quarter, has also faced criticism for not adequately preventing incidents and streamlining driver sign-ups, despite being aware of safety concerns since 2014 and introducing new app features to address them?",
+    "answer": "Uber",
+    "evidence": [
+      {
+        "fact": "Hundreds of women have filed lawsuits against Uber claiming the company hasn’t done enough to prevent instances of sexual assault by drivers.",
+        "title": "Uber sexual assault survivors call for in-car cameras, tech upgrades",
+        "source": "TechCrunch",
+        "date": "2023-10-13",
+        "url": "https://techcrunch.com/2023/10/13/uber-sexual-assault-survivors-call-for-in-car-cameras-tech-upgrades/"
+      },
+      {
+        "fact": "The survivors in the joined lawsuit also allege that Uber’s “fast and shallow background checks” are substandard and designed to make it as easy as possible for drivers to sign up quickly.",
+        "title": "Uber sexual assault survivors call for in-car cameras, tech upgrades",
+        "source": "TechCrunch",
+        "date": "2023-10-13",
+        "url": "https://techcrunch.com/2023/10/13/uber-sexual-assault-survivors-call-for-in-car-cameras-tech-upgrades/"
+      },
+      {
+        "fact": "Uber has attempted to address sexual assaults by drivers — which the lawsuits claim Uber has known about since 2014 — through new safety features in its app, like a 911 button and the ability to share location with a friend.",
+        "title": "Uber sexual assault survivors call for in-car cameras, tech upgrades",
+        "source": "TechCrunch",
+        "date": "2023-10-13",
+        "url": "https://techcrunch.com/2023/10/13/uber-sexual-assault-survivors-call-for-in-car-cameras-tech-upgrades/"
+      },
+      {
+        "fact": "In the third quarter, Uber generated $394 million in operating income and $219 million worth of net income.",
+        "title": "Uber’s Q3 numbers include impressive profitability gains, slower-than-expected growth",
+        "source": "TechCrunch",
+        "date": "2023-11-07",
+        "url": "https://techcrunch.com/2023/11/07/ubers-q3-numbers-profitability-gains/"
+      }
+    ]
+  },
+  {
+    "id": "q0289",
+    "type": "inference_query",
+    "question": "Which country, often featured in headlines from sources like 'Fortune', 'Globes English | Israel Business Arena', and 'Business Today | Latest Stock Market And Economy News India', has a history of controlling vital supplies into a blockaded region, reaching ceasefires with militant organizations, and requires intelligence support to prevent major attacks?",
+    "answer": "Israel",
+    "evidence": [
+      {
+        "fact": "While Israel has granted permits to about 17,000 Gaza residents to enter and work in Israel, the food, fuel and medical supplies that people in Gaza use all first pass through Israel.",
+        "title": "Israel's blockade of Gaza means that a region the size of Philadelphia faces a real risk of starvation, says Peace Studies scholar",
+        "source": "Fortune",
+        "date": "2023-10-13",
+        "url": "https://fortune.com/2023/10/13/israel-blockade-gaza-hamas-war-starvation-food-insecurity/"
+      },
+      {
+        "fact": "The understandings that Israel reached with Hamas in 2012 were made \"to stop the fighting\", Ortal says, and to get life back to normal as quickly as possible.",
+        "title": "Israel's defense undone by reliance on technology",
+        "source": "Globes English | Israel Business Arena",
+        "date": "2023-11-05",
+        "url": "https://en.globes.co.il/en/article-1001461695#utm_source=RSS"
+      },
+      {
+        "fact": "Another user said that no one can carry out such a major attack against Israel without intelligence support.",
+        "title": "&#039;Massive intel failure by Mossad&#039;: Hamas&#039; surprise attack on Israel shocks internet",
+        "source": "Business Today | Latest Stock Market And Economy News India",
+        "date": "2023-10-07",
+        "url": "https://www.businesstoday.in/latest/world/story/massive-intel-failure-by-mossad-hamas-surprise-attack-on-israel-shocks-internet-401106-2023-10-07?utm_source=rssfeed"
+      }
+    ]
+  },
+  {
+    "id": "q1567",
+    "type": "inference_query",
+    "question": "What is the name of the rugby team that suffered home defeats to Ireland, South Africa, and Argentina, faced a numerical disadvantage but tried to capitalize by kicking for the corner, and was previously beaten by Argentina for the first time in Sydney before losing again in Christchurch, as discussed in articles from 'The Independent - Sports' and 'The Roar | Sports Writers Blog'?",
+    "answer": "The All Blacks (New Zealand national rugby team)",
+    "evidence": [
+      {
+        "fact": "As for the All Blacks, they looked lost at times during this World Cup cycle and it’s still faintly remarkable that head coach Ian Foster survived last summer as the home defeats to Ireland, South Africa and Argentina piled up.",
+        "title": "Thirty-seven phases of agony define Ireland’s greatest heartbreak as curse continues",
+        "source": "The Independent - Sports",
+        "date": "2023-10-14",
+        "url": "https://www.independent.co.uk/sport/rugby/rugby-union/ireland-new-zealand-all-blacks-result-rugby-world-cup-b2429900.html"
+      },
+      {
+        "fact": "Sensing an opportunity to strike against 14 men, the All Blacks kicked for the corner on a couple occasions out wide.",
+        "title": "THE GREATEST! Boks beat All Blacks in instant classic to claim record FOURTH RWC in controversial, dramatic final",
+        "source": "The Roar | Sports Writers Blog",
+        "date": "2023-10-28",
+        "url": "https://www.theroar.com.au/2023/10/29/the-greatest-boks-beat-all-blacks-in-instant-classic-to-claim-record-fourth-rwc-in-controversial-dramatic-final/"
+      },
+      {
+        "fact": "The Springboks took a 12-3 lead after 34 minutes when the All Blacks once again failed to release on their goal line.",
+        "title": "THE GREATEST! Boks beat All Blacks in instant classic to claim record FOURTH RWC in controversial, dramatic final",
+        "source": "The Roar | Sports Writers Blog",
+        "date": "2023-10-28",
+        "url": "https://www.theroar.com.au/2023/10/29/the-greatest-boks-beat-all-blacks-in-instant-classic-to-claim-record-fourth-rwc-in-controversial-dramatic-final/"
+      },
+      {
+        "fact": "It comes despite Argentina knocking over the All Blacks last year in Christchurch, as well as a maiden defeat in 2020 in Sydney.",
+        "title": "‘It happens’: All Blacks defend star centre after spray as Cheika heaps pressure on ‘favourites’ New Zealand",
+        "source": "The Roar | Sports Writers Blog",
+        "date": "2023-10-18",
+        "url": "https://www.theroar.com.au/2023/10/19/it-happens-all-blacks-defend-star-centre-after-spray-as-cheika-heaps-pressure-on-favourites-new-zealand/"
+      }
+    ]
+  },
+  {
+    "id": "q1550",
+    "type": "inference_query",
+    "question": "What company, according to TechCrunch, experienced a 38% decrease in reported sexual assault rates between its first and second safety reports, faces criticism for inadequate background checks aimed at quick driver sign-up, and reported $394 million in operating income and $219 million in net income in the third quarter?",
+    "answer": "Uber",
+    "evidence": [
+      {
+        "fact": "The ride-hail company claims that the rate of sexual assault reported on the app decreased 38% between its first and second reports.",
+        "title": "Uber sexual assault survivors call for in-car cameras, tech upgrades",
+        "source": "TechCrunch",
+        "date": "2023-10-13",
+        "url": "https://techcrunch.com/2023/10/13/uber-sexual-assault-survivors-call-for-in-car-cameras-tech-upgrades/"
+      },
+      {
+        "fact": "The survivors in the joined lawsuit also allege that Uber’s “fast and shallow background checks” are substandard and designed to make it as easy as possible for drivers to sign up quickly.",
+        "title": "Uber sexual assault survivors call for in-car cameras, tech upgrades",
+        "source": "TechCrunch",
+        "date": "2023-10-13",
+        "url": "https://techcrunch.com/2023/10/13/uber-sexual-assault-survivors-call-for-in-car-cameras-tech-upgrades/"
+      },
+      {
+        "fact": "In the third quarter, Uber generated $394 million in operating income and $219 million worth of net income.",
+        "title": "Uber’s Q3 numbers include impressive profitability gains, slower-than-expected growth",
+        "source": "TechCrunch",
+        "date": "2023-11-07",
+        "url": "https://techcrunch.com/2023/11/07/ubers-q3-numbers-profitability-gains/"
+      }
+    ]
+  },
+  {
+    "id": "q2240",
+    "type": "inference_query",
+    "question": "Which country, according to a Peace Studies scholar, faces a starvation risk in a region under its blockade, has previously reached understandings to cease hostilities and return life to normal, and is considered to have experienced a massive intelligence failure due to a surprise attack, as reported by sources including 'Fortune', 'Globes English | Israel Business Arena', and 'Business Today | Latest Stock Market And Economy News India'?",
+    "answer": "Gaza",
+    "evidence": [
+      {
+        "fact": "Israel stopped allowing deliveries of food, fuel and other supplies to Gaza’s 2.3 million residents on Oct. 10, 2023, and is reportedly preparing for a ground invasion.",
+        "title": "Israel's blockade of Gaza means that a region the size of Philadelphia faces a real risk of starvation, says Peace Studies scholar",
+        "source": "Fortune",
+        "date": "2023-10-13",
+        "url": "https://fortune.com/2023/10/13/israel-blockade-gaza-hamas-war-starvation-food-insecurity/"
+      },
+      {
+        "fact": "The understandings that Israel reached with Hamas in 2012 were made \"to stop the fighting\", Ortal says, and to get life back to normal as quickly as possible.",
+        "title": "Israel's defense undone by reliance on technology",
+        "source": "Globes English | Israel Business Arena",
+        "date": "2023-11-05",
+        "url": "https://en.globes.co.il/en/article-1001461695#utm_source=RSS"
+      },
+      {
+        "fact": "Another user said that no one can carry out such a major attack against Israel without intelligence support.",
+        "title": "&#039;Massive intel failure by Mossad&#039;: Hamas&#039; surprise attack on Israel shocks internet",
+        "source": "Business Today | Latest Stock Market And Economy News India",
+        "date": "2023-10-07",
+        "url": "https://www.businesstoday.in/latest/world/story/massive-intel-failure-by-mossad-hamas-surprise-attack-on-israel-shocks-internet-401106-2023-10-07?utm_source=rssfeed"
+      }
+    ]
+  },
+  {
+    "id": "q0915",
+    "type": "inference_query",
+    "question": "Who is the quarterback that flawlessly executed the San Francisco 49ers' offense, threw four touchdowns against the Cowboys according to Sporting News, but has shown vulnerability under pressure with a 50% completion rate and a 15.9% off-target rate as reported by CBSSports.com?",
+    "answer": "Brock Purdy",
+    "evidence": [
+      {
+        "fact": "LAST WEEK: Purdy's been a find ever since the 49ers put him on the field but last week he executed their offense flawlessly.",
+        "title": "NFL Fantasy Football Week 5 Lineup Decisions: Starts, Sits, Sleepers, Busts to know for every game",
+        "source": "CBSSports.com",
+        "date": "2023-10-04",
+        "url": "https://www.cbssports.com/fantasy/football/news/nfl-fantasy-football-week-5-lineup-decisions-starts-sits-sleepers-busts-to-know-for-every-game/"
+      },
+      {
+        "fact": "That's four touchdowns for Purdy alone, and San Francisco is pouring it all on the Cowboys.",
+        "title": "Cowboys vs. 49ers live score, updates, highlights from NFL 'Sunday Night Football' game",
+        "source": "Sporting News",
+        "date": "2023-10-08",
+        "url": "https://www.sportingnews.com/us/nfl/news/cowboys-49ers-live-score-highlights-sunday-night-football/e46d8e03c6a948aa82f859c3"
+      },
+      {
+        "fact": "However, Purdy's been at his worst when pressured (like most quarterbacks), completing 50% of his throws for 6.7 yards per attempt with a gaudy 15.9% off-target rate.",
+        "title": "NFL Fantasy Football Week 6 Lineup Decisions: Starts, Sits, Sleepers, Busts to know for every game",
+        "source": "CBSSports.com",
+        "date": "2023-10-12",
+        "url": "https://www.cbssports.com/fantasy/football/news/nfl-fantasy-football-week-6-lineup-decisions-starts-sits-sleepers-busts-to-know-for-every-game/"
+      }
+    ]
+  },
+  {
+    "id": "q2012",
+    "type": "comparison_query",
+    "question": "Does the article from Business Today | Latest Stock Market And Economy News India suggest that a major attack against Israel can be carried out without intelligence support, while the article from Fortune claims that Israel controls the entry of food, fuel, and medical supplies into Gaza, indicating a difference in the focus of Israel's security and humanitarian control measures?",
+    "answer": "No",
+    "evidence": [
+      {
+        "fact": "Another user said that no one can carry out such a major attack against Israel without intelligence support.",
+        "title": "&#039;Massive intel failure by Mossad&#039;: Hamas&#039; surprise attack on Israel shocks internet",
+        "source": "Business Today | Latest Stock Market And Economy News India",
+        "date": "2023-10-07",
+        "url": "https://www.businesstoday.in/latest/world/story/massive-intel-failure-by-mossad-hamas-surprise-attack-on-israel-shocks-internet-401106-2023-10-07?utm_source=rssfeed"
+      },
+      {
+        "fact": "While Israel has granted permits to about 17,000 Gaza residents to enter and work in Israel, the food, fuel and medical supplies that people in Gaza use all first pass through Israel.",
+        "title": "Israel's blockade of Gaza means that a region the size of Philadelphia faces a real risk of starvation, says Peace Studies scholar",
+        "source": "Fortune",
+        "date": "2023-10-13",
+        "url": "https://fortune.com/2023/10/13/israel-blockade-gaza-hamas-war-starvation-food-insecurity/"
+      }
+    ]
+  },
+  {
+    "id": "q1268",
+    "type": "comparison_query",
+    "question": "Did the TechCrunch article about Epic Games' antitrust battle claim a loss for the company, while the TechCrunch article about Sonos report a legal victory against Google?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "fact": "Epic, meanwhile, lost its antitrust battle with Apple and is now asking the Supreme Court to weigh in.",
+        "title": "What to know about Fortnite maker Epic Games’ antitrust battle with Google, starting today",
+        "source": "TechCrunch",
+        "date": "2023-11-06",
+        "url": "https://techcrunch.com/2023/11/06/what-to-know-about-fortnite-maker-epic-games-antitrust-battle-with-google-starting-today/"
+      },
+      {
+        "fact": "Not Sonos fast there: Audio company Sonos scored a big $32.5 million win against Google a while back.",
+        "title": "Founders, are events useful?",
+        "source": "TechCrunch",
+        "date": "2023-10-13",
+        "url": "https://techcrunch.com/2023/10/13/founders-are-events-useful/"
+      }
+    ]
+  },
+  {
+    "id": "q0964",
+    "type": "comparison_query",
+    "question": "Does the Sporting News article discussing Argentina's forward line suggest Lionel Messi is influencing a youth movement with players like Julian Alvarez and Alejandro Garnacho, while the same source's article on Inter Miami indicates Messi's recent return from injury to play a part of the game?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "fact": "He is helping to usher in a youth movement up front for Argentina, with Julian Alvarez and Alejandro Garnacho considered the future of the forward line.",
+        "title": "Watch Argentina vs Paraguay live stream, TV channel, lineups, betting odds for World Cup qualifying match",
+        "source": "Sporting News",
+        "date": "2023-10-12",
+        "url": "https://www.sportingnews.com/us/soccer/news/watch-argentina-vs-paraguay-stream-tv-lineups-odds-qualifying/9852101b5448230da880d549"
+      },
+      {
+        "fact": "Messi, who had missed the last four games due to injury, returned to play 35 minutes off the bench, but by the time he stepped on the pitch, Inter Miami’s early dominance in the match had come and gone.",
+        "title": "Inter Miami vs FC Cincinnati live score, result, updates, highlights with Lionel Messi's MLS playoffs on line",
+        "source": "Sporting News",
+        "date": "2023-10-07",
+        "url": "https://www.sportingnews.com/us/soccer/news/inter-miami-vs-fc-cincinnati-live-score-result-highlights-mls/6288f57a14a413f02512e266"
+      }
+    ]
+  },
+  {
+    "id": "q1572",
+    "type": "comparison_query",
+    "question": "Does 'The New York Times' article suggest that Chelsea Football Club's expansion in the U.S. market is a strategic move under Todd Boehly's co-ownership, while 'The Guardian' and 'Sky Sports' articles focus on Chelsea Football Club's recent match outcomes and player fitness concerns, respectively, without discussing strategic market expansion?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "fact": "Under American Todd Boehly’s co-ownership, expanding Chelsea’s profile and reach in the U.S. would make sense, especially with USWNT internationals Catarina Macario and Mia Fishel playing their club football there — and CBS Sports holding WSL rights.",
+        "title": "How U.S. Women’s Soccer Team Lured Emma Hayes Away From Chelsea",
+        "source": "The New York Times",
+        "date": "2023-11-15",
+        "url": "https://theathletic.com/5061878/2023/11/14/uswnt-emma-hayes-hire-chelsea/"
+      },
+      {
+        "fact": "It was 24 September, Chelsea’s second home Premier League defeat on the spin after the one against Nottingham Forest and they were booed off again.",
+        "title": "Pochettino looks past James mistake and stakes future on his ‘Chelsea DNA’",
+        "source": "The Guardian",
+        "date": "2023-10-20",
+        "url": "https://www.theguardian.com/football/2023/oct/20/pochettino-reece-james-mistake-future-chelsea-dna-arsenal"
+      },
+      {
+        "fact": "Late checks will be made on the fitness of Reece James, Axel Disasi and Nicolas Jackson, while Benoit Badiashile could return from a long-term injury.",
+        "title": "Arteta reveals Pochettino influence on his career | Poch: He is family",
+        "source": "Sky Sports",
+        "date": "2023-10-20",
+        "url": "https://www.skysports.com/football/news/11095/12988292/chelsea-vs-arsenal-mauricio-pochettino-and-mikel-arteta-on-their-close-connection-since-psg-playing-days-ahead-of-london-derby"
+      }
+    ]
+  },
+  {
+    "id": "q1765",
+    "type": "comparison_query",
+    "question": "Does 'The Guardian' article suggest that Britney Spears experienced a loss of privacy and personal freedom at a young age, while 'The Independent - Life and Style' article indicates that Kevin Federline acknowledges Britney Spears' responsible handling of her personal situation?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "fact": "But by the age of 16, she is public property – incapable of going outside without being mobbed, and her love of singing and dancing now a lucrative resource.",
+        "title": "‘I was being ritually tortured’: the most shocking moments in Britney Spears’ memoir",
+        "source": "The Guardian",
+        "date": "2023-10-24",
+        "url": "https://www.theguardian.com/music/2023/oct/24/britney-spears-memoir-most-shocking-woman-in-me"
+      },
+      {
+        "fact": "After hearing the news, Federline’s attorney Mark Kaplan told Entertainment Tonight: “Kevin commends Britney for recognising that she needs to take a step back and that she is taking the reasonable steps to dealing with her situation in a responsible way.",
+        "title": "Britney Spears and Kevin Federline: A complete timeline of their relationship",
+        "source": "The Independent - Life and Style",
+        "date": "2023-10-20",
+        "url": "https://www.independent.co.uk/life-style/britney-spears-kevin-federline-relationship-timeline-b2143493.html"
+      }
+    ]
+  },
+  {
+    "id": "q0211",
+    "type": "comparison_query",
+    "question": "Does the article from FOX News - Entertainment suggest that Arnold Schwarzenegger and Reese Witherspoon advocate for a similar parenting style, as opposed to the article from The Independent - Life and Style which discusses the issue of parental controls with Roblox?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "fact": "Stars like Arnold Schwarzenegger, who admitted to being like a \"drill instructor\" when his kids were young, and Reese Witherspoon, who recently said she wants kids to deal with failure more directly, have shared their harsher parenting styles in interviews.",
+        "title": "Arnold Schwarzenegger, Reese Witherspoon parent with tough love: 'Learning from failure'",
+        "source": "FOX News - Entertainment",
+        "date": "2023-10-10",
+        "url": "https://www.foxnews.com/entertainment/arnold-schwarzenegger-reese-witherspoon-parent-with-tough-love-learning-from-failure"
+      },
+      {
+        "fact": "The Scooby-Doo star isn’t the only celebrity to publicly call out Roblox’s parental controls.",
+        "title": "Sarah Michelle Gellar hits out at Roblox after her son’s account gets hacked",
+        "source": "The Independent - Life and Style",
+        "date": "2023-12-06",
+        "url": "https://www.independent.co.uk/life-style/sarah-michelle-gellar-roblox-hacked-b2458897.html"
+      }
+    ]
+  },
+  {
+    "id": "q0403",
+    "type": "comparison_query",
+    "question": "Does the Sporting News article on the Marshall Thundering Herd indicate a change in the starting quarterback position similar to the change discussed in the Sporting News article regarding SMU's quarterback position?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "fact": "Instead, Marshall will start freshman Cole Pennington, who is the son of former Marshall star QB Chad Pennington.",
+        "title": "UTSA vs. Marshall odds, props, predictions: Roadrunners lay big spread in Frisco Bowl",
+        "source": "Sporting News",
+        "date": "2023-12-18",
+        "url": "https://www.sportingnews.com/us/betting/news/utsa-vs-marshall-odds-props-predictions-spread-frisco-bowl/9f87d66235664608e5d678ba"
+      },
+      {
+        "fact": "If concussion protocol restricts him from playing Friday, look for redshirt freshman Kevin Jennings to start for SMU.",
+        "title": "North Texas vs. SMU odds, props, predictions: Red hot Mustangs could overpower not-so-Mean Green",
+        "source": "Sporting News",
+        "date": "2023-11-07",
+        "url": "https://www.sportingnews.com/us/betting/news/north-texas-vs-smu-odds-props-predictions-cfb-week-11/2750e2597b57a23f12c20adb"
+      }
+    ]
+  },
+  {
+    "id": "q1041",
+    "type": "comparison_query",
+    "question": "Are the approaches of European AI startups towards regulation and compliance as discussed in TechCrunch more proactive from the beginning of their operations compared to Amazon's approach with the European Commission, which is focused on addressing concerns at this stage, as reported by TechCrunch?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "fact": "One thing that might differentiate European AI startups from AI giants like OpenAI and Anthropic is that they’re thinking about regulation and compliance from day one.",
+        "title": "There’s something going on with AI startups in France",
+        "source": "TechCrunch",
+        "date": "2023-11-09",
+        "url": "https://techcrunch.com/2023/11/09/theres-something-going-on-with-ai-startups-in-france/"
+      },
+      {
+        "fact": "We continue to work through the process with the European Commission and are focused on addressing its questions and any identified concerns at this stage.",
+        "title": "Amazon’s iRobot purchase sucks up formal competition concerns in EU",
+        "source": "TechCrunch",
+        "date": "2023-11-27",
+        "url": "https://techcrunch.com/2023/11/27/eu-amazon-irobot-statement-of-objections/"
+      }
+    ]
+  },
+  {
+    "id": "q0836",
+    "type": "comparison_query",
+    "question": "Does 'The Guardian' article suggest that the efficiency of the press and command of space are essential measures for the team's functioning in a similar way to how 'Sporting News' advises bettors of team golf events to consider each team's strengths and weaknesses?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "fact": "It is also the essential measure of how the team is functioning as a collective: the efficiency of the press, the closing of the angles, the command of space.",
+        "title": "England choose survival over oblivion and a chance of summer trip to France | Jonathan Liew",
+        "source": "The Guardian",
+        "date": "2023-12-01",
+        "url": "https://www.theguardian.com/football/2023/dec/01/england-choose-survival-over-oblivion-and-a-chance-of-summer-trip-to-france"
+      },
+      {
+        "fact": "Factors to consider include recent player form, their history on the event's course, and any potential impacts like injuries.",
+        "title": "Best Golf Betting Sites and Apps - Top Sportsbooks for Golf 2023",
+        "source": "Sporting News",
+        "date": "2023-10-13",
+        "url": "https://www.sportingnews.com/us/betting/news/golf-betting-sites/7735c28b8c223b35fb013517"
+      }
+    ]
+  },
+  {
+    "id": "q1526",
+    "type": "comparison_query",
+    "question": "Does the 'Sporting News' article claim that the Bears' defense sacked Joshua Dobbs, while the 'Yardbarker' article discusses the Baltimore Ravens defense's ranking in points allowed per game and total yards in the current NFL season?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "fact": "9:47 p.m. — The Bears answer right back and sack Dobbs, with Sweat and Brisker in there to take him down.",
+        "title": "Bears vs. Vikings live score, updates, highlights from NFL 'Monday Night Football' game",
+        "source": "Sporting News",
+        "date": "2023-11-27",
+        "url": "https://www.sportingnews.com/us/nfl/news/bears-vikings-live-score-highlights-monday-night-football/9e0ddaf702f99e7aec9645db"
+      },
+      {
+        "fact": "The Ravens defense has allowed the fewest points per game this season (16.1) and second-fewest total yards (4,030), while San Francisco's unit ranks second in points (16.7) and 10th in yardage (310 per game).",
+        "title": "Christmas Day preview: 49ers, Ravens square off in potential Super Bowl sneak peek",
+        "source": "Yardbarker",
+        "date": "2023-12-24",
+        "url": "https://www.yardbarker.com/nfl/articles/christmas_day_preview_49ers_ravens_square_off_in_potential_super_bowl_sneak_peek/s1_13132_39720250"
+      }
+    ]
+  },
+  {
+    "id": "q2206",
+    "type": "comparison_query",
+    "question": "Does the Polygon article claim that Zazie Beetz will not reprise her role in the Joker sequel, while the Essentially Sports article discusses Mary Jane's character in Marvel's Spider-Man 2 returning from the first game?",
+    "answer": "No",
+    "evidence": [
+      {
+        "fact": "Zazie Beetz will be back as Arthur’s neighbor and entirely unwitting love interest, Sophie.",
+        "title": "The future of DC movies in 2022 and beyond",
+        "source": "Polygon",
+        "date": "2023-10-24",
+        "url": "https://www.polygon.com/movies/22352001/new-dc-movies-release-schedule"
+      },
+      {
+        "fact": "But then, there’s MJ as well who has made a comeback from the first installment.",
+        "title": "Mary Jane in Marvel’s Spider-Man 2 Is a Disguised Superhero, in a Good Way",
+        "source": "Essentially Sports",
+        "date": "2023-11-01",
+        "url": "https://www.essentiallysports.com/esports-news-perspective-mary-jane-aka-mj-in-marvels-spider-man-2-is-a-disguised-superhero-but-in-a-good-way/"
+      }
+    ]
+  },
+  {
+    "id": "q0454",
+    "type": "comparison_query",
+    "question": "Does 'The Verge' article on Prime Big Deal Days indicate that there are no gaming deals for the same range of gaming platforms as 'Polygon' staff play games on, including PlayStation 5, PS4, Xbox Series X / S, Nintendo Switch, and PC?",
+    "answer": "No",
+    "evidence": [
+      {
+        "fact": "Here, we’ll go over all the best gaming deals we can scrounge up during Prime Big Deal Days across PlayStation 5, PS4, Xbox Series X / S, Nintendo Switch, and PC.",
+        "title": "The best October Prime Day gaming deals",
+        "source": "The Verge",
+        "date": "2023-10-10",
+        "url": "https://www.theverge.com/23909229/amazon-october-prime-day-best-gaming-game-deals-2023"
+      },
+      {
+        "fact": "At Polygon, we play games on a lot of consoles and platforms — both new and old.",
+        "title": "The best controllers for PC gaming",
+        "source": "Polygon",
+        "date": "2023-11-17",
+        "url": "https://www.polygon.com/what-to-buy/23658092/best-controllers-pc-gaming"
+      }
+    ]
+  },
+  {
+    "id": "q0164",
+    "type": "comparison_query",
+    "question": "Does the article from The Age suggest that the economic conditions of people have worsened, impacting the middle class and their shopping habits, in contrast to Engadget's focus on providing Engadget readers with updates on Black Friday deals without discussing the economic conditions?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "fact": "“People are paid shit now so there’s no middle class any more so they desperately need these Black Friday sales in order to get all the Christmas gifts for their kids, otherwise they can’t afford them.",
+        "title": "This horror flick boasts the best opening 13 minutes of a film you’ll see this year",
+        "source": "The Age",
+        "date": "2023-11-15",
+        "url": "https://www.theage.com.au/culture/movies/this-horror-flick-boasts-the-best-opening-13-minutes-of-a-film-you-ll-see-this-year-20231114-p5ejun.html?ref=rss&utm_medium=rss&utm_source=rss_culture"
+      },
+      {
+        "fact": "We'll be updating our list regularly in the lead-up to Black Friday, so check back to catch all of the latest Black Friday deals.",
+        "title": "The 53 best Black Friday deals we could find at Amazon, Walmart, Target and more",
+        "source": "Engadget",
+        "date": "2023-11-19",
+        "url": "https://www.engadget.com/the-53-best-black-friday-deals-we-could-find-at-amazon-walmart-target-and-more-151323236.html?src=rss"
+      }
+    ]
+  },
+  {
+    "id": "q1496",
+    "type": "comparison_query",
+    "question": "Do the 'Business Line' article's criteria for high networth investors to evaluate investment options, which include historical performance and management team assessment, align with the due diligence process that 'The Verge' claims major VC firms undertake, involving thorough investigation before investing?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "fact": "It’s important to consider the past track record and management team before making investment decisions.",
+        "title": "Investment options for high networth investors",
+        "source": "Business Line",
+        "date": "2023-10-28",
+        "url": "https://www.thehindubusinessline.com/portfolio/personal-finance/investment-options-for-high-networth-investors/article67465515.ece"
+      },
+      {
+        "fact": "Plus, major VC firms had invested, and “they don’t commit hundreds of millions without doing due diligence, checking the books, the accountancy of the firm, going through several compliance process[es], so that was a vote of confidence for me,” Juilliard said.",
+        "title": "Is Sam Bankman-Fried’s defense even trying to win?",
+        "source": "The Verge",
+        "date": "2023-10-04",
+        "url": "https://www.theverge.com/2023/10/4/23903986/sam-bankman-fried-opening-statements-trial-fraud"
+      }
+    ]
+  },
+  {
+    "id": "q0715",
+    "type": "comparison_query",
+    "question": "Does the Sporting News article suggest that the Dallas Cowboys' late offensive effectiveness was a factor in the game's outcome, while the same source implies that Frank Reich's position as head coach is at risk due to the Carolina Panthers' poor offensive performance throughout the game?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "fact": "10:59 p.m. — The Cowboys are moving the ball now, when it's a bit too late.",
+        "title": "Cowboys vs. 49ers live score, updates, highlights from NFL 'Sunday Night Football' game",
+        "source": "Sporting News",
+        "date": "2023-10-08",
+        "url": "https://www.sportingnews.com/us/nfl/news/cowboys-49ers-live-score-highlights-sunday-night-football/e46d8e03c6a948aa82f859c3"
+      },
+      {
+        "fact": "Now, there are questions about whether the team's lackluster offense — which averages the fifth-fewest yards (283.4) and sixth-fewest points (17.5) per game this season — could ultimately cause owner David Tepper to move on from Reich after just one season.",
+        "title": "Will the Panthers fire Frank Reich? Impatient David Tepper could turn up Carolina's hot seat with 'Thursday Night Football' loss",
+        "source": "Sporting News",
+        "date": "2023-11-06",
+        "url": "https://www.sportingnews.com/us/nfl/news/frank-reich-fire-panthers-coach-david-tepper/22dc3c4c126054a298377b7b"
+      }
+    ]
+  },
+  {
+    "id": "q0896",
+    "type": "comparison_query",
+    "question": "Does the article from Fortune discussing Ruby Franke's daughter describe the justification for abuse as a form of necessary discipline, in contrast to the article from The Verge which exonerates Catherine Tan of any accusations of sexual harassment and coercion?",
+    "answer": "No",
+    "evidence": [
+      {
+        "fact": "“She was also repeatedly told she was evil and possessed, the punishments were necessary for her to be obedient and repent, and these things were being done to her in order to help her,” the plea agreement said.",
+        "title": "YouTube influencer who gave parenting advice pleads guilty to horrific child abuse",
+        "source": "Fortune",
+        "date": "2023-12-18",
+        "url": "https://fortune.com/2023/12/18/youtube-mom-influencer-parenting-advice-ruby-franke-pleads-guilty-child-abuse-case/"
+      },
+      {
+        "fact": "Tan, who received a copy of the email, explained: “She wrote this long letter accusing me of sexually harassing her, forcing her to be a lesbian.” S. signed with her full name.",
+        "title": "The obsessive tormenter who made professors’ lives miserable",
+        "source": "The Verge",
+        "date": "2023-10-25",
+        "url": "https://www.theverge.com/c/features/23903125/lurker-online-harassment-stalking-asian-academics"
+      }
+    ]
+  },
+  {
+    "id": "q1351",
+    "type": "comparison_query",
+    "question": "Does the article from 'Live Science: The Most Interesting Articles' suggest that the discontinuation of investment in HIV vaccine and cure research is essential for ending the AIDS epidemic, while the 'Business Line' article proposes that engineering bNAbs for an HIV cure is a promising approach, and are both articles aligned in the view that ongoing research is crucial for combating HIV?",
+    "answer": "No",
+    "evidence": [
+      {
+        "fact": "\"We need to continue our investments to find a vaccine, to find a cure,\" she told Live Science.",
+        "title": "We could end the AIDS epidemic in less than a decade. Here's how.",
+        "source": "Live Science: The Most Interesting Articles",
+        "date": "2023-12-01",
+        "url": "https://www.livescience.com/health/hiv/we-could-end-the-aids-epidemic-in-less-than-a-decade-heres-how"
+      },
+      {
+        "fact": "By engineering bNAbs in a manner similar to mABs for cancer or vaccines (where antibody reaction to neutered virus generates immune protection), HIV cure may be on the horizon.",
+        "title": "Merck, Novo Nordisk, Gilead, Biogen and more: Here are the investment opportunities in global Big Pharma",
+        "source": "Business Line",
+        "date": "2023-11-18",
+        "url": "https://www.thehindubusinessline.com/portfolio/big-story/merck-novo-nordisk-gilead-biogen-and-more-here-are-the-investment-opportunities-in-global-big-pharma/article67543437.ece"
+      }
+    ]
+  },
+  {
+    "id": "q0031",
+    "type": "comparison_query",
+    "question": "Do 'The Verge' and 'Engadget' articles both suggest that 'Consumers' have guides or opportunities to make better purchasing decisions, while 'TechCrunch' discusses 'Consumers' desire for a new model in a different sector?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "fact": "And if you want to do even more research before making a buying decision, we’ve put together guides to the best wireless earbuds and best noise-canceling headphones, which can help you determine which pair is right for you.",
+        "title": "Here are the best deals on headphones and wireless earbuds we could find",
+        "source": "The Verge",
+        "date": "2023-12-07",
+        "url": "https://www.theverge.com/22307388/wireless-earbuds-deals-airpods-galaxy-buds-powerbeats"
+      },
+      {
+        "fact": "Or, if you missed out on any of the deals from Prime Day in July, this year's \"Prime Big Deal Days\" will let you make up for that.",
+        "title": "The 30 best Amazon Prime Day deals for October 2023",
+        "source": "Engadget",
+        "date": "2023-10-10",
+        "url": "https://www.engadget.com/best-october-amazon-prime-day-deals-100020186.html?src=rss"
+      },
+      {
+        "fact": "Consumers are hungry for a new way of social networking, where trust and safety are paramount and power isn’t centralized with a Big Tech CEO in charge… or at least that’s what Mozilla believes.",
+        "title": "Why Mozilla is betting on a decentralized social networking future",
+        "source": "TechCrunch",
+        "date": "2023-11-03",
+        "url": "https://techcrunch.com/2023/11/03/why-mozilla-is-betting-on-a-decentralized-social-networking-future/"
+      }
+    ]
+  },
+  {
+    "id": "q0306",
+    "type": "comparison_query",
+    "question": "Does the Polygon article suggest that Spider-Man embodies the spirit of Thanksgiving in a way that aligns with the portrayal of Thanksgiving as a time for gratitude and togetherness described in The Independent - Life and Style article?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "fact": "We identify with his struggles and his little glimmers of connection and triumph — which makes him the perfect superhero for Thanksgiving.",
+        "title": "Thanksgiving is Spider-Man’s holiday",
+        "source": "Polygon",
+        "date": "2023-11-23",
+        "url": "https://www.polygon.com/23971196/spider-man-thanksgiving-connection-holiday"
+      },
+      {
+        "fact": "Apart from the food - arguably the main component of the day - the holiday is a beloved time of year when Americans come together to celebrate what they are thankful for, either with family or friends.",
+        "title": "Why do Americans celebrate Thanksgiving?",
+        "source": "The Independent - Life and Style",
+        "date": "2023-11-11",
+        "url": "https://www.independent.co.uk/life-style/history-of-thanksgiving-americans-b2445625.html"
+      }
+    ]
+  },
+  {
+    "id": "q1029",
+    "type": "comparison_query",
+    "question": "Did the Sporting News article report on Derrick Henry's inability to return to the game due to a head injury, while the CBSSports.com article describe Cooper Kupp's exit from the game for locker room evaluation after an on-field incident, and do both instances involve players not continuing in their respective games?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "fact": "He immediately left the game and proceeded to the locker room following the hit, and it was confirmed that he would not return with a head injury.",
+        "title": "Fantasy Football RB Rankings Week 14: Who to start, best sleepers at running back",
+        "source": "Sporting News",
+        "date": "2023-12-07",
+        "url": "https://www.sportingnews.com/us/fantasy/news/fantasy-football-rb-rankings-week-14-running-backs-sleepers/7dba90c2816610df4860c264"
+      },
+      {
+        "fact": "The former All-Pro, who battled a lingering hamstring injury earlier this year, received attention on the sidelines after limping off, then left the game for further evaluation in the locker room.",
+        "title": "2023 NFL Week 11 injury roundup: Rams WR Cooper Kupp, Seahawks RB Kenneth Walker III among stars to exit",
+        "source": "CBSSports.com",
+        "date": "2023-11-19",
+        "url": "https://www.cbssports.com/nfl/news/2023-nfl-week-11-injury-roundup-rams-wr-cooper-kupp-seahawks-rb-kenneth-walker-iii-among-stars-to-exit/"
+      }
+    ]
+  },
+  {
+    "id": "q0465",
+    "type": "comparison_query",
+    "question": "Does the TechCrunch article fail to report a specific figure for Uber's operating and net income in Q3, while the Seeking Alpha article discusses the frequency with which 'The company' has surpassed earnings per share and revenue expectations without specifying the financial figures?",
+    "answer": "No",
+    "evidence": [
+      {
+        "fact": "In the third quarter, Uber generated $394 million in operating income and $219 million worth of net income.",
+        "title": "Uber’s Q3 numbers include impressive profitability gains, slower-than-expected growth",
+        "source": "TechCrunch",
+        "date": "2023-11-07",
+        "url": "https://techcrunch.com/2023/11/07/ubers-q3-numbers-profitability-gains/"
+      },
+      {
+        "fact": "Earnings Insight: The company has beaten EPS expectations in 3 of the past 8 quarters and revenue in 5 of those reports.",
+        "title": "Earnings week ahead: Amazon, Microsoft, Alphabet, Meta, Ford, GM and more",
+        "source": "Seeking Alpha",
+        "date": "2023-10-22",
+        "url": "https://seekingalpha.com/news/4022507-earnings-week-ahead-amazon-microsoft-alphabet-ford-general-motors-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+      }
+    ]
+  },
+  {
+    "id": "q0792",
+    "type": "comparison_query",
+    "question": "Did the 'Sporting News' article suggest that the Dallas Cowboys' offensive effectiveness against the 49ers came early in the game, while the same source indicates that Joe Mixon's offensive role for the Cincinnati Bengals has decreased due to Joe Burrow's absence?",
+    "answer": "No",
+    "evidence": [
+      {
+        "fact": "10:59 p.m. — The Cowboys are moving the ball now, when it's a bit too late.",
+        "title": "Cowboys vs. 49ers live score, updates, highlights from NFL 'Sunday Night Football' game",
+        "source": "Sporting News",
+        "date": "2023-10-08",
+        "url": "https://www.sportingnews.com/us/nfl/news/cowboys-49ers-live-score-highlights-sunday-night-football/e46d8e03c6a948aa82f859c3"
+      },
+      {
+        "fact": "Mixon has been forced to step up without Burrow under center, doubling as a runner and receiver for Cincinnati.",
+        "title": "FanDuel Picks Week 14: Best NFL DFS lineup advice for daily fantasy football tournaments",
+        "source": "Sporting News",
+        "date": "2023-12-07",
+        "url": "https://www.sportingnews.com/us/nfl/news/fanduel-picks-week-14-nfl-dfs-lineup-advice-daily-fantasy/ce5e6c67674095677728639b"
+      }
+    ]
+  },
+  {
+    "id": "q0149",
+    "type": "comparison_query",
+    "question": "Does the Engadget article on the Artificial Intelligence Advancement Act of 2023 suggest that the act will not initiate reports on AI regulation and data sharing, while the other Engadget article on the executive order implies that the new reporting requirement will not impact existing AI models and AI companies due to a high threshold for enforcement?",
+    "answer": "No",
+    "evidence": [
+      {
+        "fact": "It’s passage into law would also launch a report into AI regulation in the financial services industry (which the head of the SEC had recently been lamenting) as well as a second report on data sharing and coordination.",
+        "title": "The US Senate and Silicon Valley reconvene for a second AI Insight Forum",
+        "source": "Engadget",
+        "date": "2023-10-25",
+        "url": "https://www.engadget.com/the-us-senate-and-silicon-valley-reconvene-for-a-second-ai-insight-forum-143128622.html?src=rss"
+      },
+      {
+        "fact": "Administration officials were quick to point out that this reporting requirement will not impact any AI models currently available on the market, nor will it impact independent or small- to medium-size AI companies moving forward, as the threshold for enforcement is quite high.",
+        "title": "Sweeping White House AI executive order takes aim at the technology's toughest challenges",
+        "source": "Engadget",
+        "date": "2023-10-30",
+        "url": "https://www.engadget.com/sweeping-white-house-ai-executive-order-takes-aim-at-the-technologys-toughest-challenges-090008655.html?src=rss"
+      }
+    ]
+  },
+  {
+    "id": "q2338",
+    "type": "comparison_query",
+    "question": "Does the article from The Guardian suggest that Britney Spears had more control over her privacy at the age of 16 compared to the control over privacy that the BBC News - Entertainment & Arts article implies Taylor Swift has over her personal experiences?",
+    "answer": "No",
+    "evidence": [
+      {
+        "fact": "But by the age of 16, she is public property – incapable of going outside without being mobbed, and her love of singing and dancing now a lucrative resource.",
+        "title": "‘I was being ritually tortured’: the most shocking moments in Britney Spears’ memoir",
+        "source": "The Guardian",
+        "date": "2023-10-24",
+        "url": "https://www.theguardian.com/music/2023/oct/24/britney-spears-memoir-most-shocking-woman-in-me"
+      },
+      {
+        "fact": "\"It was almost like this very strange, subtle clue to the media that they don't know everything that happened in that relationship, and I can have something really major and traumatic happen to me and they don't know about it,\" she told NPR.",
+        "title": "Taylor Swift's 1989: The stories behind her biggest album",
+        "source": "BBC News - Entertainment & Arts",
+        "date": "2023-10-13",
+        "url": "https://www.bbc.co.uk/news/entertainment-arts-66910595?at_medium=RSS&at_campaign=KARANGA"
+      }
+    ]
+  },
+  {
+    "id": "q0304",
+    "type": "comparison_query",
+    "question": "Do the articles from 'The Independent - Life and Style' about 'Starbucks stores' hours on Thanksgiving and the date of Thanksgiving celebration both provide conflicting information regarding the timing of 'Thanksgiving' events?",
+    "answer": "No",
+    "evidence": [
+      {
+        "fact": "While its usual hours of operation are from 6am to 9pm, stores’ opening and closing times on the holiday vary based on location.",
+        "title": "Thanksgiving 2023: What stores will be open on the holiday?",
+        "source": "The Independent - Life and Style",
+        "date": "2023-11-06",
+        "url": "https://www.independent.co.uk/life-style/thanksgiving-2023-stores-opening-times-walmart-b2416502.html"
+      },
+      {
+        "fact": "Every year, Thanksgiving is celebrated on the fourth Thursday of the month, with the holiday falling on 23 November this year.",
+        "title": "From a Turkey trot to a movie marathon, Friendsgiving celebrations that aren’t a sit-down dinner",
+        "source": "The Independent - Life and Style",
+        "date": "2023-11-17",
+        "url": "https://www.independent.co.uk/life-style/friendsgiving-thanksgiving-activity-ideas-b2445536.html"
+      }
+    ]
+  },
+  {
+    "id": "q0828",
+    "type": "comparison_query",
+    "question": "Does the Sporting News article suggest that a single victory for Michigan's football team could have a similar impact on their season as the loss to the Browns had on the Chicago Bears' playoff hopes, with both teams facing important upcoming games?",
+    "answer": "No",
+    "evidence": [
+      {
+        "fact": "One loss, and all this could unravel, and the Terps and Buckeyes still remain on the schedule.",
+        "title": "Michigan sign-stealing scandal winners and losers, from Jim Harbaugh to Tony Petitti",
+        "source": "Sporting News",
+        "date": "2023-11-11",
+        "url": "https://www.sportingnews.com/us/ncaa-football/news/michigan-scandal-winners-losers-jim-harbaugh-tony-petitti/52ad1c9ec667b556323fa41c"
+      },
+      {
+        "fact": "The loss was also particularly crushing for a team that had won back-to-back games, with a pair of wild-card contenders in the Vikings and Packers losing this weekend.",
+        "title": "Browns survive Bears Hail Mary on wild, near-catch by Darnell Mooney: 'Damn near s— myself'",
+        "source": "Sporting News",
+        "date": "2023-12-17",
+        "url": "https://www.sportingnews.com/us/nfl/news/bears-hail-mary-darnell-mooney-browns/ee147cccbf7ad4ae91ce0ea1"
+      }
+    ]
+  },
+  {
+    "id": "q1683",
+    "type": "comparison_query",
+    "question": "Does the TechCrunch article discussing the expansion of Google Maps with AI technology disagree with the TechCrunch article on LinkedIn's introduction of new AI features in terms of both companies enhancing their products with artificial intelligence?",
+    "answer": "No",
+    "evidence": [
+      {
+        "fact": "The feature is currently available in France, Germany, Japan, the U.K. and the U.S., with plans for further expansion.",
+        "title": "If your startup doesn’t seem impossible at first, it’s not hard enough",
+        "source": "TechCrunch",
+        "date": "2023-11-03",
+        "url": "https://techcrunch.com/2023/11/03/if-your-startup-doesnt-seem-impossible-at-first-its-not-hard-enough/"
+      },
+      {
+        "fact": "LinkedIn leans into AI tools: LinkedIn this week unveiled a string of new AI features spanning its job hunting, marketing and sales products, Ingrid writes.",
+        "title": "Sam Altman backs teens’ startup, Google unveils the Pixel 8 and TikTok tests an ad-free tier",
+        "source": "TechCrunch",
+        "date": "2023-10-07",
+        "url": "https://techcrunch.com/2023/10/07/sam-altman-backs-a-teens-startup-google-unveils-the-pixel-8-and-tiktok-tests-an-ad-free-tier/"
+      }
+    ]
+  },
+  {
+    "id": "q2186",
+    "type": "comparison_query",
+    "question": "Does 'The Verge' article on Black Friday deals mention the same discount for \"Hasbro's Jenga: Super Mario Edition\" as the discount 'The Verge' reports for the 'Wi-Fi Kasa smart outdoor plug' on Amazon?",
+    "answer": "No",
+    "evidence": [
+      {
+        "fact": "Hasbro’s Jenga: Super Mario Edition is selling for $14.99 ($7 off) at Amazon.",
+        "title": "The best Black Friday deals you can get for under $25",
+        "source": "The Verge",
+        "date": "2023-11-23",
+        "url": "https://www.theverge.com/23971355/black-friday-2023-tech-deals-under-25-cyber-monday"
+      },
+      {
+        "fact": "On sale for just $16 on Amazon, a 36 percent savings, it has two waterproof outlets that work with Alexa and Google Home.",
+        "title": "The best Prime Day smart home deals",
+        "source": "The Verge",
+        "date": "2023-10-10",
+        "url": "https://www.theverge.com/23906464/amazon-october-prime-day-best-smart-home-deals-device-google-alexa-2023"
+      }
+    ]
+  },
+  {
+    "id": "q1540",
+    "type": "comparison_query",
+    "question": "Did the article from The Verge about \"Hasbro's Jenga: Super Mario Edition\" and the article from Engadget about the '9th generation iPad' both report an increase in price on their respective products during the Black Friday sales on Amazon?",
+    "answer": "No",
+    "evidence": [
+      {
+        "fact": "Hasbro’s Jenga: Super Mario Edition is selling for $14.99 ($7 off) at Amazon.",
+        "title": "The best Black Friday deals you can get for under $25",
+        "source": "The Verge",
+        "date": "2023-11-23",
+        "url": "https://www.theverge.com/23971355/black-friday-2023-tech-deals-under-25-cyber-monday"
+      },
+      {
+        "fact": "For a few hours during the Black Friday sales, the 9th generation iPad went as low as $229 at Amazon.",
+        "title": "The best Apple Cyber Monday deals of 2023: Save on AirPods, iPads, Apple Watches and more",
+        "source": "Engadget",
+        "date": "2023-11-27",
+        "url": "https://www.engadget.com/the-best-apple-cyber-monday-deals-of-2023-save-on-airpods-ipads-apple-watches-and-more-100030003.html?src=rss"
+      }
+    ]
+  },
+  {
+    "id": "q1310",
+    "type": "comparison_query",
+    "question": "Did the TalkSport article indicate that Manchester United's defensive performance in the Champions League group stages was better than in previous seasons, while The Independent - Sports article implies that Erik ten Hag's past experience in the Champions League with Ajax was less successful?",
+    "answer": "No",
+    "evidence": [
+      {
+        "fact": "United have also conceded 14 goals in the Champions League group stages, a new and unwanted record for the club that could get worse when they face Bayern in the final match.",
+        "title": "Leaky defence ‘isn’t good enough’ and ‘scars’ grow from throwing away leads – It’s all going wrong for Manchester United in Europe",
+        "source": "TalkSport",
+        "date": "2023-11-29",
+        "url": "https://talksport.com/football/1659923/man-utd-defending-scars-champions-league/"
+      },
+      {
+        "fact": "Ten Hag cannot call upon his personal history in such a way; the Champions League final he almost reached was with Ajax.",
+        "title": "Erik ten Hag could pay the price for Manchester United’s incompetent Champions League campaign",
+        "source": "The Independent - Sports",
+        "date": "2023-12-12",
+        "url": "https://www.independent.co.uk/sport/football/erik-ten-hag-manchester-united-champions-league-exit-b2462804.html"
+      }
+    ]
+  },
+  {
+    "id": "q2490",
+    "type": "temporal_query",
+    "question": "Is the reporting on the operating hours of Starbucks stores on Thanksgiving by 'The Independent - Life and Style' after November 6, 2023, consistent with the information provided about the date of Thanksgiving in 2023 in a later article by the same source?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "fact": "While its usual hours of operation are from 6am to 9pm, stores’ opening and closing times on the holiday vary based on location.",
+        "title": "Thanksgiving 2023: What stores will be open on the holiday?",
+        "source": "The Independent - Life and Style",
+        "date": "2023-11-06",
+        "url": "https://www.independent.co.uk/life-style/thanksgiving-2023-stores-opening-times-walmart-b2416502.html"
+      },
+      {
+        "fact": "Every year, Thanksgiving is celebrated on the fourth Thursday of the month, with the holiday falling on 23 November this year.",
+        "title": "From a Turkey trot to a movie marathon, Friendsgiving celebrations that aren’t a sit-down dinner",
+        "source": "The Independent - Life and Style",
+        "date": "2023-11-17",
+        "url": "https://www.independent.co.uk/life-style/friendsgiving-thanksgiving-activity-ideas-b2445536.html"
+      }
+    ]
+  },
+  {
+    "id": "q2555",
+    "type": "temporal_query",
+    "question": "Between the report by Business Today | Latest Stock Market And Economy News India on an event involving Israel published on October 7, 2023, and the reports by Fortune on the situation in Gaza involving Israel published on October 13, 2023, was there a change in the status of Israel's actions regarding Gaza?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "fact": "Israel stopped allowing deliveries of food, fuel and other supplies to Gaza’s 2.3 million residents on Oct. 10, 2023, and is reportedly preparing for a ground invasion.",
+        "title": "Israel's blockade of Gaza means that a region the size of Philadelphia faces a real risk of starvation, says Peace Studies scholar",
+        "source": "Fortune",
+        "date": "2023-10-13",
+        "url": "https://fortune.com/2023/10/13/israel-blockade-gaza-hamas-war-starvation-food-insecurity/"
+      },
+      {
+        "fact": "While Israel has granted permits to about 17,000 Gaza residents to enter and work in Israel, the food, fuel and medical supplies that people in Gaza use all first pass through Israel.",
+        "title": "Israel's blockade of Gaza means that a region the size of Philadelphia faces a real risk of starvation, says Peace Studies scholar",
+        "source": "Fortune",
+        "date": "2023-10-13",
+        "url": "https://fortune.com/2023/10/13/israel-blockade-gaza-hamas-war-starvation-food-insecurity/"
+      },
+      {
+        "fact": "Another user said that no one can carry out such a major attack against Israel without intelligence support.",
+        "title": "&#039;Massive intel failure by Mossad&#039;: Hamas&#039; surprise attack on Israel shocks internet",
+        "source": "Business Today | Latest Stock Market And Economy News India",
+        "date": "2023-10-07",
+        "url": "https://www.businesstoday.in/latest/world/story/massive-intel-failure-by-mossad-hamas-surprise-attack-on-israel-shocks-internet-401106-2023-10-07?utm_source=rssfeed"
+      }
+    ]
+  },
+  {
+    "id": "q1452",
+    "type": "temporal_query",
+    "question": "Was the performance of the Chicago Bears' defense reported as improved by Yardbarker after Sporting News highlighted a sack by the Bears' defense on Joshua Dobbs during the NFL 'Monday Night Football' game?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "fact": "9:47 p.m. — The Bears answer right back and sack Dobbs, with Sweat and Brisker in there to take him down.",
+        "title": "Bears vs. Vikings live score, updates, highlights from NFL 'Monday Night Football' game",
+        "source": "Sporting News",
+        "date": "2023-11-27",
+        "url": "https://www.sportingnews.com/us/nfl/news/bears-vikings-live-score-highlights-monday-night-football/9e0ddaf702f99e7aec9645db"
+      },
+      {
+        "fact": "In his second season as HC, the defense has improved, but positive results are hard to come by behind a lackluster offense ranked 19th in yards (323.2) and 21st in points per game (20.2).",
+        "title": "Hottest seat on each NFC team: Buns burning for these four head coaches",
+        "source": "Yardbarker",
+        "date": "2023-11-30",
+        "url": "https://www.yardbarker.com/nfl/articles/hottest_seat_on_each_nfc_team_buns_burning_for_these_four_head_coaches/s1_13132_39607617"
+      }
+    ]
+  },
+  {
+    "id": "q1588",
+    "type": "temporal_query",
+    "question": "Did The Guardian's report on October 24, 2023, regarding Britney Spears' experiences at the age of 21 maintain consistency in the narrative of her struggles with autonomy and public scrutiny, after The Independent - Life and Style reported on Britney Spears' voluntary lithium intake on October 18, 2023?",
+    "answer": "No",
+    "evidence": [
+      {
+        "fact": "But by the age of 16, she is public property – incapable of going outside without being mobbed, and her love of singing and dancing now a lucrative resource.",
+        "title": "‘I was being ritually tortured’: the most shocking moments in Britney Spears’ memoir",
+        "source": "The Guardian",
+        "date": "2023-10-24",
+        "url": "https://www.theguardian.com/music/2023/oct/24/britney-spears-memoir-most-shocking-woman-in-me"
+      },
+      {
+        "fact": "In a Los Angeles court hearing at the time, Spears alleged that she had been forced to take lithium against her will.",
+        "title": "From Justin Timberlake to Sam Asghari: A timeline of Britney Spears’ relationships",
+        "source": "The Independent - Life and Style",
+        "date": "2023-10-18",
+        "url": "https://www.independent.co.uk/life-style/justin-timberlake-sam-asghari-britney-spears-b2431507.html"
+      }
+    ]
+  },
+  {
+    "id": "q0451",
+    "type": "temporal_query",
+    "question": "Between the Sporting News report on Lionel Messi's participation with Inter Miami published on October 7, 2023, and the Sporting News report on Lionel Messi's influence on Argentina's forward line published on October 12, 2023, was there no change in the focus of Messi's involvement from club performance to international team mentorship?",
+    "answer": "No",
+    "evidence": [
+      {
+        "fact": "He is helping to usher in a youth movement up front for Argentina, with Julian Alvarez and Alejandro Garnacho considered the future of the forward line.",
+        "title": "Watch Argentina vs Paraguay live stream, TV channel, lineups, betting odds for World Cup qualifying match",
+        "source": "Sporting News",
+        "date": "2023-10-12",
+        "url": "https://www.sportingnews.com/us/soccer/news/watch-argentina-vs-paraguay-stream-tv-lineups-odds-qualifying/9852101b5448230da880d549"
+      },
+      {
+        "fact": "Messi, who had missed the last four games due to injury, returned to play 35 minutes off the bench, but by the time he stepped on the pitch, Inter Miami’s early dominance in the match had come and gone.",
+        "title": "Inter Miami vs FC Cincinnati live score, result, updates, highlights with Lionel Messi's MLS playoffs on line",
+        "source": "Sporting News",
+        "date": "2023-10-07",
+        "url": "https://www.sportingnews.com/us/soccer/news/inter-miami-vs-fc-cincinnati-live-score-result-highlights-mls/6288f57a14a413f02512e266"
+      }
+    ]
+  },
+  {
+    "id": "q0360",
+    "type": "temporal_query",
+    "question": "After The Independent - Life and Style reported on Britney Spears' forced lithium intake on October 18, 2023, did The Guardian's report on October 24, 2023, regarding Britney Spears' experiences at the age of 16 maintain consistency in the narrative of her struggles with autonomy and public scrutiny?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "fact": "But by the age of 16, she is public property – incapable of going outside without being mobbed, and her love of singing and dancing now a lucrative resource.",
+        "title": "‘I was being ritually tortured’: the most shocking moments in Britney Spears’ memoir",
+        "source": "The Guardian",
+        "date": "2023-10-24",
+        "url": "https://www.theguardian.com/music/2023/oct/24/britney-spears-memoir-most-shocking-woman-in-me"
+      },
+      {
+        "fact": "In a Los Angeles court hearing at the time, Spears alleged that she had been forced to take lithium against her will.",
+        "title": "From Justin Timberlake to Sam Asghari: A timeline of Britney Spears’ relationships",
+        "source": "The Independent - Life and Style",
+        "date": "2023-10-18",
+        "url": "https://www.independent.co.uk/life-style/justin-timberlake-sam-asghari-britney-spears-b2431507.html"
+      }
+    ]
+  },
+  {
+    "id": "q2030",
+    "type": "temporal_query",
+    "question": "Between the Sporting News report on Lionel Messi's involvement with Inter Miami published on October 7, 2023, and the Sporting News report on Lionel Messi's contribution to Argentina's youth movement in the forward line published on October 12, 2023, was there no change in the focus of Messi's football activities as reported by the same news source?",
+    "answer": "No",
+    "evidence": [
+      {
+        "fact": "He is helping to usher in a youth movement up front for Argentina, with Julian Alvarez and Alejandro Garnacho considered the future of the forward line.",
+        "title": "Watch Argentina vs Paraguay live stream, TV channel, lineups, betting odds for World Cup qualifying match",
+        "source": "Sporting News",
+        "date": "2023-10-12",
+        "url": "https://www.sportingnews.com/us/soccer/news/watch-argentina-vs-paraguay-stream-tv-lineups-odds-qualifying/9852101b5448230da880d549"
+      },
+      {
+        "fact": "2 hours to kickoff: A report from well-connected Argentine journalist Gaston Edul last night indicated that Inter Miami are likely to have Lionel Messi back for this match in some capacity.",
+        "title": "Inter Miami vs FC Cincinnati live score, result, updates, highlights with Lionel Messi's MLS playoffs on line",
+        "source": "Sporting News",
+        "date": "2023-10-07",
+        "url": "https://www.sportingnews.com/us/soccer/news/inter-miami-vs-fc-cincinnati-live-score-result-highlights-mls/6288f57a14a413f02512e266"
+      }
+    ]
+  },
+  {
+    "id": "q0023",
+    "type": "temporal_query",
+    "question": "Was there inconsistency in Jada Pinkett Smith's statements regarding what she learned from her children after The Independent - Life and Style's report on her views on self-acceptance published at 13:41:30, and before The Independent - Life and Style's subsequent report on the same topic published at 15:48:10 on the same day?",
+    "answer": "No",
+    "evidence": [
+      {
+        "fact": "This isn’t the first time that Jada has opened up about her long-term commitment to her husband.",
+        "title": "Jada Pinkett Smith reveals why she and Will Smith never signed a prenup",
+        "source": "The Independent - Life and Style",
+        "date": "2023-10-16",
+        "url": "https://www.independent.co.uk/life-style/jada-pinkett-will-smith-prenup-b2430529.html"
+      },
+      {
+        "fact": "Jada then praised her children for how they’ve helped her grow, adding: “My children, they’re little gurus.",
+        "title": "Jada Pinkett Smith reveals why she and Will Smith never signed a prenup",
+        "source": "The Independent - Life and Style",
+        "date": "2023-10-16",
+        "url": "https://www.independent.co.uk/life-style/jada-pinkett-will-smith-prenup-b2430529.html"
+      },
+      {
+        "fact": "She praised her and Will’s two children - Jaden, 25, and Willow, 22 - for being her “little gurus” throughout this time, noting that they’ve taught her “a deep sense of self-acceptance”.",
+        "title": "Jada Pinkett Smith and Will Smith have been separated since 2016 - when should couples just get divorced?",
+        "source": "The Independent - Life and Style",
+        "date": "2023-10-16",
+        "url": "https://www.independent.co.uk/life-style/will-smith-jada-separation-divorce-b2429576.html"
+      }
+    ]
+  },
+  {
+    "id": "q1504",
+    "type": "temporal_query",
+    "question": "Considering the injury updates reported by CBSSports.com on November 19, 2023, regarding Cooper Kupp and the subsequent report by Sporting News on December 7, 2023, about Derrick Henry, does the sequence of reports indicate that both players suffered in-game injuries that led to them leaving their respective games for further evaluation or not returning to the game?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "fact": "He immediately left the game and proceeded to the locker room following the hit, and it was confirmed that he would not return with a head injury.",
+        "title": "Fantasy Football RB Rankings Week 14: Who to start, best sleepers at running back",
+        "source": "Sporting News",
+        "date": "2023-12-07",
+        "url": "https://www.sportingnews.com/us/fantasy/news/fantasy-football-rb-rankings-week-14-running-backs-sleepers/7dba90c2816610df4860c264"
+      },
+      {
+        "fact": "The former All-Pro, who battled a lingering hamstring injury earlier this year, received attention on the sidelines after limping off, then left the game for further evaluation in the locker room.",
+        "title": "2023 NFL Week 11 injury roundup: Rams WR Cooper Kupp, Seahawks RB Kenneth Walker III among stars to exit",
+        "source": "CBSSports.com",
+        "date": "2023-11-19",
+        "url": "https://www.cbssports.com/nfl/news/2023-nfl-week-11-injury-roundup-rams-wr-cooper-kupp-seahawks-rb-kenneth-walker-iii-among-stars-to-exit/"
+      }
+    ]
+  },
+  {
+    "id": "q0227",
+    "type": "temporal_query",
+    "question": "Between the report by Business Today | Latest Stock Market And Economy News India on an event involving Israel published on October 7, 2023, and the reports by Fortune on the situation in Gaza involving Israel published on October 13, 2023, was there no change in the status of Israel's actions regarding Gaza?",
+    "answer": "No",
+    "evidence": [
+      {
+        "fact": "Israel stopped allowing deliveries of food, fuel and other supplies to Gaza’s 2.3 million residents on Oct. 10, 2023, and is reportedly preparing for a ground invasion.",
+        "title": "Israel's blockade of Gaza means that a region the size of Philadelphia faces a real risk of starvation, says Peace Studies scholar",
+        "source": "Fortune",
+        "date": "2023-10-13",
+        "url": "https://fortune.com/2023/10/13/israel-blockade-gaza-hamas-war-starvation-food-insecurity/"
+      },
+      {
+        "fact": "While Israel has granted permits to about 17,000 Gaza residents to enter and work in Israel, the food, fuel and medical supplies that people in Gaza use all first pass through Israel.",
+        "title": "Israel's blockade of Gaza means that a region the size of Philadelphia faces a real risk of starvation, says Peace Studies scholar",
+        "source": "Fortune",
+        "date": "2023-10-13",
+        "url": "https://fortune.com/2023/10/13/israel-blockade-gaza-hamas-war-starvation-food-insecurity/"
+      },
+      {
+        "fact": "Another user said that no one can carry out such a major attack against Israel without intelligence support.",
+        "title": "&#039;Massive intel failure by Mossad&#039;: Hamas&#039; surprise attack on Israel shocks internet",
+        "source": "Business Today | Latest Stock Market And Economy News India",
+        "date": "2023-10-07",
+        "url": "https://www.businesstoday.in/latest/world/story/massive-intel-failure-by-mossad-hamas-surprise-attack-on-israel-shocks-internet-401106-2023-10-07?utm_source=rssfeed"
+      }
+    ]
+  },
+  {
+    "id": "q0903",
+    "type": "temporal_query",
+    "question": "Was the policy on price matching for customers at HP inconsistent according to The Verge before Polygon reported on the ineligibility for price matching on purchases?",
+    "answer": "No",
+    "evidence": [
+      {
+        "fact": "According to HP’s website, the company will match the current pre-tax price for new comparable PCs and identical HP printer, display, and accessory model numbers from nationally recognized online retailers, such as Dell, Amazon, Newegg, and Best Buy.",
+        "title": "Know the price-matching policies for Best Buy, Target, Walmart, and others",
+        "source": "The Verge",
+        "date": "2023-10-25",
+        "url": "https://www.theverge.com/21570383/price-matching-policy-apple-google-microsoft"
+      },
+      {
+        "fact": "You may be eligible for a price match on a purchase, but the rules for submitting documentation vary depending on whether you’re shopping online or in store.",
+        "title": "How to tackle Black Friday shopping like a boss",
+        "source": "Polygon",
+        "date": "2023-11-12",
+        "url": "https://www.polygon.com/23934751/black-friday-cyber-monday-2023-time-price-matching-returns"
+      }
+    ]
+  },
+  {
+    "id": "q1645",
+    "type": "temporal_query",
+    "question": "Is the reporting on the Northern Lights visibility in the UK by 'The Independent - Travel' consistent with the observations of the aurora borealis reported by 'Live Science: The Most Interesting Articles' between November 9, 2023, and December 21, 2023?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "fact": "As with most places in the UK, you’re more likely to see the lights between October and March.",
+        "title": "The best places to see the Northern Lights in the UK",
+        "source": "The Independent - Travel",
+        "date": "2023-12-21",
+        "url": "https://www.independent.co.uk/travel/uk/northern-lights-uk-2023-b2467851.html"
+      },
+      {
+        "fact": "Philip McErlean witnessed the aurora borealis shine above the southern shores of Lough Neagh, Northern Ireland.",
+        "title": "See stunning images of STEVE and auroras from this weekend's powerful solar storm",
+        "source": "Live Science: The Most Interesting Articles",
+        "date": "2023-11-09",
+        "url": "https://www.livescience.com/space/astronomy/see-stunning-images-of-steve-and-auroras-from-this-weekends-powerful-solar-storm"
+      }
+    ]
+  },
+  {
+    "id": "q0530",
+    "type": "temporal_query",
+    "question": "Between the Sporting News report on Inter Miami's season ticket prices following Lionel Messi's arrival published on October 4, 2023, and the Sporting News report on Inter Miami's exclusion from the MLS playoffs published on October 7, 2023, was there a change in the team's postseason prospects as reported by the news source?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "fact": "Likely with the sole intent of keeping Messi fit in that time off, and the added bonus of raking in significant cash, Inter Miami scheduled a two-match tour of China in early November after their regular season concluded.",
+        "title": "Inter Miami friendly matches for 2024 preseason: Lionel Messi to play Newell's Old Boys, China tour cancelled",
+        "source": "Sporting News",
+        "date": "2023-11-30",
+        "url": "https://www.sportingnews.com/us/soccer/news/inter-miami-friendly-matches-2024-preseason-lionel-messi/4c4d6891ade0c8ddd2512bf7"
+      },
+      {
+        "fact": "Eventually, Alvaro Barreal’s 78th-minute goal ended any hope that Inter Miami had to complete a stunning playoff charge, and the defeat coupled with CF Montreal’s big 4-1 victory over Portland means Inter Miami are officially out of the postseason running.",
+        "title": "Inter Miami vs FC Cincinnati live score, result, updates, highlights with Lionel Messi's MLS playoffs on line",
+        "source": "Sporting News",
+        "date": "2023-10-07",
+        "url": "https://www.sportingnews.com/us/soccer/news/inter-miami-vs-fc-cincinnati-live-score-result-highlights-mls/6288f57a14a413f02512e266"
+      },
+      {
+        "fact": "Lionel Messi's arrival at Inter Miami has brought with it a craze for fans to get a glimpse of one of the sport's most talented and legendary players of all time.",
+        "title": "Inter Miami season tickets: Lionel Messi demand causes 2024 prices soar to most expensive in world",
+        "source": "Sporting News",
+        "date": "2023-10-04",
+        "url": "https://www.sportingnews.com/us/soccer/news/inter-miami-season-tickets-messi-2024-prices-expensive-world/94a7a0825eec97b57cc1df4a"
+      }
+    ]
+  },
+  {
+    "id": "q2432",
+    "type": "temporal_query",
+    "question": "Between the Polygon article published on September 28, 2023, discussing \"Hellraiser (film)\" and the FOX News - Lifestyle article published on October 30, 2023, mentioning \"The Exorcist (book and movie),\" is there consistency in reporting the adaptation sequence of the original works into films?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "fact": "Doe's story was adapted into the 1971 book \"The Exorcist\" by William Peter Blatty, which was then made into the 1973 movie starring Ellen Burstyn and Linda Blair.",
+        "title": "'Angels, demons, spirits and souls do exist,' says exorcist priest who warns against Ouija board use",
+        "source": "FOX News - Lifestyle",
+        "date": "2023-10-30",
+        "url": "https://www.foxnews.com/lifestyle/angels-demons-spirits-souls-do-exist-exorcist-priest-warns-ouija-board-use"
+      },
+      {
+        "fact": "Clive Barker’s 1987 directorial debut adapts his 1986 novella The Hellbound Heart to tell the story of Larry (Andrew Robinson) and Julia Cotton (Clare Higgins).",
+        "title": "The best horror movies you can watch right now",
+        "source": "Polygon",
+        "date": "2023-09-28",
+        "url": "https://www.polygon.com/22725152/best-horror-movies-netflix-amazon-prime-hulu-hbo"
+      }
+    ]
+  },
+  {
+    "id": "q1275",
+    "type": "temporal_query",
+    "question": "Has the approach to content moderation by social media companies, as reported by TechCrunch, changed from the time when the Supreme Court was set to hear cases on state laws restricting moderation (published at '2023-10-04T20:07:42+00:00') to the period when Twitter (now called X) under Elon Musk's leadership implemented a crowdsourced moderation system (published at '2023-11-03T17:43:00+00:00')?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "fact": "Last week, the Supreme Court decided that it would hear the pair of cases, which revolve around Republicans crafting state-specific laws that order platforms to keep their hands off of some social media posts.",
+        "title": "What’s at stake in the Supreme Court’s landmark social media case",
+        "source": "TechCrunch",
+        "date": "2023-10-04",
+        "url": "https://techcrunch.com/2023/10/04/supreme-court-social-media-case-content-moderation-explained/"
+      },
+      {
+        "fact": "Under Musk, Twitter — now called X — has prioritized “free speech” managed by crowdsourced-based moderation.",
+        "title": "Why Mozilla is betting on a decentralized social networking future",
+        "source": "TechCrunch",
+        "date": "2023-11-03",
+        "url": "https://techcrunch.com/2023/11/03/why-mozilla-is-betting-on-a-decentralized-social-networking-future/"
+      }
+    ]
+  },
+  {
+    "id": "q0921",
+    "type": "temporal_query",
+    "question": "Between the report from 'The Verge' on 2023-11-24 and the report from 'Wired' on 2023-11-25, is there consistency in the focus on the utility of charging devices such as 'Universal travel adapters' and '10,000-mAh capacity power bank' during Black Friday sales?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "fact": "Depending on which one you get, it might come with USB ports so you can charge multiple devices in one outlet.",
+        "title": "Some of our favorite devices are on sale for Black Friday.",
+        "source": "The Verge",
+        "date": "2023-11-24",
+        "url": "https://www.theverge.com/23969272/black-friday-cyber-monday-tech-deals-verge-staff-favorites"
+      },
+      {
+        "fact": "With a 10,000-mAh capacity, WIRED contributor Simon Hill says it charged his iPhone 14 Pro once and then delivered an additional 64 percent the second time before tapping out.",
+        "title": "54 Best Apple Black Friday Deals (2023): iPad, Apple Watch, AirPods",
+        "source": "Wired",
+        "date": "2023-11-25",
+        "url": "https://www.wired.com/story/best-apple-black-friday-deals-2023-2/"
+      }
+    ]
+  },
+  {
+    "id": "q1749",
+    "type": "temporal_query",
+    "question": "After The Independent - Life and Style's report on Jada Pinkett Smith's views on self-acceptance published at 13:41:30, and The Independent - Life and Style's subsequent report on the same topic published at 15:48:10 on the same day, was there consistency in Jada Pinkett Smith's statements regarding what she learned from her children?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "fact": "This isn’t the first time that Jada has opened up about her long-term commitment to her husband.",
+        "title": "Jada Pinkett Smith reveals why she and Will Smith never signed a prenup",
+        "source": "The Independent - Life and Style",
+        "date": "2023-10-16",
+        "url": "https://www.independent.co.uk/life-style/jada-pinkett-will-smith-prenup-b2430529.html"
+      },
+      {
+        "fact": "Jada then praised her children for how they’ve helped her grow, adding: “My children, they’re little gurus.",
+        "title": "Jada Pinkett Smith reveals why she and Will Smith never signed a prenup",
+        "source": "The Independent - Life and Style",
+        "date": "2023-10-16",
+        "url": "https://www.independent.co.uk/life-style/jada-pinkett-will-smith-prenup-b2430529.html"
+      },
+      {
+        "fact": "She praised her and Will’s two children - Jaden, 25, and Willow, 22 - for being her “little gurus” throughout this time, noting that they’ve taught her “a deep sense of self-acceptance”.",
+        "title": "Jada Pinkett Smith and Will Smith have been separated since 2016 - when should couples just get divorced?",
+        "source": "The Independent - Life and Style",
+        "date": "2023-10-16",
+        "url": "https://www.independent.co.uk/life-style/will-smith-jada-separation-divorce-b2429576.html"
+      }
+    ]
+  },
+  {
+    "id": "q0951",
+    "type": "temporal_query",
+    "question": "Has the reporting on the performance of the offensive lines from CBSSports.com shown consistency between the time they discussed the Panthers offensive line and Bryce Young before the mention of the Denver offensive line's impact on Javonte Williams' performance?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "fact": "It's not all on him -- the offensive line for the Panthers barely gave him any daylight last week (and for much of the year) and defenses aren't yet scared of getting beat by Bryce Young's arm.",
+        "title": "NFL Fantasy Football Week 5 Lineup Decisions: Starts, Sits, Sleepers, Busts to know for every game",
+        "source": "CBSSports.com",
+        "date": "2023-10-04",
+        "url": "https://www.cbssports.com/fantasy/football/news/nfl-fantasy-football-week-5-lineup-decisions-starts-sits-sleepers-busts-to-know-for-every-game/"
+      },
+      {
+        "fact": "But the biggest detriment is that he can't consistently overcome bad blocking, which has been a consistent problem for the Denver O-line all year and certainly something that impacted Javonte Williams in his first handful of games.",
+        "title": "NFL Fantasy Football Week 6 Lineup Decisions: Starts, Sits, Sleepers, Busts to know for every game",
+        "source": "CBSSports.com",
+        "date": "2023-10-12",
+        "url": "https://www.cbssports.com/fantasy/football/news/nfl-fantasy-football-week-6-lineup-decisions-starts-sits-sleepers-busts-to-know-for-every-game/"
+      }
+    ]
+  },
+  {
+    "id": "q1391",
+    "type": "temporal_query",
+    "question": "After the report by Business Today | Latest Stock Market And Economy News India on October 7, 2023, regarding an intelligence failure by Mossad, and the subsequent report by Globes English | Israel Business Arena on November 5, 2023, concerning Israel's defense reliance on technology, was the reporting on Israel's security situation consistent?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "fact": "Another user said that no one can carry out such a major attack against Israel without intelligence support.",
+        "title": "&#039;Massive intel failure by Mossad&#039;: Hamas&#039; surprise attack on Israel shocks internet",
+        "source": "Business Today | Latest Stock Market And Economy News India",
+        "date": "2023-10-07",
+        "url": "https://www.businesstoday.in/latest/world/story/massive-intel-failure-by-mossad-hamas-surprise-attack-on-israel-shocks-internet-401106-2023-10-07?utm_source=rssfeed"
+      },
+      {
+        "fact": "The understandings that Israel reached with Hamas in 2012 were made \"to stop the fighting\", Ortal says, and to get life back to normal as quickly as possible.",
+        "title": "Israel's defense undone by reliance on technology",
+        "source": "Globes English | Israel Business Arena",
+        "date": "2023-11-05",
+        "url": "https://en.globes.co.il/en/article-1001461695#utm_source=RSS"
+      }
+    ]
+  },
+  {
+    "id": "q1833",
+    "type": "temporal_query",
+    "question": "Is the involvement of Sony Music artists in YouTube's 'Dream Track' project consistent according to reports from Music Business Worldwide between November 23, 2023, and November 30, 2023, considering the participation of Universal Music Group and Warner Music Group artists?",
+    "answer": "No",
+    "evidence": [
+      {
+        "fact": "The initial cohort of stars involved in the project, as we noted last week, include recording artists signed to Warner Music Group and Universal Music Group – or labels within each of those two majors, but no Sony Music artists.",
+        "title": "Sony Music has issued nearly 10,000 deepfake takedowns… and other things we learned from Dennis Kooker’s speech about AI",
+        "source": "Music Business Worldwide",
+        "date": "2023-11-30",
+        "url": "https://www.musicbusinessworldwide.com/sony-music-has-issued-nearly-10000-deepfake-takedowns-and-other-things-we-learned-from-dennis-kookers-speech-about-ai/"
+      },
+      {
+        "fact": "But in both the case of Universal Music Group and Warner Music Group, they’re – currently anyway – not the biggest megastars on either company’s books.",
+        "title": "Sony Music’s artists aren’t involved in YouTube’s new voice-cloning AI experiment. Not unrelated: Google’s recent filing with the US Copyright Office.",
+        "source": "Music Business Worldwide",
+        "date": "2023-11-23",
+        "url": "https://www.musicbusinessworldwide.com/sony-musics-artists-arent-involved-in-youtubes-new-cloned-voice-ai-experiment-not-unrelated-googles-recent-filing-with-the-us-copyright-office/"
+      }
+    ]
+  },
+  {
+    "id": "q0839",
+    "type": "temporal_query",
+    "question": "Was there no change in the focus of reporting on Uber from safety concerns to financial outcomes between the TechCrunch report on Uber's safety measures published on October 13, 2023, and the TechCrunch report on Uber's financial performance in the third quarter published on November 7, 2023?",
+    "answer": "No",
+    "evidence": [
+      {
+        "fact": "In the third quarter, Uber generated $394 million in operating income and $219 million worth of net income.",
+        "title": "Uber’s Q3 numbers include impressive profitability gains, slower-than-expected growth",
+        "source": "TechCrunch",
+        "date": "2023-11-07",
+        "url": "https://techcrunch.com/2023/11/07/ubers-q3-numbers-profitability-gains/"
+      },
+      {
+        "fact": "The survivors in the joined lawsuit also allege that Uber’s “fast and shallow background checks” are substandard and designed to make it as easy as possible for drivers to sign up quickly.",
+        "title": "Uber sexual assault survivors call for in-car cameras, tech upgrades",
+        "source": "TechCrunch",
+        "date": "2023-10-13",
+        "url": "https://techcrunch.com/2023/10/13/uber-sexual-assault-survivors-call-for-in-car-cameras-tech-upgrades/"
+      }
+    ]
+  },
+  {
+    "id": "q1815",
+    "type": "temporal_query",
+    "question": "Has the portrayal of the 'vampire cause' in Polygon articles remained consistent between the November 9, 2023, article discussing the undermining of vampires' menacing air and the November 15, 2023, article highlighting vampires as a hidden presence in the best versions of stories?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "fact": "Nothing serves the vampire cause less than undermining the air of looming menace that they’ve been cultivating since the 15th century.",
+        "title": "A field guide to the vampire authors who were probably vampires",
+        "source": "Polygon",
+        "date": "2023-11-09",
+        "url": "https://www.polygon.com/23922394/vampire-books-authors-real-life"
+      },
+      {
+        "fact": "In the best version, the vampires are always there, in the background, waiting for you to discover them — just like in real life.",
+        "title": "The best surprise vampires in things you did not expect to see vampires",
+        "source": "Polygon",
+        "date": "2023-11-15",
+        "url": "https://www.polygon.com/23959378/best-surprise-vampires-boo"
+      }
+    ]
+  },
+  {
+    "id": "q0730",
+    "type": "temporal_query",
+    "question": "Did the 'Sporting News' change its explanation of betting terms to bettors regarding what positive betting odds indicate or alter the definition of an \"over\" bet in totals betting between the article published on 2023-10-02 and the one on 2023-11-01?",
+    "answer": "No",
+    "evidence": [
+      {
+        "fact": "Since 42 exceeds the set total of 40.5, the bettor who wagered on the \"over\" wins their bet.",
+        "title": "Totals Betting - What is an Over/Under Bet?",
+        "source": "Sporting News",
+        "date": "2023-11-01",
+        "url": "https://www.sportingnews.com/us/betting/news/totals-betting/89d715d33e3744b79fb24820"
+      },
+      {
+        "fact": "Positive numbers also indicate which side of the bet is the underdog in the eyes of the oddsmakers.",
+        "title": "NBA Prop Bets - Best Team and Player Props 2023/24 Season",
+        "source": "Sporting News",
+        "date": "2023-10-02",
+        "url": "https://www.sportingnews.com/us/betting/news/nba-prop-bets/1ced83b63a5656fa1b3daffb"
+      }
+    ]
+  },
+  {
+    "id": "q2228",
+    "type": "temporal_query",
+    "question": "After CBSSports.com reported on the Dallas Cowboys' offensive strategy involving deeper passes on October 12th, did Sporting News indicate a similar issue with Williams and Rice's attempt at a deep shot in the USC vs. Notre Dame game on October 14th?",
+    "answer": "Yes",
+    "evidence": [
+      {
+        "fact": "And the scary part is that his ADOT was over a yard lower (5.4) going into last week's game, so the Cowboys tried to let him air it out and the plan completely backfired.",
+        "title": "NFL Fantasy Football Week 6 Lineup Decisions: Starts, Sits, Sleepers, Busts to know for every game",
+        "source": "CBSSports.com",
+        "date": "2023-10-12",
+        "url": "https://www.cbssports.com/fantasy/football/news/nfl-fantasy-football-week-6-lineup-decisions-starts-sits-sleepers-busts-to-know-for-every-game/"
+      },
+      {
+        "fact": "8:24 p.m.: Williams tries to connect with Rice on a deep shot after off-setting penalties reset the downs, but the two can't connect.",
+        "title": "USC vs. Notre Dame live score, updates, highlights from Week 7 college football game",
+        "source": "Sporting News",
+        "date": "2023-10-14",
+        "url": "https://www.sportingnews.com/us/ncaa-football/news/usc-notre-dame-score-updates-highlights/4e2506e9edb5f88b5cf5cb79"
+      }
+    ]
+  },
+  {
+    "id": "q0043",
+    "type": "temporal_query",
+    "question": "Did the 'Fortune' report on Donald Trump's real estate valuations published on September 26, 2023, disagree with 'The Age' report regarding the allegation that Donald Trump increased the value of his penthouse apartment in the matter of inflating property values?",
+    "answer": "No",
+    "evidence": [
+      {
+        "fact": "James is seeking $250 million in penalties and a ban on Trump doing business in New York, his home state.",
+        "title": "Donald Trump defrauded banks with 'fantasy' to build his real estate empire, judge rules in a major repudiation against the former president",
+        "source": "Fortune",
+        "date": "2023-09-26",
+        "url": "https://fortune.com/2023/09/26/donald-trump-fraud-banks-insurers-real-estate-judge-new-york/"
+      },
+      {
+        "fact": "No apartment in New York City has ever sold for close to that amount, James said.",
+        "title": "Donald Trump defrauded banks with 'fantasy' to build his real estate empire, judge rules in a major repudiation against the former president",
+        "source": "Fortune",
+        "date": "2023-09-26",
+        "url": "https://fortune.com/2023/09/26/donald-trump-fraud-banks-insurers-real-estate-judge-new-york/"
+      },
+      {
+        "fact": "The prosecution argues that was to mask a drop in the value of one of his other properties.",
+        "title": "The $777 million surprise: Donald Trump is getting richer",
+        "source": "The Age",
+        "date": "2023-11-07",
+        "url": "https://www.theage.com.au/business/companies/the-777-million-surprise-donald-trump-is-getting-richer-20231108-p5eicf.html?ref=rss&utm_medium=rss&utm_source=rss_business"
+      }
+    ]
+  },
+  {
+    "id": "q1629",
+    "type": "temporal_query",
+    "question": "Did Polygon report on the Bluetooth connectivity of the Microsoft Xbox controller before Engadget discussed the Bluetooth functionality improvements in the Steam Deck OLED?",
+    "answer": "No",
+    "evidence": [
+      {
+        "fact": "The device uses Bluetooth 5.3 and adds a dedicated antenna, which should improve functionality when using Wi-Fi and Bluetooth at the same time.",
+        "title": "Steam Deck OLED review: It's just better",
+        "source": "Engadget",
+        "date": "2023-11-09",
+        "url": "https://www.engadget.com/steam-deck-oled-review-its-just-better-180038030.html?src=rss"
+      },
+      {
+        "fact": "So, whether you have a phone or tablet, this controller can easily connect via Bluetooth.",
+        "title": "The best controllers for PC gaming",
+        "source": "Polygon",
+        "date": "2023-11-17",
+        "url": "https://www.polygon.com/what-to-buy/23658092/best-controllers-pc-gaming"
+      }
+    ]
+  },
+  {
+    "id": "q1010",
+    "type": "temporal_query",
+    "question": "Did the reporting style on players achieving first downs in Sporting News articles change between the article featuring Anthony Hankerson on October 7, 2023, and the one highlighting A.J. Dillon on December 3, 2023?",
+    "answer": "No",
+    "evidence": [
+      {
+        "fact": "10:03 p.m.: Love hits Dillon out in the front, who makes his defender miss before racing beyond the marker for a first down.",
+        "title": "Chiefs vs. Packers live score, updates, highlights from NFL 'Sunday Night Football' game",
+        "source": "Sporting News",
+        "date": "2023-12-03",
+        "url": "https://www.sportingnews.com/us/ncaa-football/news/chiefs-packers-live-score-highlights-sunday-night-football/515656cb05afc1845e0dd402"
+      },
+      {
+        "fact": "7:06 p.m. – Anthony Hankerson gets two first downs for the Buffs on a four-yard run and a 12-yard run.",
+        "title": "Colorado vs. Arizona State live score, updates, highlights from Week 6 college football game",
+        "source": "Sporting News",
+        "date": "2023-10-07",
+        "url": "https://www.sportingnews.com/us/ncaa-football/news/colorado-arizona-state-live-score-highlights-college-football/1beca22ee6a97c73b88d3a89"
+      }
+    ]
+  },
+  {
+    "id": "q0314",
+    "type": "temporal_query",
+    "question": "Is the reporting on the Northern Lights visibility in the UK by 'The Independent - Travel' inconsistent with the observations of the aurora borealis reported by 'Live Science: The Most Interesting Articles' between November 9, 2023, and December 21, 2023?",
+    "answer": "No",
+    "evidence": [
+      {
+        "fact": "As with most places in the UK, you’re more likely to see the lights between October and March.",
+        "title": "The best places to see the Northern Lights in the UK",
+        "source": "The Independent - Travel",
+        "date": "2023-12-21",
+        "url": "https://www.independent.co.uk/travel/uk/northern-lights-uk-2023-b2467851.html"
+      },
+      {
+        "fact": "Philip McErlean witnessed the aurora borealis shine above the southern shores of Lough Neagh, Northern Ireland.",
+        "title": "See stunning images of STEVE and auroras from this weekend's powerful solar storm",
+        "source": "Live Science: The Most Interesting Articles",
+        "date": "2023-11-09",
+        "url": "https://www.livescience.com/space/astronomy/see-stunning-images-of-steve-and-auroras-from-this-weekends-powerful-solar-storm"
+      }
+    ]
+  },
+  {
+    "id": "q2114",
+    "type": "temporal_query",
+    "question": "Was the performance of the Chicago Bears' defense reported as worsened by Yardbarker after Sporting News highlighted a sack by the Bears' defense on Joshua Dobbs during the NFL 'Monday Night Football' game?",
+    "answer": "No",
+    "evidence": [
+      {
+        "fact": "9:47 p.m. — The Bears answer right back and sack Dobbs, with Sweat and Brisker in there to take him down.",
+        "title": "Bears vs. Vikings live score, updates, highlights from NFL 'Monday Night Football' game",
+        "source": "Sporting News",
+        "date": "2023-11-27",
+        "url": "https://www.sportingnews.com/us/nfl/news/bears-vikings-live-score-highlights-monday-night-football/9e0ddaf702f99e7aec9645db"
+      },
+      {
+        "fact": "In his second season as HC, the defense has improved, but positive results are hard to come by behind a lackluster offense ranked 19th in yards (323.2) and 21st in points per game (20.2).",
+        "title": "Hottest seat on each NFC team: Buns burning for these four head coaches",
+        "source": "Yardbarker",
+        "date": "2023-11-30",
+        "url": "https://www.yardbarker.com/nfl/articles/hottest_seat_on_each_nfc_team_buns_burning_for_these_four_head_coaches/s1_13132_39607617"
+      }
+    ]
+  },
+  {
+    "id": "q2027",
+    "type": "temporal_query",
+    "question": "Did Engadget fail to report a discount on the 13.6-inch MacBook Air before The Verge reported a discount on Samsung Galaxy Buds 2?",
+    "answer": "No",
+    "evidence": [
+      {
+        "fact": "Meanwhile, the 13.6-inch MacBook Air isn’t discounted on Amazon, but it’s down to $899 at Best Buy.",
+        "title": "The 26 best Amazon Prime Day deals you can still shop for today",
+        "source": "Engadget",
+        "date": "2023-10-12",
+        "url": "https://www.engadget.com/the-26-best-amazon-prime-day-deals-you-can-still-shop-for-today-154416960.html?src=rss"
+      },
+      {
+        "fact": "Right now, the best price around is at Best Buy, where you can grab a pair for $89.99 ($60 off).",
+        "title": "Here are the best deals on headphones and wireless earbuds we could find",
+        "source": "The Verge",
+        "date": "2023-12-07",
+        "url": "https://www.theverge.com/22307388/wireless-earbuds-deals-airpods-galaxy-buds-powerbeats"
+      }
+    ]
+  },
+  {
+    "id": "q2361",
+    "type": "null_query",
+    "question": "Considering the information from a Bloomberg article detailing Samsung Electronics Co Ltd.'s financial performance in the last quarter and a Reuters report on the company's plans for expansion in the semiconductor market, which single character from the English alphabet appears both as the first letter in the name of the city where Samsung plans to build a new semiconductor plant and as the last letter in the name of the current CEO of Samsung Electronics Co Ltd.?",
+    "answer": "Insufficient information.",
+    "evidence": []
+  },
+  {
+    "id": "q0177",
+    "type": "null_query",
+    "question": "Considering the information from an ESPN article and a BBC Sports report on Shabnim Ismail, which team did she represent when she achieved a career milestone mentioned in ESPN and also faced an opponent highlighted in the BBC Sports article in a significant tournament?",
+    "answer": "Insufficient information.",
+    "evidence": []
+  },
+  {
+    "id": "q0512",
+    "type": "null_query",
+    "question": "Considering the economic developments reported by Bloomberg and the agricultural advancements discussed in The Economist regarding Mozambique, which minister, identified by a single initial, is at the forefront of both implementing financial reforms and promoting innovative farming techniques?",
+    "answer": "Insufficient information.",
+    "evidence": []
+  },
+  {
+    "id": "q0122",
+    "type": "null_query",
+    "question": "Considering the information from a BBC article detailing Craig Revel Horwood's involvement in a charity event and a Guardian piece discussing his critique of a dance performance on a popular TV show, which letter would represent the initial of a contestant's first name who was praised by Horwood for their improvement at the charity event and also received a notably harsh critique for their samba on the TV show?",
+    "answer": "Insufficient information.",
+    "evidence": []
+  },
+  {
+    "id": "q0822",
+    "type": "null_query",
+    "question": "Considering the information from an article in The Economic Times and another in YourStory about Blume Ventures, which company, having received Series A funding led by Blume Ventures as per The Economic Times, also launched a new product line that was highlighted in YourStory in the same year?",
+    "answer": "Insufficient information.",
+    "evidence": []
+  },
+  {
+    "id": "q1919",
+    "type": "null_query",
+    "question": "Considering the information from a BBC article detailing Indrani Roy's philanthropic efforts and a Forbes article discussing Indrani Roy's investments in technology startups, which sector, represented by a single letter, has Indrani Roy shown a significant interest in according to both sources?",
+    "answer": "Insufficient information.",
+    "evidence": []
+  },
+  {
+    "id": "q1066",
+    "type": "null_query",
+    "question": "Considering the information from an article in The Times of India and another in The Economic Times about Simran Bahadur, which team, mentioned as her favorite in The Times of India, also has a player that was highlighted for their performance in The Economic Times article?",
+    "answer": "Insufficient information.",
+    "evidence": []
+  },
+  {
+    "id": "q1914",
+    "type": "null_query",
+    "question": "Considering the information from an article in The Economic Times and another in YourStory about Prashanth Prakash, which city does the venture capitalist, who is known for his investments in early-stage startups and has recently been appointed to a government advisory panel, primarily operate from?",
+    "answer": "Insufficient information.",
+    "evidence": []
+  },
+  {
+    "id": "q1772",
+    "type": "null_query",
+    "question": "Considering the information from an article in The New York Times detailing Serban Ionescu's latest architectural project in Manhattan and another from The Guardian discussing his collaboration with a renowned environmental organization, what is the first letter of the city where Ionescu's project is located and that also hosted the headquarters of the environmental group he partnered with?",
+    "answer": "Insufficient information.",
+    "evidence": []
+  },
+  {
+    "id": "q2419",
+    "type": "null_query",
+    "question": "Considering the character development described in the New York Times article and the plot twist revealed in the Variety review, which character in the show \"Poker Face\" is portrayed as having a surprising connection to the protagonist's past?",
+    "answer": "Insufficient information.",
+    "evidence": []
+  },
+  {
+    "id": "q1336",
+    "type": "null_query",
+    "question": "Considering the economic development plans discussed in the New York Times article and the impact of local businesses on community growth highlighted by the Washington Post, which single letter represents the first initial of the mayor of Main Street who has been instrumental in both initiating the new policies and supporting small businesses?",
+    "answer": "Insufficient information.",
+    "evidence": []
+  },
+  {
+    "id": "q1865",
+    "type": "null_query",
+    "question": "Considering the information from a CNBC article detailing Visa Inc's latest strategic partnership and a Bloomberg report on Visa Inc's financial performance in the last quarter, which single letter grade represents the combined assessment of Visa's market strategy effectiveness and its financial health as inferred from both sources?",
+    "answer": "Insufficient information.",
+    "evidence": []
+  },
+  {
+    "id": "q0680",
+    "type": "null_query",
+    "question": "Considering the information from an ABC News article discussing James Warburton's strategic business moves and a Reuters report on his financial management decisions, what is the first letter of the company that Warburton is currently leading as CEO?",
+    "answer": "Insufficient information.",
+    "evidence": []
+  },
+  {
+    "id": "q1408",
+    "type": "null_query",
+    "question": "Considering the financial performance overview from a Forbes article and the strategic partnership developments mentioned in a Wall Street Journal article on Advance Auto Parts, which single letter symbol represents the company's stock ticker on the New York Stock Exchange?",
+    "answer": "Insufficient information.",
+    "evidence": []
+  },
+  {
+    "id": "q0284",
+    "type": "null_query",
+    "question": "Considering the information from a Bloomberg article discussing BHP Group's financial performance in the last quarter and a Reuters report on BHP Group's recent sustainability initiatives, which single letter symbol represents the stock ticker for BHP Group on the New York Stock Exchange?",
+    "answer": "Insufficient information.",
+    "evidence": []
+  },
+  {
+    "id": "q0758",
+    "type": "null_query",
+    "question": "Based on the information from two separate articles on The Associated Press, which country, known for its diplomatic tensions with Country A as reported in the first article, also experienced a significant natural disaster that affected its capital city as detailed in the second article?",
+    "answer": "Insufficient information.",
+    "evidence": []
+  },
+  {
+    "id": "q1843",
+    "type": "null_query",
+    "question": "Considering the economic strategies discussed in a Bloomberg article and the environmental policies mentioned in a DW article, which German political party's single-letter abbreviation aligns with both the fiscal approach and the ecological initiatives presented in these sources?",
+    "answer": "Insufficient information.",
+    "evidence": []
+  },
+  {
+    "id": "q1234",
+    "type": "null_query",
+    "question": "Considering the economic forecasts from a Bloomberg article and the diplomatic developments reported by The Korea Herald, which South Korean minister, identified by their initial, is at the center of negotiating trade agreements that could potentially influence the country's GDP growth projections for the next fiscal year?",
+    "answer": "Insufficient information.",
+    "evidence": []
+  },
+  {
+    "id": "q0818",
+    "type": "null_query",
+    "question": "Considering the environmental initiatives discussed in a New York Times article and the tourism statistics mentioned in a report by The Guardian, which letter represents the first initial of the mayor of Cancun who is overseeing the implementation of sustainable practices to address the ecological concerns raised by the increased number of visitors?",
+    "answer": "Insufficient information.",
+    "evidence": []
+  },
+  {
+    "id": "q0311",
+    "type": "null_query",
+    "question": "Considering the information from an ESPN article detailing the UP Warriorz's performance in their inaugural match and a Cricbuzz report on their strategic player acquisitions, which player from the UP Warriorz, known for their all-round capabilities, scored a half-century in the first game and was also highlighted as a key signing by the team management?",
+    "answer": "Insufficient information.",
+    "evidence": []
+  },
+  {
+    "id": "q1444",
+    "type": "null_query",
+    "question": "Considering the information from a New York Times article discussing the new benefits of the American Express Platinum card and a Wall Street Journal report on the changes in the annual fee for the same card, which single letter represents both the starting character of the exclusive airport lounge that cardholders get access to and the first letter of the city where American Express's headquarters is located?",
+    "answer": "Insufficient information.",
+    "evidence": []
+  },
+  {
+    "id": "q1384",
+    "type": "null_query",
+    "question": "Based on the information from a New York Times article discussing Power On's recent funding round and a Forbes article detailing Power On's strategic partnership with a major tech company, which letter represents both the first initial of Power On's CEO who led the funding round and the first initial of the tech company's CEO who finalized the partnership?",
+    "answer": "Insufficient information.",
+    "evidence": []
+  },
+  {
+    "id": "q0685",
+    "type": "null_query",
+    "question": "Considering Jeh Johnson's statements on cybersecurity in an article from The New York Times and his views on immigration reform discussed in a piece by The Washington Post, which government department did he lead that is central to both issues?",
+    "answer": "Insufficient information.",
+    "evidence": []
+  },
+  {
+    "id": "q0143",
+    "type": "null_query",
+    "question": "Considering the information from an article by The Guardian and another by Forbes about Oleg Fomenko, which company did he found that is mentioned in both articles and also received significant investment from a major venture capital firm as reported by The Guardian?",
+    "answer": "Insufficient information.",
+    "evidence": []
+  },
+  {
+    "id": "q0456",
+    "type": "null_query",
+    "question": "Considering the updates on Azure's AI capabilities from a Bloomberg article and the expansion of Azure's data center regions as reported by Reuters, which single letter of the alphabet is the starting character for both the new AI feature announced and the name of the latest country to have an Azure data center announced?",
+    "answer": "Insufficient information.",
+    "evidence": []
+  },
+  {
+    "id": "q2313",
+    "type": "null_query",
+    "question": "Based on the information from a Bloomberg article discussing Microsoft's latest strategic business move and a Wall Street Journal report on the company's financial performance in the last quarter, which division within Microsoft, represented by a single letter, is both central to the new strategy and was the top-performing revenue segment?",
+    "answer": "Insufficient information.",
+    "evidence": []
+  },
+  {
+    "id": "q0471",
+    "type": "null_query",
+    "question": "Considering the information from an ESPN article detailing Sophie Devine's record-breaking fastest century in women's T20 cricket and a BBC report on her views about the mental health of athletes, which team does Sophie Devine captain that has a player holding such a record and is vocal about mental health awareness?",
+    "answer": "Insufficient information.",
+    "evidence": []
+  },
+  {
+    "id": "q0337",
+    "type": "null_query",
+    "question": "Considering the information from a Bloomberg article discussing Visa Inc.'s financial performance in the last quarter and a Reuters report on Visa Inc.'s strategic partnerships formed within the same period, which single letter represents the credit card network's stock symbol on the New York Stock Exchange?",
+    "answer": "Insufficient information.",
+    "evidence": []
+  },
+  {
+    "id": "q0137",
+    "type": "null_query",
+    "question": "Considering the information from a Times of India article detailing the infrastructure projects planned for the city and a Hindustan Times report on the environmental challenges faced by Greater Mumbai, which single letter represents both the initial of a key official overseeing the new metro project and the first letter of a rare species mentioned as being at risk due to urban expansion?",
+    "answer": "Insufficient information.",
+    "evidence": []
+  },
+  {
+    "id": "q0024",
+    "type": "null_query",
+    "question": "Considering the economic forecasts from a Bloomberg article and the archaeological discoveries reported by Al Jazeera, which country in North Africa, expected to see a significant rise in GDP, also recently unveiled an ancient artifact believed to be from the reign of a pharaoh whose name begins with the letter \"T\"?",
+    "answer": "Insufficient information.",
+    "evidence": []
+  }
+]

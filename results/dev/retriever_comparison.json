@@ -1,0 +1,72 @@
+{
+  "bm25": {
+    "recall@4": 0.4455,
+    "completeness@4": 0.1556,
+    "recall@6": 0.5045,
+    "completeness@6": 0.2222,
+    "recall@8": 0.5636,
+    "completeness@8": 0.3111,
+    "recall@10": 0.5909,
+    "completeness@10": 0.3444
+  },
+  "dense": {
+    "recall@4": 0.2864,
+    "completeness@4": 0.0889,
+    "recall@6": 0.3273,
+    "completeness@6": 0.1,
+    "recall@8": 0.3864,
+    "completeness@8": 0.1778,
+    "recall@10": 0.4273,
+    "completeness@10": 0.2
+  },
+  "hybrid": {
+    "recall@4": 0.4136,
+    "completeness@4": 0.1333,
+    "recall@6": 0.4955,
+    "completeness@6": 0.2,
+    "recall@8": 0.55,
+    "completeness@8": 0.2667,
+    "recall@10": 0.6045,
+    "completeness@10": 0.3222
+  },
+  "decomposition+bm25": {
+    "recall@4": 0.4955,
+    "completeness@4": 0.2111,
+    "recall@6": 0.5682,
+    "completeness@6": 0.3111,
+    "recall@8": 0.6045,
+    "completeness@8": 0.3556,
+    "recall@10": 0.6545,
+    "completeness@10": 0.4222
+  },
+  "decomposition+bm25+publisher filter": {
+    "recall@4": 0.5455,
+    "completeness@4": 0.2556,
+    "recall@6": 0.6091,
+    "completeness@6": 0.3444,
+    "recall@8": 0.6591,
+    "completeness@8": 0.4222,
+    "recall@10": 0.7182,
+    "completeness@10": 0.5333
+  },
+  "decomposition+hybrid": {
+    "recall@4": 0.4682,
+    "completeness@4": 0.1889,
+    "recall@6": 0.5545,
+    "completeness@6": 0.2778,
+    "recall@8": 0.6091,
+    "completeness@8": 0.3444,
+    "recall@10": 0.65,
+    "completeness@10": 0.4
+  },
+  "decomposition+hybrid+publisher filter": {
+    "recall@4": 0.5136,
+    "completeness@4": 0.2556,
+    "recall@6": 0.6136,
+    "completeness@6": 0.3667,
+    "recall@8": 0.6818,
+    "completeness@8": 0.4444,
+    "recall@10": 0.7045,
+    "completeness@10": 0.4778
+  }
+}

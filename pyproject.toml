@@ -1,0 +1,15 @@
+[project]
+name = "multihop-rag-failure-diagnosis"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "mlx<0.31",
+    "mlx-lm>=0.31.2",
+    "numpy>=2.5.5",
+    "pytest>=9.2.0",
+    "rank-bm25>=0.2.2",
+    "reportlab>=5.2.0",
+    "scipy>=1.18.1",
+    "sentence-transformers>=6.3.0",
+]

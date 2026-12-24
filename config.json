@@ -1,0 +1,29 @@
+{
+  "seed": 42,
+  "data": {
+    "dev_per_type": 30,
+    "eval_per_type": 60,
+    "max_same_answer_dev": 3,
+    "max_same_answer_eval": 5
+  },
+  "chunking": {
+    "max_words": 180,
+    "overlap_sentences": 2
+  },
+  "retrieval": {
+    "embedding_model": "intfloat/multilingual-e5-small",
+    "embedding_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "rrf_k": 60,
+    "candidates": 100,
+    "top_k": 6,
+    "baseline_method": "bm25",
+    "improved_method": "bm25"
+  },
+  "generation": {
+    "model_path": "models/mistral-7b-instruct-v0.3-4bit",
+    "temperature": 0.0,
+    "max_tokens": 32,
+    "max_tokens_decompose": 120,
+    "max_tokens_evidence_check": 260
+  }
+}
