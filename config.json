@@ -15,15 +15,15 @@
     "embedding_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
     "rrf_k": 60,
     "candidates": 100,
-    "top_k": 6,
-    "baseline_method": "bm25",
-    "improved_method": "bm25"
+    "top_k": 6
   },
   "generation": {
     "model_path": "models/mistral-7b-instruct-v0.3-4bit",
     "temperature": 0.0,
-    "max_tokens": 32,
-    "max_tokens_decompose": 120,
-    "max_tokens_evidence_check": 260
+    "max_tokens": {
+      "direct": 32,
+      "decompose": 120,
+      "evidence_check": 260
+    }
   }
 }

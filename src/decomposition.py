@@ -5,8 +5,6 @@ import numpy as np
 from common import CONFIG
 from prompts import DECOMPOSE
 
-CFG = CONFIG["retrieval"]
-
 
 def simplify(name):
     return re.sub(r"[^a-z0-9]", "", name.lower().removeprefix("the "))
@@ -40,14 +38,16 @@ def interleave(rankings, k):
     return chosen
 
 
-def decomposed_search(question, llm, retriever, k):
-    raw = llm(DECOMPOSE.format(question=question), CONFIG["generation"]["max_tokens_decompose"])
-    plan = parse_plan(raw)
-    method = CFG["improved_method"]
+def rank_plan(question, plan, retriever, method="bm25", use_publisher=True):
+    """One ranking per planned report, plus one for the whole question."""
     rankings = []
     for step in plan:
         date = step["date"] if re.fullmatch(r"\d{4}-\d{2}-\d{2}", step["date"]) else ""
-        mask = source_mask(step["source"], retriever.sources)
+        mask = source_mask(step["source"], retriever.sources) if use_publisher else None
         rankings.append(retriever.rank(f"{step['query']} {date}".strip(), method, mask))
-    rankings.append(retriever.rank(question, method))
-    return [retriever.chunks[i] for i in interleave(rankings, k)], plan
+    return rankings + [retriever.rank(question, method)]
+
+
+def decomposed_search(question, llm, retriever, k):
+    plan = parse_plan(llm(DECOMPOSE.format(question=question), CONFIG["generation"]["max_tokens"]["decompose"]))
+    return [retriever.chunks[i] for i in interleave(rank_plan(question, plan, retriever), k)], plan

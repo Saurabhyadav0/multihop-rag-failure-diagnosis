@@ -22,15 +22,10 @@ def rank_fusion(rankings, k):
 
 
 class Retriever:
-    def __init__(self, with_metadata=False):
-        self.chunks = read_json(ROOT / "data" / "cache" / "chunks.json")
+    def __init__(self, chunks=None):
+        self.chunks = chunks or read_json(ROOT / "data" / "cache" / "chunks.json")
         self.sources = np.array([c["source"] for c in self.chunks])
-        self.texts = [
-            f"{c['source']} | {c['date']} | {c['title']}\n{c['text']}" if with_metadata else c["text"]
-            for c in self.chunks
-        ]
-        self.cache = ROOT / "data" / "cache" / f"embeddings{'_metadata' if with_metadata else ''}.npy"
-        self.bm25 = BM25Okapi([tokenize(t) for t in self.texts])
+        self.bm25 = BM25Okapi([tokenize(c["text"]) for c in self.chunks])
 
     @cached_property
     def encoder(self):
@@ -40,12 +35,13 @@ class Retriever:
 
     @cached_property
     def vectors(self):
-        if not self.cache.exists():
-            np.save(self.cache, self.encoder.encode(
-                ["passage: " + t for t in self.texts], batch_size=32, normalize_embeddings=True))
-        return np.load(self.cache)
+        cache = ROOT / "data" / "cache" / "embeddings.npy"
+        if not cache.exists():
+            np.save(cache, self.encoder.encode(
+                ["passage: " + c["text"] for c in self.chunks], normalize_embeddings=True))
+        return np.load(cache)
 
-    def rank(self, query, method="hybrid", mask=None):
+    def rank(self, query, method="bm25", mask=None):
         def top(scores):
             if mask is not None:
                 scores = np.where(mask, scores, -np.inf)
@@ -60,7 +56,7 @@ class Retriever:
             rankings.append(top(self.vectors @ vector))
         return rank_fusion(rankings, CFG["rrf_k"])
 
-    def search(self, query, k, method="hybrid"):
+    def search(self, query, k, method="bm25"):
         return [self.chunks[i] for i in self.rank(query, method)[:k]]
 
 
