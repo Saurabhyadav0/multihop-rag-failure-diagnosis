@@ -4,7 +4,7 @@ Research mini-project for the DATA-UX Lab, Kongju National University. It measur
 [MultiHop-RAG](https://huggingface.co/datasets/yixuantt/MultiHopRAG) (COLM 2024), separates retrieval failures from
 generation failures with controlled evidence swaps, and tests an improvement designed from that diagnosis.
 
-**[Report (PDF, 5 pages)](report/report.pdf)** · [Failure cases in full](report/failure_cases.md) ·
+**[Report (PDF, 6 pages)](report/report.pdf)** · [Failure cases in full](report/failure_cases.md) ·
 [Question-level results (CSV)](results/eval/question_level_results.csv)
 
 ## Results
@@ -22,15 +22,17 @@ Accuracy in percent on 240 held-out questions, 60 per type:
 \* 180 answerable questions only; on these the baseline scores 38.9 and the improved system 62.2.
 
 - **Diagnosis:** exactly the right evidence repairs only 24 of the 110 wrong answers to answerable questions. Using
-  evidence was a bigger problem than finding it.
+  evidence was a bigger problem than finding it. In 62 of the 86 generation failures the model reaches no
+  conclusion at all: it refuses or gives neither Yes nor No, even with complete evidence.
 - **Improvement:** +25.0 points over the baseline (95% CI +17.9 to +32.1, exact McNemar p < 0.001). Almost all of it comes
-  from the evidence-check prompt.
+  from the evidence-check prompt. Part of it is answer form: if all 26 baseline answers that are neither Yes nor No
+  were counted as correct, the lead would be +14.2 points (p < 0.001).
 - **What did not work:** decomposed retrieval finds more evidence but adds no significant accuracy, and it makes the
   model answer more unanswerable questions. The temporal gain is no better than guessing: 20 of 46 verdicts are right.
 
 ## Setup
 
-Requires an Apple Silicon Mac (generation uses MLX), [uv](https://docs.astral.sh/uv/), about 6 GB of free disk and
+Requires an Apple Silicon Mac (generation uses MLX), [uv](https://docs.astral.sh/uv/), about 20 GB of free disk and
 8 GB of free memory. The versions used are pinned in `uv.lock`.
 
 ```bash
@@ -38,16 +40,31 @@ uv sync
 uv run python src/prepare_data.py
 ```
 
-The generator is `mistralai/Mistral-7B-Instruct-v0.3`, quantized locally to 4 bits. Download the original weights from
-Hugging Face, then:
+The generator is `mistralai/Mistral-7B-Instruct-v0.3`, quantized locally to 4 bits (download about 14.5 GB,
+which can be deleted afterwards):
 
 ```bash
-uv run python scripts/quantize_model.py <path-to-mistral-snapshot> models/mistral-7b-instruct-v0.3-4bit
+uv run hf download mistralai/Mistral-7B-Instruct-v0.3 --revision 0d4b76e1efeb5eb6f6b5e757c79870472e04bd3a \
+  --include "model-*.safetensors" --include "*.json" --local-dir models/mistral-original
+uv run python scripts/quantize_model.py models/mistral-original models/mistral-7b-instruct-v0.3-4bit
 ```
 
 ## Reproduce
 
+To check the reported numbers from the stored answers, without the model:
+
 ```bash
+uv run python src/analyze.py --split dev
+uv run python src/analyze.py --split eval
+uv run python report/build_report.py
+uv run pytest
+```
+
+To generate every answer again, first move the stored ones away. Runs resume from saved questions, so with the stored
+answers in place there is nothing left to run.
+
+```bash
+mv results results_stored
 uv run python src/run_experiment.py --split dev
 uv run python src/run_experiment.py --split dev --conditions baseline --top-k 4
 uv run python src/run_experiment.py --split dev --conditions baseline --top-k 10
@@ -59,7 +76,7 @@ uv run python report/build_report.py
 uv run pytest
 ```
 
-Runs resume from the last saved question. One full pass over the evaluation set takes several hours on an M3 Pro.
+One full pass over the evaluation set takes several hours on an M3 Pro.
 
 ## Experimental conditions
 
@@ -106,6 +123,11 @@ src/analyze.py            metrics, paired tests, failure attribution
 results/                  question-level outputs and summaries
 report/                   report source and PDF
 ```
+
+## Data licence
+
+The questions and evidence in `data/` and `results/` come from MultiHop-RAG (Tang and Yang, COLM 2024), released under
+ODC-BY.
 
 ## Use of AI tools
 
