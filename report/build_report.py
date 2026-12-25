@@ -12,11 +12,12 @@ from reportlab.lib.enums import TA_JUSTIFY
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.units import mm
-from reportlab.platypus import Image, KeepTogether, Paragraph, SimpleDocTemplate, Table, TableStyle
+from reportlab.platypus import Image, KeepTogether, PageBreak, Paragraph, SimpleDocTemplate, Table, TableStyle
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "src"))
 from common import RESULTS, ROOT, TYPES, read_json
+from prompts import ANSWER_RULES, BASELINE, DECOMPOSE, EVIDENCE_CHECK
 
 BLUE, ORANGE, AQUA, GREY = "#257de0", "#f47230", "#00b894", "#b8bcc2"
 INK, MUTED = "#1f2328", "#5b626b"
@@ -37,6 +38,7 @@ H1 = ParagraphStyle("h1", parent=BODY, fontName="Helvetica-Bold", fontSize=11.5,
 TITLE = ParagraphStyle("title", parent=H1, fontSize=15.5, leading=19, spaceBefore=0)
 CAPTION = ParagraphStyle("caption", parent=BODY, fontSize=8, leading=10, textColor=MUTED, spaceAfter=6, alignment=0)
 CELL = ParagraphStyle("cell", parent=BODY, fontSize=7.9, leading=9.7, alignment=0, spaceAfter=0)
+PROMPT = ParagraphStyle("prompt", parent=BODY, fontName="Courier", fontSize=6.9, leading=8.4, alignment=0, leftIndent=6)
 HEAD = ParagraphStyle("head", parent=CELL, fontName="Helvetica-Bold")
 
 
@@ -146,6 +148,20 @@ def results_table(names):
     return table(rows, [43, 16, 16, 16, 16, 13, 16, 18, 20])
 
 
+def outcome_table():
+    outcomes = EVAL["generation_failure_outcomes"]
+    kinds = ["correct", "refused", "no verdict", "wrong verdict", "wrong name"]
+    rows = [["Same 86 questions, gold sentences given", "Correct", "Refused", "Neither Yes nor No", "Wrong Yes/No", "Wrong name"]]
+    for name, label in (("oracle", "Baseline prompt"), ("oracle_evidence_check", "Evidence-check prompt")):
+        rows.append([label, *[outcomes[name].get(kind, 0) for kind in kinds]])
+    return table(rows, [58, 18, 18, 30, 24, 23])
+
+
+def prompt(name, value):
+    value = value.strip().replace("&", "&amp;").replace("<", "&lt;").replace("\n\n", "\n").replace("\n", "<br/>")
+    return KeepTogether([Paragraph(f"<b>{name}</b>", BULLET), Paragraph(value, PROMPT)])
+
+
 def load_cases():
     questions = {q["id"]: q for q in read_json(ROOT / "data" / "dev.json")}
     failures = {f["id"]: f for f in read_json(RESULTS / "dev" / "failures.json")}
@@ -203,6 +219,11 @@ def content(cases):
     bm25, dense, hybrid = (SEARCH[m]["recall@6"] for m in ("bm25", "dense", "hybrid"))
     plan, filtered = SEARCH["decomposition+bm25"]["recall@6"], SEARCH["decomposition+bm25+publisher filter"]["recall@6"]
     left = remaining_by_type()
+    first = EVAL["generation_failure_outcomes"]["oracle"]
+    second = EVAL["generation_failure_outcomes"]["oracle_evidence_check"]
+    no_attempt = first["refused"] + first["no verdict"]
+    dev_first = DEV["generation_failure_outcomes"]["oracle"]
+    dev_no_attempt = dev_first["refused"] + dev_first["no verdict"]
     answerable, null = EVAL["paired_answerable"], EVAL["paired_null"]
 
     return [
@@ -217,7 +238,8 @@ def content(cases):
              "of a basic RAG system's failure on MultiHop-RAG comes from retrieval and how much from generation, (2) "
              "whether an improvement aimed at the diagnosed causes helps, and (3) which part of it does the work."),
         text(f"<b>Main findings.</b> Generation was the larger problem. Giving the model exactly the right evidence repaired "
-             f"only {P['baseline -> oracle']['gained']} of its {wrong_answerable} wrong answers to answerable questions. The "
+             f"only {P['baseline -> oracle']['gained']} of its {wrong_answerable} wrong answers to answerable questions, mostly because "
+             f"it refused or gave no verdict, not because it reasoned wrongly. The "
              f"improvement raised accuracy from {pct(base['accuracy'])}% to {pct(best['accuracy'])}% on 240 held-out "
              f"questions ({p_value(P['baseline -> improved'])}). Almost all of that came from a prompt that makes the model "
              f"check evidence before answering. Better retrieval found more evidence but added no significant accuracy, and "
@@ -246,7 +268,8 @@ def content(cases):
         heading("3. Baseline"),
         text(f"Articles are cut into passages of whole sentences, up to 180 words with a two-sentence overlap (8,427 passages). "
              f"BM25 returns the top six. Mistral-7B-Instruct-v0.3 (4-bit, greedy decoding) answers with a prompt adapted from "
-             f"the benchmark. Reasons for the settings, from development data: BM25 had Recall@6 of {pct(bm25)}%, against "
+             f"the benchmark (all prompts are in the appendix). The model has open weights and runs on a laptop, so every "
+             f"answer can be reproduced without a paid service. Reasons for the other settings, from development data: BM25 had Recall@6 of {pct(bm25)}%, against "
              f"{pct(hybrid)}% for a hybrid with multilingual-e5-small and {pct(dense)}% for that dense retriever alone, since "
              f"the questions name publishers, people and companies. For K = 4, 6 and 10, recall was "
              f"{pct(k4['evidence_recall'])}%, {pct(k6['evidence_recall'])}% and {pct(k10['evidence_recall'])}%, and accuracy "
@@ -270,8 +293,9 @@ def content(cases):
              f"Retrieval that merely finds the evidence would therefore not have been enough."),
         text(f"Gold removed warns against reading accuracy as understanding. With every gold passage deleted, the baseline "
              f"still gets {pct(C['gold_removed']['accuracy'])}% of answerable questions right, close to its normal "
-             f"{pct(base['accuracy_answerable'])}%. Some of this is lucky Yes answers, and some is related text that is not "
-             f"marked as gold."),
+             f"{pct(base['accuracy_answerable'])}%. The difference is not significant "
+             f"({change('gold_removed -> baseline')}): with this prompt, having the gold passages hardly changes accuracy. "
+             f"Some correct answers are lucky Yes answers, and some come from related text that is not marked as gold."),
 
         heading("5. Failure case analysis"),
         text("Each wrong baseline answer is assigned by which repair works. <b>Generation:</b> still wrong with oracle "
@@ -284,10 +308,15 @@ def content(cases):
                                 f"retrieval, {by['unsupported answer']} unsupported.", CAPTION)]),
         text(f"\"Generation\" does not mean that retrieval worked: in {FAIL['incomplete_evidence']['generation']} of these "
              f"{by['generation']} cases evidence was also missing, but supplying it would not have been enough. Wrong or "
-             f"debatable reference labels also land here. Table 2 examines nine development failures, which are the ones that "
-             f"guided the design. The full passages and answers are in <i>report/failure_cases.md</i>."),
+             f"debatable reference labels also land here."),
+        KeepTogether([outcome_table(), Paragraph("Table 2. What the model does on the generation failures when it is given exactly "
+                                                 "the gold sentences.", CAPTION)]),
+        text(f"<b>Why generation fails.</b> In {no_attempt} of the {by['generation']} cases the model does not reach a wrong "
+             f"conclusion; it reaches none. It refuses {first['refused']} times and gives neither Yes nor No {first['no verdict']} times, "
+             f"although the evidence is complete. The development set had shown the same pattern ({dev_no_attempt} of "
+             f"{DEV['failures']['by_category']['generation']}), which is why the improvement in Section 6 changes the prompt. Table 3 examines nine development failures, which are the ones that guided the design. The full passages and answers are in <i>report/failure_cases.md</i>."),
         case_table(cases),
-        Paragraph("Table 2. Nine failure cases from the development set.", CAPTION),
+        Paragraph("Table 3. Nine failure cases from the development set.", CAPTION),
         text("Three patterns repeat. The single query lets one publisher or one phrase take every slot (q2394, q2555). The "
              "model treats a comparison that no article states as missing information (q0211, q0314). And when the evidence is "
              "absent or crowded, it prefers a plausible name to an abstention (q0390, q0068, q0177)."),
@@ -309,10 +338,8 @@ def content(cases):
                        ("evidence_check_only", "Evidence check only"), ("improved", "Improved (both)"),
                        ("oracle_evidence_check", "Oracle + evidence check"),
                        ("gold_removed_evidence_check", "Gold removed + evidence check")]),
-        Paragraph(f"Table 3. The improvement on the same evaluation set, in percent. * 180 answerable questions only; the "
+        Paragraph(f"Table 4. The improvement on the same evaluation set, in percent. * 180 answerable questions only; the "
                   f"improved system scores {pct(best['accuracy_answerable'])} on these.", CAPTION),
-        KeepTogether([figure(HERE / "accuracy.png"),
-                      Paragraph("Figure 2. Accuracy by question type on the evaluation set (60 questions each).", CAPTION)]),
         *bullets(
             f"<b>Overall.</b> The improved system changes accuracy by {change('baseline -> improved')}. Counting only the 174 questions whose "
             f"evidence articles never occur in development, the scores are {pct(new['baseline']['accuracy'])}% and "
@@ -320,8 +347,15 @@ def content(cases):
             f"<b>The evidence check does most of the work.</b> Alone it adds {change('baseline -> evidence_check_only')}. With "
             f"oracle evidence it moves accuracy from {pct(C['oracle']['accuracy'])}% to "
             f"{pct(C['oracle_evidence_check']['accuracy'])}%, repairing {P['oracle -> oracle_evidence_check']['gained']} "
-            f"of 95 wrong answers. About half of the answers that correct evidence could not repair were therefore limited by the "
-            f"prompt, not by the model.",
+            f"of 95 wrong answers. Table 2 shows how: refusals fall from {first['refused']} to {second['refused']}, but wrong "
+            f"verdicts rise from {first['wrong verdict']} to {second['wrong verdict']}. The prompt makes the model decide; it does not "
+            f"make every decision good.",
+            f"<b>The new prompt does use the evidence.</b> On the same BM25 ranking, having the gold passages is worth "
+            f"{change('gold_removed_evidence_check -> evidence_check_only')}. With the baseline prompt it was worth only "
+            f"{pct(P['gold_removed -> baseline']['difference'], '+')}."),
+        KeepTogether([figure(HERE / "accuracy.png"),
+                      Paragraph("Figure 2. Accuracy by question type on the evaluation set (60 questions each).", CAPTION)]),
+        *bullets(
             f"<b>Decomposition finds more, but does not clearly answer more.</b> Recall@6 rises from "
             f"{pct(base['evidence_recall'])}% to {pct(best['evidence_recall'])}% and completeness from "
             f"{pct(base['evidence_completeness'])}% to {pct(best['evidence_completeness'])}%. Added to the evidence check, it "
@@ -349,7 +383,10 @@ def content(cases):
         *bullets(
             "<b>Accuracy overstates reasoning.</b> Balanced yes/no questions reward any verdict half of the time. With all gold "
             f"passages removed, the evidence-check prompt still scores {pct(C['gold_removed_evidence_check']['accuracy'])}%, "
-            f"against {pct(best['accuracy_answerable'])}% for the improved system with its normal passages.",
+            f"against {pct(C['evidence_check_only']['accuracy_answerable'])}% with its normal BM25 passages.",
+            f"<b>Part of the gain is answer form.</b> The benchmark's prompt asks for \"a word or entity\", and 26 baseline "
+            f"answers to yes/no questions are neither Yes nor No (\"Consistent\", \"Shifted\"). Even if all 26 were counted as "
+            f"correct, the improved system would still lead by {change('baseline_missing_verdicts_accepted -> improved', EVAL)}.",
             "<b>Question form gives a hint.</b> In MultiHop-RAG almost all null questions ask for a name. The prompt's "
             "answer rule depends on question form, so the null results may not transfer to unanswerable yes/no questions.",
             "<b>Scoring is rule-based and slightly lenient.</b> Five baseline null answers count as abstentions although they "
@@ -371,6 +408,14 @@ def content(cases):
              "come from the experiment outputs stored in the repository."),
         Paragraph("Reference: Y. Tang and Y. Yang. MultiHop-RAG: Benchmarking Retrieval-Augmented Generation for Multi-Hop "
                   "Queries. COLM 2024.", CAPTION),
+
+        PageBreak(),
+        heading("Appendix: prompts"),
+        prompt("Baseline", BASELINE),
+        prompt("Evidence check", EVIDENCE_CHECK),
+        prompt("Answer rule, yes/no questions", ANSWER_RULES["yes_no"]),
+        prompt("Answer rule, other questions", ANSWER_RULES["entity"]),
+        prompt("Query decomposition", DECOMPOSE),
     ]
 
 
@@ -388,6 +433,7 @@ def main():
     SimpleDocTemplate(
         str(HERE / "report.pdf"), pagesize=A4, leftMargin=17 * mm, rightMargin=17 * mm, topMargin=14 * mm,
         bottomMargin=15 * mm, title="Failure Diagnosis and Improvement in Multi-hop RAG", author="Saurabh Yadav",
+        invariant=1,
     ).build(content(cases), onFirstPage=page_number, onLaterPages=page_number)
 
 
