@@ -456,6 +456,29 @@
       "mcnemar_p": 3e-05
     }
   },
+  "baseline_missing_verdicts_accepted -> improved": {
+    "n": 120,
+    "gained": 45,
+    "lost": 11,
+    "difference": 0.283333,
+    "difference_ci95": [
+      0.166667,
+      0.391667
+    ],
+    "mcnemar_p": 1e-05
+  },
+  "generation_failure_outcomes": {
+    "oracle": {
+      "wrong verdict": 5,
+      "refused": 36,
+      "no verdict": 1
+    },
+    "oracle_evidence_check": {
+      "wrong verdict": 16,
+      "correct": 17,
+      "refused": 9
+    }
+  },
   "failures": {
     "total": 75,
     "by_category": {

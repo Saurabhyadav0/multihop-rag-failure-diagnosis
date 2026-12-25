@@ -510,6 +510,28 @@
         0.166667
       ],
       "mcnemar_p": 0.06274
+    },
+    "gold_removed -> baseline": {
+      "n": 180,
+      "gained": 10,
+      "lost": 7,
+      "difference": 0.016667,
+      "difference_ci95": [
+        -0.027778,
+        0.061111
+      ],
+      "mcnemar_p": 0.62906
+    },
+    "gold_removed_evidence_check -> evidence_check_only": {
+      "n": 180,
+      "gained": 30,
+      "lost": 12,
+      "difference": 0.1,
+      "difference_ci95": [
+        0.027778,
+        0.172222
+      ],
+      "mcnemar_p": 0.00792
     }
   },
   "paired_answerable": {
@@ -611,6 +633,28 @@
         0.166667
       ],
       "mcnemar_p": 0.06274
+    },
+    "gold_removed -> baseline": {
+      "n": 180,
+      "gained": 10,
+      "lost": 7,
+      "difference": 0.016667,
+      "difference_ci95": [
+        -0.027778,
+        0.061111
+      ],
+      "mcnemar_p": 0.62906
+    },
+    "gold_removed_evidence_check -> evidence_check_only": {
+      "n": 180,
+      "gained": 30,
+      "lost": 12,
+      "difference": 0.1,
+      "difference_ci95": [
+        0.027778,
+        0.172222
+      ],
+      "mcnemar_p": 0.00792
     }
   },
   "paired_null": {
@@ -657,6 +701,32 @@
         -0.05
       ],
       "mcnemar_p": 0.02246
+    }
+  },
+  "baseline_missing_verdicts_accepted -> improved": {
+    "n": 240,
+    "gained": 63,
+    "lost": 29,
+    "difference": 0.141667,
+    "difference_ci95": [
+      0.066667,
+      0.216667
+    ],
+    "mcnemar_p": 0.00051
+  },
+  "generation_failure_outcomes": {
+    "oracle": {
+      "wrong name": 5,
+      "refused": 54,
+      "no verdict": 8,
+      "wrong verdict": 19
+    },
+    "oracle_evidence_check": {
+      "correct": 40,
+      "wrong name": 1,
+      "wrong verdict": 35,
+      "refused": 9,
+      "no verdict": 1
     }
   },
   "failures": {

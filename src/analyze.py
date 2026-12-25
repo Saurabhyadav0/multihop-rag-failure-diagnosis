@@ -34,6 +34,21 @@ def yes_no_answered(rows, qtype):
     return {"correct": sum(answered), "answered": len(answered)}
 
 
+def outcome(row):
+    if row["correct"]:
+        return "correct"
+    if row["abstained"]:
+        return "refused"
+    if row["gold_answer"] in ("Yes", "No"):
+        return "wrong verdict" if verdict(row["prediction"]) else "no verdict"
+    return "wrong name"
+
+
+def accept_missing_verdicts(rows):
+    """Best case for a condition: count every yes/no question answered with neither word as correct."""
+    return [{**r, "correct": r["correct"] or outcome(r) == "no verdict"} for r in rows]
+
+
 def questions_with_new_articles():
     dev, evaluation = (read_json(ROOT / "data" / f"{split}.json") for split in ("dev", "eval"))
     seen = {e["url"] for q in dev for e in q["evidence"]}
@@ -126,7 +141,9 @@ def main():
     pairs = [("baseline", "oracle"), ("baseline", "gold_in_context"), ("gold_in_context", "oracle"),
              ("baseline", "decomposition_only"), ("baseline", "evidence_check_only"), ("baseline", "improved"),
              ("evidence_check_only", "improved"), ("oracle", "oracle_evidence_check"),
-             ("gold_removed", "gold_removed_evidence_check")]
+             ("gold_removed", "gold_removed_evidence_check"), ("gold_removed", "baseline"),
+             ("gold_removed_evidence_check", "evidence_check_only")]
+    generation = {f["id"] for f in failures if f["category"] == "generation"}
     summary = {
         "conditions": {name: summarize(rows) for name, rows in results.items()},
         "paired": {f"{a} -> {b}": paired(results[a], results[b]) for a, b in pairs if a in results and b in results},
@@ -136,6 +153,11 @@ def main():
         "paired_null": {
             f"{a} -> {b}": paired(*[[r for r in results[c] if r["type"] == "null_query"] for c in (a, b)])
             for a, b in pairs[3:7] if a in results and b in results},
+        "baseline_missing_verdicts_accepted -> improved": paired(
+            accept_missing_verdicts(results["baseline"]), results["improved"]),
+        "generation_failure_outcomes": {
+            name: dict(Counter(outcome(r) for r in results[name] if r["id"] in generation))
+            for name in ("oracle", "oracle_evidence_check")},
         "failures": {
             "total": len(failures),
             "by_category": dict(Counter(f["category"] for f in failures)),

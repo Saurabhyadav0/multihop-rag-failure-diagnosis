@@ -5,6 +5,8 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
 
+from analyze import outcome
+from common import RESULTS, read_json
 from decomposition import interleave, parse_plan
 from metrics import abstained, evidence_hits, is_correct
 from prepare_data import chunk_article
@@ -25,6 +27,23 @@ from run_experiment import final_answer, insert_gold
 ])
 def test_is_correct(prediction, gold, qtype, expected):
     assert is_correct(prediction, gold, qtype) is expected
+
+
+@pytest.mark.parametrize("prediction, gold, expected", [
+    ("Insufficient Information", "Yes", "refused"),
+    ("Consistent", "Yes", "no verdict"),
+    ("No", "Yes", "wrong verdict"),
+    ("TikTok", "YouTube", "wrong name"),
+])
+def test_outcome(prediction, gold, expected):
+    row = {"prediction": prediction, "gold_answer": gold, "correct": False, "abstained": abstained(prediction)}
+    assert outcome(row) == expected
+
+
+@pytest.mark.parametrize("path", sorted(RESULTS.glob("*/conditions/*.json")), ids=lambda p: f"{p.parts[-3]}-{p.stem}")
+def test_stored_scores_match_the_scoring_rules(path):
+    for r in read_json(path):
+        assert r["correct"] == is_correct(r["prediction"], r["gold_answer"], r["type"])
 
 
 def test_explained_no_is_not_an_abstention():
