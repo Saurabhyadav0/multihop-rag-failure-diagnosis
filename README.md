@@ -138,8 +138,7 @@ report/                   report source and PDF
 The questions and evidence in `data/` and `results/` come from MultiHop-RAG (Tang and Yang, COLM 2024), released under
 ODC-BY.
 
-## Use of AI tools
+## Use of AI Tools
 
-Claude Code (Anthropic) was used throughout this project: to help design the experiments, write and debug the code, run
-the experiments, analyse the failures, and draft the README and report. All reported numbers come from the
-experiment outputs stored in `results/`.
+Claude Code (Anthropic) was used as a supporting tool for experimental design, implementation, debugging, failure
+analysis, and documentation. All reported results are based on actual experiment outputs stored in the repository.

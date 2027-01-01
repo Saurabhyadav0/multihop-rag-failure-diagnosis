@@ -441,10 +441,10 @@ def content(cases):
              "verification step that rejects notes not supported by their passage, aimed at null questions, and explicit date "
              "ordering for temporal questions, both also on a larger model."),
 
-        heading("Use of AI tools"),
-        text("Claude Code (Anthropic) was used throughout this project: to help design the experiments, write and debug the "
-             "code, run the experiments, analyse the failures, and draft this report and the README. All reported numbers "
-             "come from the experiment outputs stored in the repository."),
+        heading("Use of AI Tools"),
+        text("Claude Code (Anthropic) was used as a supporting tool for experimental design, implementation, debugging, "
+             "failure analysis, and documentation. All reported results are based on actual experiment outputs stored in the "
+             "repository."),
         Paragraph("Reference: Y. Tang and Y. Yang. MultiHop-RAG: Benchmarking Retrieval-Augmented Generation for Multi-Hop "
                   "Queries. COLM 2024.", CAPTION),
 
