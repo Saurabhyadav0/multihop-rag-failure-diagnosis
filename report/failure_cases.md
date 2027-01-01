@@ -13,7 +13,7 @@ Development-set questions the baseline answered wrongly. The report shows a shor
 - missed: Sporting News, 2023-10-08: That's four touchdowns for Purdy alone, and San Francisco is pouring it all on the Cowboys.
 - missed: Sporting News, 2023-12-13: Purdy has been scorching, with 57.9 DK points over San Francisco's past two games and at least 23.8 in five of the Niners' past six.
 - missed: Sportskeeda, 2023-10-10: So far, Purdy has started the 2023 NFL season where he left off, opening the season with a 5-0 record.
-- found: CBSSports.com, 2023-10-12: However, Purdy's been at his worst when pressured (like most quarterbacks), completing 50% of his throws for 6.7 yards per attempt with a gaudy 15.9% off-target rate.
+- found at rank 5: CBSSports.com, 2023-10-12: However, Purdy's been at his worst when pressured (like most quarterbacks), completing 50% of his throws for 6.7 yards per attempt with a gaudy 15.9% off-target rate.
 
 **Retrieved passages:**
 
@@ -76,8 +76,8 @@ Development-set questions the baseline answered wrongly. The report shows a shor
 
 **Gold evidence:**
 
-- found: TechCrunch, 2023-10-06: Spotify erased thousands of AI-crafted songs from its platform but also recently globally launched an AI-powered DJ that curates music for listeners while talking to them in a synthetic voice.
-- found: The Verge, 2023-10-25: Spotify shareholders are thrilled with the company reporting an operating profit for the first time in a year, sending the stock up nearly 10 percent on the news.
+- found at rank 3, 4: TechCrunch, 2023-10-06: Spotify erased thousands of AI-crafted songs from its platform but also recently globally launched an AI-powered DJ that curates music for listeners while talking to them in a synthetic voice.
+- found at rank 1: The Verge, 2023-10-25: Spotify shareholders are thrilled with the company reporting an operating profit for the first time in a year, sending the stock up nearly 10 percent on the news.
 
 **Retrieved passages:**
 
@@ -107,9 +107,9 @@ Development-set questions the baseline answered wrongly. The report shows a shor
 
 **Gold evidence:**
 
-- found: Music Business Worldwide, 2023-11-23: During this period of discussion, YouTube has made a number of positive announcements regarding the biggest issue for any rightsholder regarding AI-driven voice replication of artists: their ability to police it.
+- found at rank 2: Music Business Worldwide, 2023-11-23: During this period of discussion, YouTube has made a number of positive announcements regarding the biggest issue for any rightsholder regarding AI-driven voice replication of artists: their ability to police it.
 - missed: Polygon, 2023-10-25: The debate over “reaction” content on YouTube has been brewing for years, but a recent incident between two creators has refueled the urgency of the conversation.
-- found: Music Business Worldwide, 2023-11-23: They promised “invest[ment] in the AI-powered technology” that, amongst other things, would help YouTube “protect our community of viewers, creators, artists and songwriters… [from] trademark and copyright abuse” .
+- found at rank 3, 4: Music Business Worldwide, 2023-11-23: They promised “invest[ment] in the AI-powered technology” that, amongst other things, would help YouTube “protect our community of viewers, creators, artists and songwriters… [from] trademark and copyright abuse” .
 - missed: FOX News - Health, 2023-10-01: Overnight phone use was primarily spent engaging with the same media, although YouTube appeared to be the longest-running app because videos were often left playing during the night.
 
 **Retrieved passages:**
@@ -140,8 +140,8 @@ Development-set questions the baseline answered wrongly. The report shows a shor
 
 **Gold evidence:**
 
-- found: The Age, 2023-11-15: “People are paid shit now so there’s no middle class any more so they desperately need these Black Friday sales in order to get all the Christmas gifts for their kids, otherwise they can’t afford them.
-- found: Engadget, 2023-11-19: We'll be updating our list regularly in the lead-up to Black Friday, so check back to catch all of the latest Black Friday deals.
+- found at rank 5: The Age, 2023-11-15: “People are paid shit now so there’s no middle class any more so they desperately need these Black Friday sales in order to get all the Christmas gifts for their kids, otherwise they can’t afford them.
+- found at rank 4: Engadget, 2023-11-19: We'll be updating our list regularly in the lead-up to Black Friday, so check back to catch all of the latest Black Friday deals.
 
 **Retrieved passages:**
 
@@ -203,8 +203,8 @@ Development-set questions the baseline answered wrongly. The report shows a shor
 
 **Gold evidence:**
 
-- found: FOX News - Entertainment, 2023-10-10: Stars like Arnold Schwarzenegger, who admitted to being like a "drill instructor" when his kids were young, and Reese Witherspoon, who recently said she wants kids to deal with failure more directly, have shared their harsher parenting styles in interviews.
-- found: The Independent - Life and Style, 2023-12-06: The Scooby-Doo star isn’t the only celebrity to publicly call out Roblox’s parental controls.
+- found at rank 1: FOX News - Entertainment, 2023-10-10: Stars like Arnold Schwarzenegger, who admitted to being like a "drill instructor" when his kids were young, and Reese Witherspoon, who recently said she wants kids to deal with failure more directly, have shared their harsher parenting styles in interviews.
+- found at rank 4, 5: The Independent - Life and Style, 2023-12-06: The Scooby-Doo star isn’t the only celebrity to publicly call out Roblox’s parental controls.
 
 **Retrieved passages:**
 
@@ -234,8 +234,8 @@ Development-set questions the baseline answered wrongly. The report shows a shor
 
 **Gold evidence:**
 
-- found: The Independent - Travel, 2023-12-21: As with most places in the UK, you’re more likely to see the lights between October and March.
-- found: Live Science: The Most Interesting Articles, 2023-11-09: Philip McErlean witnessed the aurora borealis shine above the southern shores of Lough Neagh, Northern Ireland.
+- found at rank 6: The Independent - Travel, 2023-12-21: As with most places in the UK, you’re more likely to see the lights between October and March.
+- found at rank 5: Live Science: The Most Interesting Articles, 2023-11-09: Philip McErlean witnessed the aurora borealis shine above the southern shores of Lough Neagh, Northern Ireland.
 
 **Retrieved passages:**
 

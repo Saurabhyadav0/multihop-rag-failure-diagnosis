@@ -17,7 +17,11 @@ Accuracy in percent on 240 held-out questions, 60 per type:
 | Oracle evidence | 47.2\* | 86.7 | 33.3 | 21.7 | n/a | 100.0 | 100.0 |
 | Decomposition only | 41.7 | 73.3 | 28.3 | 23.3 | 41.7 | 54.7 | 29.4 |
 | Evidence check only | 62.5 | 80.0 | 51.7 | 35.0 | 83.3 | 42.7 | 17.2 |
+| Publisher indexed† | 40.0 | 80.0 | 28.3 | 16.7 | 35.0 | 43.7 | 18.9 |
+| Publisher indexed + evidence check† | 65.8 | 88.3 | 53.3 | 38.3 | 83.3 | 43.7 | 18.9 |
 | **Improved (both)** | 63.8 | 88.3 | 65.0 | 33.3 | 68.3 | 54.7 | 29.4 |
+
+† Control added after the main evaluation, to check that the baseline was not too weak.
 
 \* 180 answerable questions only; on these the baseline scores 38.9 and the improved system 62.2.
 
@@ -28,7 +32,7 @@ Accuracy in percent on 240 held-out questions, 60 per type:
   from the evidence-check prompt. Part of it is answer form: if all 26 baseline answers that are neither Yes nor No
   were counted as correct, the lead would be +14.2 points (p < 0.001).
 - **What did not work:** decomposed retrieval finds more evidence but adds no significant accuracy, and it makes the
-  model answer more unanswerable questions. The temporal gain is no better than guessing: 20 of 46 verdicts are right.
+  model answer more unanswerable questions. The evidence check with one LLM call does as well overall. The temporal gain is no better than guessing: 20 of 46 verdicts are right.
 
 ## Setup
 
@@ -65,11 +69,13 @@ answers in place there is nothing left to run.
 
 ```bash
 mv results results_stored
-uv run python src/run_experiment.py --split dev
+uv run python src/run_experiment.py --split dev --conditions baseline oracle gold_in_context improved \
+  oracle_evidence_check no_context
 uv run python src/run_experiment.py --split dev --conditions baseline --top-k 4
 uv run python src/run_experiment.py --split dev --conditions baseline --top-k 10
 uv run python src/compare_retrievers.py
 uv run python src/run_experiment.py --split eval
+uv run python src/count_tokens.py
 uv run python src/analyze.py --split dev
 uv run python src/analyze.py --split eval
 uv run python report/build_report.py
@@ -92,6 +98,8 @@ One full pass over the evaluation set takes several hours on an M3 Pro.
 | `oracle_evidence_check` | gold evidence sentences only | evidence check |
 | `gold_removed` | BM25 top 6 after deleting every gold chunk | baseline |
 | `gold_removed_evidence_check` | same as above | evidence check |
+| `source_indexed` | BM25 top 6, publisher name indexed with each passage | baseline |
+| `source_indexed_evidence_check` | same as above | evidence check |
 
 The gold answer is never shown to the model.
 
@@ -119,6 +127,7 @@ src/retrieval.py          BM25, dense and hybrid retrieval
 src/decomposition.py      query decomposition and publisher filter
 src/run_experiment.py     runs the conditions
 src/metrics.py            scoring rules
+src/count_tokens.py       prompt and output tokens per question
 src/analyze.py            metrics, paired tests, failure attribution
 results/                  question-level outputs and summaries
 report/                   report source and PDF
