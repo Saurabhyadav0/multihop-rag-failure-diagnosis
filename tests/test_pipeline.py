@@ -5,7 +5,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
 
-from analyze import outcome
+from analyze import accept_plural_variants, outcome, paired, summarize
 from common import RESULTS, read_json
 from decomposition import interleave, parse_plan
 from metrics import abstained, evidence_hits, is_correct
@@ -38,6 +38,39 @@ def test_is_correct(prediction, gold, qtype, expected):
 def test_outcome(prediction, gold, expected):
     row = {"prediction": prediction, "gold_answer": gold, "correct": False, "abstained": abstained(prediction)}
     assert outcome(row) == expected
+
+
+def row(id, type, correct, hits=(), abstained=False, prediction="x", gold="y"):
+    return {"id": id, "type": type, "correct": correct, "abstained": abstained, "prediction": prediction,
+            "gold_answer": gold, "evidence_hits": list(hits), "evidence_required": len(hits)}
+
+
+def test_summary_by_hand():
+    s = summarize([
+        row("a", "inference_query", True, [True, True]),
+        row("b", "comparison_query", False, [True, False, False]),
+        row("c", "temporal_query", False, [False, False, False], abstained=True),
+        row("d", "null_query", True, abstained=True),
+        row("e", "null_query", False),
+    ])
+    assert s["accuracy"] == 0.4
+    assert s["evidence_recall"] == 0.375
+    assert s["evidence_completeness"] == s["false_abstention"] == 0.333333
+    assert s["null_abstention"] == 0.5
+
+
+def test_paired_counts_by_hand():
+    first = [row(i, "null_query", i < 2) for i in range(6)]
+    second = [row(i, "null_query", i > 0) for i in range(6)]
+    result = paired(first, second)
+    assert (result["gained"], result["lost"], result["difference"]) == (4, 1, 0.5)
+    assert result["mcnemar_p"] == 0.375
+
+
+def test_plural_variants():
+    rows = [row(1, "inference_query", False, prediction=p, gold="Sportsbooks")
+            for p in ("Sportsbook", "Sportsbooks/Bookmakers", "DraftKings")]
+    assert [r["correct"] for r in accept_plural_variants(rows)] == [True, True, False]
 
 
 @pytest.mark.parametrize("path", sorted(RESULTS.glob("*/conditions/*.json")), ids=lambda p: f"{p.parts[-3]}-{p.stem}")

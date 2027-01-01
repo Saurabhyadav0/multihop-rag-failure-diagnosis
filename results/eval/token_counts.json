@@ -1,0 +1,22 @@
+{
+  "baseline": {
+    "llm_calls": 1,
+    "prompt_tokens": 1854,
+    "output_tokens": 11
+  },
+  "decomposition_only": {
+    "llm_calls": 2,
+    "prompt_tokens": 2169,
+    "output_tokens": 50
+  },
+  "evidence_check_only": {
+    "llm_calls": 1,
+    "prompt_tokens": 1992,
+    "output_tokens": 133
+  },
+  "improved": {
+    "llm_calls": 2,
+    "prompt_tokens": 2307,
+    "output_tokens": 172
+  }
+}

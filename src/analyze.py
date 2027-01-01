@@ -7,9 +7,26 @@ import numpy as np
 from scipy.stats import binomtest
 
 from common import CONFIG, RESULTS, ROOT, TYPES, read_json, write_json
-from metrics import verdict
+from metrics import normalize, verdict
 
 ANSWERABLE = TYPES[:3]
+PAIRS = [
+    ("baseline", "oracle"),
+    ("baseline", "gold_in_context"),
+    ("gold_in_context", "oracle"),
+    ("baseline", "decomposition_only"),
+    ("baseline", "evidence_check_only"),
+    ("baseline", "improved"),
+    ("evidence_check_only", "improved"),
+    ("oracle", "oracle_evidence_check"),
+    ("gold_removed", "gold_removed_evidence_check"),
+    ("gold_removed", "baseline"),
+    ("gold_removed_evidence_check", "evidence_check_only"),
+    ("baseline", "source_indexed"),
+    ("source_indexed", "improved"),
+    ("evidence_check_only", "source_indexed_evidence_check"),
+    ("source_indexed_evidence_check", "improved"),
+]
 
 
 def mean(values):
@@ -49,10 +66,38 @@ def accept_missing_verdicts(rows):
     return [{**r, "correct": r["correct"] or outcome(r) == "no verdict"} for r in rows]
 
 
-def questions_with_new_articles():
+def singular_words(text):
+    return {word.removesuffix("s") for word in normalize(text.replace("/", " "))}
+
+
+def accept_plural_variants(rows):
+    """Also accept a name that differs from the reference only by a plural or a slash, such as Sportsbook."""
+    out = []
+    for r in rows:
+        correct = r["correct"]
+        if r["type"] == "inference_query" and not r["abstained"]:
+            predicted, expected = singular_words(r["prediction"]), singular_words(r["gold_answer"])
+            correct = correct or bool(predicted) and (expected <= predicted or predicted <= expected)
+        out.append({**r, "correct": correct})
+    return out
+
+
+def missing_final_answers(rows):
+    """Evidence-check outputs that hit the token limit before the final answer."""
+    cut = [r["correct"] for r in rows if "Final answer:" not in r["reasoning"]]
+    return {"n": len(cut), "correct": sum(cut)}
+
+
+def new_article_accuracy(results):
+    """Evaluation accuracy on the questions whose evidence articles never occur in development."""
     dev, evaluation = (read_json(ROOT / "data" / f"{split}.json") for split in ("dev", "eval"))
     seen = {e["url"] for q in dev for e in q["evidence"]}
-    return {q["id"] for q in evaluation if not any(e["url"] in seen for e in q["evidence"])}
+    new = {q["id"] for q in evaluation if not any(e["url"] in seen for e in q["evidence"])}
+    out = {}
+    for name, rows in results.items():
+        correct = [r["correct"] for r in rows if r["id"] in new]
+        out[name] = {"n": len(correct), "accuracy": mean(correct)}
+    return out
 
 
 def summarize(rows):
@@ -88,6 +133,16 @@ def paired(first, second):
             "difference_ci95": interval(delta), "mcnemar_p": round(float(p), 5)}
 
 
+def compare(results, types):
+    """Paired tests on the given question types, for every pair whose conditions both cover them."""
+    out = {}
+    for first, second in PAIRS:
+        a, b = ([r for r in results.get(name, []) if r["type"] in types] for name in (first, second))
+        if a and b:
+            out[f"{first} -> {second}"] = paired(a, b)
+    return out
+
+
 def attribute(row, oracle, gold_in_context):
     """Name the first repair that turns a wrong baseline answer into a correct one."""
     if row["type"] == "null_query":
@@ -102,8 +157,8 @@ def attribute(row, oracle, gold_in_context):
 def failure_table(results):
     oracle = {r["id"]: r for r in results["oracle"]}
     in_context = {r["id"]: r for r in results["gold_in_context"]}
-    rows = []
     improved = {r["id"]: r for r in results["improved"]}
+    rows = []
     for r in results["baseline"]:
         if r["correct"]:
             continue
@@ -117,6 +172,25 @@ def failure_table(results):
             "fixed_by_improved": improved[r["id"]]["correct"],
         })
     return rows
+
+
+def count_failures(failures):
+    def by_category(rows):
+        return dict(Counter(f["category"] for f in rows))
+
+    return {
+        "total": len(failures),
+        "by_category": by_category(failures),
+        "by_type": {t: by_category(f for f in failures if f["type"] == t) for t in TYPES},
+        "fixed_by_category": by_category(f for f in failures if f["fixed_by_improved"]),
+        "incomplete_evidence": by_category(f for f in failures if not f["evidence_complete"]),
+    }
+
+
+def generation_outcomes(results, failures):
+    ids = {f["id"] for f in failures if f["category"] == "generation"}
+    return {name: dict(Counter(outcome(r) for r in results[name] if r["id"] in ids))
+            for name in ("oracle", "oracle_evidence_check")}
 
 
 def export_csv(results, path):
@@ -138,39 +212,24 @@ def main():
     folder = RESULTS / split
     results = {p.stem: read_json(p) for p in sorted((folder / "conditions").glob("*.json"))}
     failures = failure_table(results)
-    pairs = [("baseline", "oracle"), ("baseline", "gold_in_context"), ("gold_in_context", "oracle"),
-             ("baseline", "decomposition_only"), ("baseline", "evidence_check_only"), ("baseline", "improved"),
-             ("evidence_check_only", "improved"), ("oracle", "oracle_evidence_check"),
-             ("gold_removed", "gold_removed_evidence_check"), ("gold_removed", "baseline"),
-             ("gold_removed_evidence_check", "evidence_check_only")]
-    generation = {f["id"] for f in failures if f["category"] == "generation"}
     summary = {
         "conditions": {name: summarize(rows) for name, rows in results.items()},
-        "paired": {f"{a} -> {b}": paired(results[a], results[b]) for a, b in pairs if a in results and b in results},
-        "paired_answerable": {
-            f"{a} -> {b}": paired(*[[r for r in results[c] if r["type"] in ANSWERABLE] for c in (a, b)])
-            for a, b in pairs if a in results and b in results},
-        "paired_null": {
-            f"{a} -> {b}": paired(*[[r for r in results[c] if r["type"] == "null_query"] for c in (a, b)])
-            for a, b in pairs[3:7] if a in results and b in results},
+        "paired": compare(results, TYPES),
+        "paired_answerable": compare(results, ANSWERABLE),
+        "paired_null": compare(results, ["null_query"]),
         "baseline_missing_verdicts_accepted -> improved": paired(
             accept_missing_verdicts(results["baseline"]), results["improved"]),
-        "generation_failure_outcomes": {
-            name: dict(Counter(outcome(r) for r in results[name] if r["id"] in generation))
-            for name in ("oracle", "oracle_evidence_check")},
-        "failures": {
-            "total": len(failures),
-            "by_category": dict(Counter(f["category"] for f in failures)),
-            "by_type": {t: dict(Counter(f["category"] for f in failures if f["type"] == t)) for t in TYPES},
-            "fixed_by_category": dict(Counter(f["category"] for f in failures if f["fixed_by_improved"])),
-            "incomplete_evidence": dict(Counter(f["category"] for f in failures if not f["evidence_complete"])),
-        },
+        "plural_variants_accepted": {
+            "correct": {name: sum(r["correct"] for r in accept_plural_variants(results[name]))
+                        for name in ("baseline", "improved")},
+            "baseline -> improved": paired(*(accept_plural_variants(results[c]) for c in ("baseline", "improved")))},
+        "missing_final_answers": {
+            name: missing_final_answers(rows) for name, rows in results.items() if "reasoning" in rows[0]},
+        "generation_failure_outcomes": generation_outcomes(results, failures),
+        "failures": count_failures(failures),
     }
     if split == "eval":
-        new = questions_with_new_articles()
-        summary["accuracy_new_articles_only"] = {
-            name: {"n": sum(r["id"] in new for r in rows), "accuracy": mean(r["correct"] for r in rows if r["id"] in new)}
-            for name, rows in results.items()}
+        summary["accuracy_new_articles_only"] = new_article_accuracy(results)
     write_json(folder / "summary.json", summary)
     write_json(folder / "failures.json", failures)
     export_csv(results, folder / "question_level_results.csv")

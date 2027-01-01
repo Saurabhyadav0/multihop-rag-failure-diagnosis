@@ -467,6 +467,33 @@
     ],
     "mcnemar_p": 1e-05
   },
+  "plural_variants_accepted": {
+    "correct": {
+      "baseline": 45,
+      "improved": 86
+    },
+    "baseline -> improved": {
+      "n": 120,
+      "gained": 48,
+      "lost": 7,
+      "difference": 0.341667,
+      "difference_ci95": [
+        0.233333,
+        0.45
+      ],
+      "mcnemar_p": 0.0
+    }
+  },
+  "missing_final_answers": {
+    "improved": {
+      "n": 3,
+      "correct": 1
+    },
+    "oracle_evidence_check": {
+      "n": 0,
+      "correct": 0
+    }
+  },
   "generation_failure_outcomes": {
     "oracle": {
       "wrong verdict": 5,
