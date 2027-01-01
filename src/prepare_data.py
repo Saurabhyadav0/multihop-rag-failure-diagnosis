@@ -53,37 +53,46 @@ def build_chunks(corpus, max_words=CONFIG["chunking"]["max_words"], overlap=CONF
     return chunks
 
 
-def polarity(question):
+def clean_answer(question):
+    """The reference answer, or None for a comparison or temporal question that is not answered Yes or No."""
     if question["question_type"] in ("comparison_query", "temporal_query"):
         return {"yes": "Yes", "no": "No"}.get(question["answer"].strip().lower())
-    return "any"
+    return question["answer"]
+
+
+def answer_limit(qtype, quota, cap):
+    if qtype == "null_query":
+        return quota
+    if qtype == "inference_query":
+        return cap
+    return quota // 2
 
 
 def sample(questions):
     cfg = CONFIG["data"]
     rng = random.Random(CONFIG["seed"])
     splits = {"dev": [], "eval": []}
-    owner = {}
+    used, owner = set(), {}
     for qtype in TYPES:
-        pool = [q for q in questions if q["question_type"] == qtype and polarity(q)]
+        pool = [q for q in questions if q["question_type"] == qtype and clean_answer(q)]
         rng.shuffle(pool)
         for split, quota, cap in (
             ("eval", cfg["eval_per_type"], cfg["max_same_answer_eval"]),
             ("dev", cfg["dev_per_type"], cfg["max_same_answer_dev"]),
         ):
+            limit = answer_limit(qtype, quota, cap)
             taken, counts = [], Counter()
             for q in pool:
                 if len(taken) == quota:
                     break
                 facts = [e["fact"] for e in q["evidence_list"]]
-                if "used" in q or any(owner.get(f, split) != split for f in facts):
+                if q["source_index"] in used or any(owner.get(f, split) != split for f in facts):
                     continue
-                key = polarity(q) if polarity(q) != "any" else q["answer"].lower()
-                limit = quota if qtype == "null_query" else cap if qtype == "inference_query" else quota // 2
-                if counts[key] >= limit:
+                answer = clean_answer(q).lower()
+                if counts[answer] >= limit:
                     continue
-                counts[key] += 1
-                q["used"] = True
+                counts[answer] += 1
+                used.add(q["source_index"])
                 owner.update({f: split for f in facts})
                 taken.append(q)
             assert len(taken) == quota, (qtype, split, len(taken))
@@ -104,7 +113,7 @@ def main():
             "id": f"q{q['source_index']:04d}",
             "type": q["question_type"],
             "question": q["query"],
-            "answer": polarity(q) if polarity(q) != "any" else q["answer"],
+            "answer": clean_answer(q),
             "evidence": [{
                 "fact": squash(e["fact"]), "title": e["title"], "source": e["source"],
                 "date": e["published_at"][:10], "url": e["url"],

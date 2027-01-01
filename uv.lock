@@ -999,11 +999,15 @@ dependencies = [
     { name = "mlx" },
     { name = "mlx-lm" },
     { name = "numpy" },
-    { name = "pytest" },
     { name = "rank-bm25" },
     { name = "reportlab" },
     { name = "scipy" },
     { name = "sentence-transformers" },
+]
+
+[package.dev-dependencies]
+dev = [
+    { name = "pytest" },
 ]
 
 [package.metadata]
@@ -1012,12 +1016,14 @@ requires-dist = [
     { name = "mlx", specifier = "<0.31" },
     { name = "mlx-lm", specifier = ">=0.31.2" },
     { name = "numpy", specifier = ">=2.5.5" },
-    { name = "pytest", specifier = ">=9.2.0" },
     { name = "rank-bm25", specifier = ">=0.2.2" },
     { name = "reportlab", specifier = ">=5.2.0" },
     { name = "scipy", specifier = ">=1.18.1" },
     { name = "sentence-transformers", specifier = ">=6.3.0" },
 ]
+
+[package.metadata.requires-dev]
+dev = [{ name = "pytest", specifier = ">=9.2.0" }]
 
 [[package]]
 name = "narwhals"
