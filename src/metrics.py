@@ -1,9 +1,11 @@
 import re
 import string
 
-from retrieval import contains
+from common import squash
 
-ABSTAIN = re.compile(r"insufficient|not (?:provide )?enough|cannot be determined|can't be determined|not (?:provided|mentioned|specified)", re.I)
+ABSTAIN = re.compile(
+    r"insufficient|not (?:provide )?enough|cannot be determined|can't be determined|"
+    r"not (?:provided|mentioned|specified)", re.I)
 
 
 def normalize(text):
@@ -31,6 +33,10 @@ def is_correct(prediction, gold, qtype):
         return verdict(prediction) == gold.lower()
     predicted, expected = set(normalize(prediction)), set(normalize(gold))
     return bool(predicted) and (expected <= predicted or predicted <= expected)
+
+
+def contains(chunk, evidence):
+    return chunk["url"] == evidence["url"] and squash(evidence["fact"]) in squash(chunk["text"])
 
 
 def evidence_hits(chunks, evidence):

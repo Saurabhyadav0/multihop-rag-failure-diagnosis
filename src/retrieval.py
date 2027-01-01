@@ -4,7 +4,7 @@ from functools import cached_property
 import numpy as np
 from rank_bm25 import BM25Okapi
 
-from common import CONFIG, ROOT, read_json, squash
+from common import CONFIG, ROOT, read_json
 
 CFG = CONFIG["retrieval"]
 
@@ -22,10 +22,11 @@ def rank_fusion(rankings, k):
 
 
 class Retriever:
-    def __init__(self, chunks=None):
+    def __init__(self, chunks=None, index_source=False):
         self.chunks = chunks or read_json(ROOT / "data" / "cache" / "chunks.json")
         self.sources = np.array([c["source"] for c in self.chunks])
-        self.bm25 = BM25Okapi([tokenize(c["text"]) for c in self.chunks])
+        self.bm25 = BM25Okapi(
+            [tokenize(f"{c['source']} {c['text']}" if index_source else c["text"]) for c in self.chunks])
 
     @cached_property
     def encoder(self):
@@ -58,7 +59,3 @@ class Retriever:
 
     def search(self, query, k, method="bm25"):
         return [self.chunks[i] for i in self.rank(query, method)[:k]]
-
-
-def contains(chunk, evidence):
-    return chunk["url"] == evidence["url"] and squash(evidence["fact"]) in squash(chunk["text"])

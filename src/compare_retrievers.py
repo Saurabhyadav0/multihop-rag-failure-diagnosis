@@ -26,6 +26,8 @@ def main():
     table = {}
     for method in ("bm25", "dense", "hybrid"):
         table[method] = score(questions, lambda q: retriever.search(q["question"], depth, method))
+    with_source = Retriever(retriever.chunks, index_source=True)
+    table["bm25, publisher indexed"] = score(questions, lambda q: with_source.search(q["question"], depth))
     for method in ("bm25", "hybrid"):
         for use_publisher in (False, True):
             name = f"decomposition+{method}" + ("+publisher filter" if use_publisher else "")

@@ -29,6 +29,16 @@
     "recall@10": 0.604545,
     "completeness@10": 0.322222
   },
+  "bm25, publisher indexed": {
+    "recall@4": 0.472727,
+    "completeness@4": 0.155556,
+    "recall@6": 0.568182,
+    "completeness@6": 0.3,
+    "recall@8": 0.613636,
+    "completeness@8": 0.366667,
+    "recall@10": 0.636364,
+    "completeness@10": 0.4
+  },
   "decomposition+bm25": {
     "recall@4": 0.495455,
     "completeness@4": 0.211111,

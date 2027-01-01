@@ -4,9 +4,9 @@ import argparse
 from common import CONFIG, RESULTS, ROOT, read_json, write_json
 from decomposition import decomposed_search
 from llm import LLM
-from metrics import abstained, evidence_hits, is_correct
+from metrics import abstained, contains, evidence_hits, is_correct
 from prompts import BASELINE, evidence_check, format_context
-from retrieval import Retriever, contains
+from retrieval import Retriever
 
 TOP_K = CONFIG["retrieval"]["top_k"]
 LIMITS = CONFIG["generation"]["max_tokens"]
@@ -21,6 +21,8 @@ CONDITIONS = {
     "gold_removed": ("bm25_minus_gold", "direct"),
     "gold_removed_evidence_check": ("bm25_minus_gold", "evidence_check"),
     "no_context": ("none", "direct"),
+    "source_indexed": ("bm25_source", "direct"),
+    "source_indexed_evidence_check": ("bm25_source", "evidence_check"),
 }
 
 
@@ -52,6 +54,7 @@ class Pipeline:
     def __init__(self, top_k):
         self.top_k = top_k
         self.retriever = Retriever()
+        self.source_retriever = Retriever(self.retriever.chunks, index_source=True)
         self.llm = LLM()
         self.decomposed = {}
 
@@ -66,7 +69,8 @@ class Pipeline:
                 self.decomposed[question["id"]] = decomposed_search(
                     question["question"], self.llm, self.retriever, self.top_k)
             return self.decomposed[question["id"]]
-        ranked = self.retriever.search(question["question"], CONFIG["retrieval"]["candidates"], "bm25")
+        retriever = self.source_retriever if retrieval == "bm25_source" else self.retriever
+        ranked = retriever.search(question["question"], CONFIG["retrieval"]["candidates"])
         if retrieval == "bm25_minus_gold":
             ranked = [p for p in ranked if not is_gold(p, question)]
         if retrieval == "bm25_plus_gold":
